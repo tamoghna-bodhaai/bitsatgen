@@ -78,9 +78,11 @@ class Orchestrator:
         return text if len(text) <= n else text[: n - 1] + "…"
 
     async def _section_progress(self, section: str) -> None:
-        done = sum(1 for q in self.results.values() if q.section == section)
+        qs = [q for q in self.results.values() if q.section == section]
         total = self.progress[section][1]
-        await self.emit({"type": "progress", "agent": f"writer:{section}", "section": section, "done": done, "total": total})
+        await self.emit({"type": "progress", "agent": f"writer:{section}", "section": section, "done": len(qs), "total": total,
+                         "numbers": sorted(q.number for q in qs),
+                         "flagged_numbers": sorted(q.number for q in qs if q.verified is False)})
         await self._counters()
 
     async def _counters(self) -> None:

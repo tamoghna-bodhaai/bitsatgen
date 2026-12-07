@@ -84,10 +84,15 @@ The section pattern and question counts never change between levels.
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r backend/requirements.txt
 cp backend/.env.example backend/.env      # put your OPENROUTER_API_KEY in it
-./run.sh                                   # builds the frontend, serves http://127.0.0.1:8000
+./run.sh                                   # API on :8000, web app on http://127.0.0.1:3000
 ```
 
-For development, run `cd frontend && npm run dev` (port 5173, proxies `/api` to 8000) with `uvicorn app.main:app --reload` running in `backend/`.
+The app has two parts:
+
+- `backend/`: FastAPI (`app/main.py`) runs the agent pipeline, streams each run's events over SSE and serves the files.
+- `frontend/`: Next.js (App Router, TypeScript, Tailwind, shadcn/ui). It forwards `/api` and `/static` to the backend (`API_URL`, default `http://127.0.0.1:8000`, in `next.config.ts`). Pages: `/` new paper, `/runs` and `/runs/[id]` (live view with the question ledger), `/papers` and `/papers/[id]` (downloads and preview). The visual language is described in `brand.md`.
+
+`./run.sh` rebuilds the web app when its sources change. For development, `DEV=1 ./run.sh` runs both servers with hot reload.
 
 To generate a paper from the terminal:
 

@@ -7,7 +7,6 @@ import secrets
 import time
 import traceback
 from dataclasses import dataclass, field
-from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse
@@ -303,6 +302,11 @@ async def get_paper(pid: str):
         "id": paper.id, "title": paper.title, "level": paper.level, "seed": paper.seed,
         "created_at": paper.created_at, "cost_usd": paper.cost_usd, "stats": paper.stats,
         "files": {v: {"pdf": f"{v}.pdf", "docx": f"{v}.docx"} for v in VARIANTS},
+        "questions": [
+            {"number": q.number, "section": q.section, "topic": q.topic, "difficulty": q.difficulty, "bonus": q.bonus,
+             "answer": q.answer_letter, "verified": q.verified, "source": q.source}
+            for q in sorted(paper.questions, key=lambda q: q.number)
+        ],
     }
 
 
@@ -327,8 +331,3 @@ async def download(pid: str, name: str, inline: bool = False):
     stem = (paper.title if paper else pid).replace("/", "-").replace(" ", "_")
     return FileResponse(path, filename=f"{stem}_{name}", content_disposition_type="inline" if inline else "attachment")
 
-
-# Serve the built frontend (frontend/dist) when present.
-_DIST = Path(config.BACKEND_DIR).parent / "frontend" / "dist"
-if _DIST.exists():
-    app.mount("/", StaticFiles(directory=str(_DIST), html=True), name="frontend")

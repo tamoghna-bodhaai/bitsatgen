@@ -1,6 +1,6 @@
 .venv/
 node_modules/
-frontend/dist/
+frontend/.next/
 backend/.env
 backend/output/
 backend/data/app.db
