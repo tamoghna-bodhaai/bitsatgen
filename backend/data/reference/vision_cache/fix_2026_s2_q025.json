@@ -1,0 +1,12 @@
+{
+ "stem": "A liquid of density $\\rho$ is coming out of a hose pipe of radius $a$ with horizontal speed $v$ and hits a mesh. 50% the liquid passes through the mesh unaffected. 25% loses all of its momentum and 25% comes back with the same speed. The resultant pressure on the mesh will be :",
+ "options": [
+  "$\\rho v^2$",
+  "$\\frac{3}{4}\\rho v^2$",
+  "$\\frac{1}{2}\\rho v^2$",
+  "$\\frac{1}{4}\\rho v^2$"
+ ],
+ "solution": "Momentum per second carried by liquid per second is $\\rho av$\\n\\nnet force due to reflected\\n\\nliquid $= 2 \\times [\\frac{1}{4}\\rho av^2]$\\n\\nnet force due to stopped liquid $= \\frac{1}{4}\\rho av^2$ Total force $=\\frac{3}{4}\\rho av^2$ net pressure $=\\frac{3}{4}\\rho v^2$",
+ "figure_description": null,
+ "complete": true
+}

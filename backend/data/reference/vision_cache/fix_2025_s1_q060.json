@@ -1,0 +1,12 @@
+{
+ "stem": "The one giving maximum number of isomeric alkenes on dehydrohalogenation reaction is (excluding rearrangement)",
+ "options": [
+  "1-Bromo-2-methylbutane",
+  "2-Bromopropane",
+  "2-Bromopentane",
+  "2-Bromo-3,3-dimethylpentane"
+ ],
+ "solution": "$\\mathrm{CH_3-CH_2-CH(CH_3)-CH_2-Br}\\rightarrow$ one alkene. $\\mathrm{CH_3-CH(Br)-CH_3}\\rightarrow\\mathrm{CH_3CH=CH_2}$ (1). $\\mathrm{CH_3-CH_2-CH_2-CH(Br)-CH_3}\\rightarrow$ two positional alkenes, one with cis and trans forms (3). For 2-bromo-3,3-dimethylpentane, the products shown include $\\mathrm{C-C-C-C=C}$ and $\\mathrm{C-C-C=C-C}$; the figure also shows elimination with rearrangement excluded.",
+ "figure_description": null,
+ "complete": true
+}

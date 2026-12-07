@@ -1,0 +1,12 @@
+{
+ "stem": "In a reverse-biased diode, when the applied voltage changes by $1\\ \\mathrm{V}$, the current is found to change by $0.5\\mu A$ The reverse bias resistance of the diode is",
+ "options": [
+  "$2\\times10^5\\Omega$",
+  "$2\\times10^6\\Omega$",
+  "$200\\Omega$",
+  "$2\\Omega$"
+ ],
+ "solution": "Reverse resistance $=\\frac{\\Delta V}{\\Delta I}=\\frac{1}{0.5\\times10^{-6}}=2\\times10^{6}\\,\\Omega$",
+ "figure_description": null,
+ "complete": true
+}

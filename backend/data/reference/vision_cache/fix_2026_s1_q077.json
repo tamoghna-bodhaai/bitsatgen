@@ -1,0 +1,12 @@
+{
+ "stem": "From the given alternatives select the word which cannot be formed using the letters of the given word ESTRANGE.",
+ "options": [
+  "GENERATE",
+  "SERGEANT",
+  "REAGENTS",
+  "GREAT"
+ ],
+ "solution": "There are only two Es in the keyword.",
+ "figure_description": null,
+ "complete": true
+}

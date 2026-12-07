@@ -1,0 +1,114 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$(2S,3S)$",
+   "$(2R,3R)$",
+   "$(2R,3S)$",
+   "$(2S,3R)$"
+  ],
+  "answer": "D",
+  "solution": "At (2), [...]. ‘S’ configuration. At (3), [...]. ‘R’ configuration.",
+  "has_figure": true
+ },
+ {
+  "number": 47,
+  "stem": "Which hydride among the following is less stable?",
+  "options": [
+   "$\\mathrm{BeH_2}$",
+   "$\\mathrm{NH_3}$",
+   "$\\mathrm{HF}$",
+   "$\\mathrm{LiH}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 48,
+  "stem": "Half-life of zero order reaction $A \\rightarrow$ product is 1 hour, when initial concentration of reaction is $2.0\\ \\mathrm{mol\\ L^{-1}}$. The time required to decrease concentration of $A$ from $0.50$ to $0.25\\ \\mathrm{mol\\ L^{-1}}$ is:",
+  "options": [
+   "0.5 hour",
+   "4 hour",
+   "15 min",
+   "60 min"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 49,
+  "stem": "Which one of the following equations does not correctly represent the first law of thermodynamics for the given processes involving an ideal gas? (Assume non-expansion work is zero)",
+  "options": [
+   "Cyclic process: $q=-w$",
+   "Adiabatic process: $\\Delta U=-w$",
+   "Isochoric process: $\\Delta U=q$",
+   "Isothermal process: $q=-w$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 50,
+  "stem": "An evacuated glass vessel weighs 40.0 g when empty, 135.0 g when filled with a liquid of density $0.95\\ \\mathrm{g\\ mL^{-1}}$ and 40.5 g when filled with an ideal gas at 0.82 atm at 250 K. The molar mass of the gas in $\\mathrm{g\\ mol^{-1}}$ is: (Given $R=0.082\\ \\mathrm{L\\ atm\\ K^{-1}\\ mol^{-1}}$)",
+  "options": [
+   "35",
+   "50",
+   "75",
+   "125"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 51,
+  "stem": "Based on the data given below: $E^0_{\\mathrm{Cr_2O_7^{2-}/Cr^{3+}}}=1.33\\ \\mathrm{V}\\quad E^0_{\\mathrm{Cl_2/Cl^-}}=1.36\\ \\mathrm{V}$ $E^0_{\\mathrm{MnO_4^-/Mn^{2+}}}=1.51\\ \\mathrm{V}\\quad E^0_{\\mathrm{Cr^{3+}/Cr}}=-0.74\\ \\mathrm{V}$ the strongest reducing agent is:",
+  "options": [
+   "$\\mathrm{Mn^{2+}}$",
+   "$\\mathrm{Cr}$",
+   "$\\mathrm{MnO_4^-}$",
+   "$\\mathrm{Cl^-}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 52,
+  "stem": "The Zeta potential is related to which property of colloi[...]",
+  "options": [
+   "Colour",
+   "Tyndall effect",
+   "Charge on the surface of colloidal particles",
+   "Brownian movement"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 53,
+  "stem": "The number of valence electrons present in the metal among Cr, Co, Fe and Ni which has the lowest enthalpy of atomisation is",
+  "options": [
+   "8",
+   "9",
+   "6",
+   "10"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 54,
+  "stem": "Decreasing order of reactivity towards electrophilic substitution for the following compounds is: [...]",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

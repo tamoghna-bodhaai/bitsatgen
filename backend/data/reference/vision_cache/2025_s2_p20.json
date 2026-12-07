@@ -1,0 +1,88 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "By using wavy-curve method\n$+$ for $x<-\\frac{1}{3}$, $-$ for $-\\frac{1}{3}<x<2$, and $+$ for $x>2$\n$\\therefore\\quad x\\leq -\\frac{1}{3},\\ x\\geq 2\\text{ but }x\\ne -\\frac{1}{3}$\n$\\therefore\\quad x< -\\frac{1}{3},\\ x\\geq 2$\n$\\therefore\\quad (-\\infty,-\\frac{1}{3})\\cup[2,\\infty)$",
+  "has_figure": true
+ },
+ {
+  "number": 113,
+  "stem": "The number of $3$ digit numbers having at least one of their digit as $5$ are",
+  "options": [
+   "$250$",
+   "$251$",
+   "$252$",
+   "$253$"
+  ],
+  "answer": "C",
+  "solution": "Total number of $3$-digit numbers having at least one of their digits as $5$ = Total number of $3$-digit numbers - (Total number of $3$-digit numbers in which $5$ does not appear at all)\n$=9\\times10\\times10-8\\times9\\times9$\n$=900-648=252$",
+  "has_figure": false
+ },
+ {
+  "number": 114,
+  "stem": "If the point $P(x,y)$ is equidistant from the points $A(a+b,b-a)$ and $B(a-b,a+b)$, then",
+  "options": [
+   "$ax=by$",
+   "$bx=ay$ and $P$ can be $(a,b)$",
+   "$x^2-y^2=2(ax+by)$",
+   "None of the above"
+  ],
+  "answer": "B",
+  "solution": "We have, $PA=PB\\Rightarrow(PA)^2=(PB)^2$\n$\\Rightarrow[x-(a+b)]^2+[y-(b-a)]^2$\n$=[x-(a-b)]^2+[y-(a+b)]^2$\n$\\Rightarrow[(x-a)-b]^2+[(y-b)+a]^2$\n$\\Rightarrow[(x-a)+b]^2+[(y-b)-a]^2$\n$\\Rightarrow[(x-a)+b]^2-[(x-a)-b]^2$\n$=[(y-b)+a]^2-[(y-b)-a]^2$\n$\\Rightarrow4b(x-a)=4a(y-b)\\Rightarrow bx=ay$\nAlso, $P(a,b)$ satisfies the condition (i), so that $P$ can be $(a,b)$.",
+  "has_figure": false
+ },
+ {
+  "number": 115,
+  "stem": "Equation of the straight line making equal intercepts the axes and passing through the point $(2,4)$ is :",
+  "options": [
+   "$4x-y-4=0$",
+   "$2x+y-8=0$",
+   "$x+y-6=0$",
+   "$x+2y-10=0$"
+  ],
+  "answer": "C",
+  "solution": "Let intercept on $x$-axis and $y$-axis be $a$ and $b$ respectively so that the equation of line is\n$\\frac{x}{a}+\\frac{y}{b}=1$\nBut $a=b$ so; $x+y=a$\nAlso it passes through $(2,4)$ (given)\nThus $2+4=a\\Rightarrow a=6$\nNow, the reqd. equation of the straight line $x+y=6$\nor, $x+y-6=0$.",
+  "has_figure": false
+ },
+ {
+  "number": 116,
+  "stem": "The circle described on focal radii of a parabola as diameter touches",
+  "options": [
+   "the axis",
+   "the tangent at the vertex",
+   "the directrix",
+   "none of these"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 117,
+  "stem": "If the perpendicular distance of the point $(6,5,8)$ from the Y-axis is $5\\lambda$ unit, then $\\lambda$ is equal to",
+  "options": [
+   "$5$",
+   "$3$",
+   "$4$",
+   "$2$"
+  ],
+  "answer": "D",
+  "solution": "Foot of perpendicular from $(6,5,8)$ on $Y$-axis is $(0,5,0)$\nReq. distance $=\\sqrt{(6-0)^2+(5-5)^2+(8-0)^2}$\n$=10\\,unit\\Rightarrow5\\lambda=10\\Rightarrow\\lambda=\\frac{10}{5}=2$",
+  "has_figure": false
+ },
+ {
+  "number": 118,
+  "stem": "If the letters of the word ATTEMPT are written down random, the chance that all T's are consecutive, is",
+  "options": [
+   "$\\frac{1}{42}$",
+   "$\\frac{6}{7}$",
+   "$\\frac{1}{7}$",
+   "None of these"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

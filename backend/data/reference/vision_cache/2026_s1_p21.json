@@ -1,0 +1,53 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$y^3=x^3\\log|x|+c$",
+   "$e^{(y^3/x^3)}=cx^3$",
+   "$y^3=\\log(cx)^3$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 128,
+  "stem": "The ratio in which the YZ-plane divide the line segment formed by joining the points $(-2,4,7)$ and $(3,-5,8)$ is $2:m$. The value of $m$ is",
+  "options": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$1$"
+  ],
+  "answer": "B",
+  "solution": "Let the points be $A(-2,4,7)$ and $B(3,-5,8)$ on YZ-plane, $x$-coordinate $=0$. Let the ratio be $K:1$. The coordinates of $C$ are $\\left(\\frac{3K-2}{K+1},\\frac{-5K+4}{K+1},\\frac{8K+7}{K+1}\\right)$. Clearly $\\frac{3K-2}{K+1}=0\\Rightarrow 3K=2\\Rightarrow K=\\frac{2}{3}$. Hence required ratio $2:3$.",
+  "has_figure": true
+ },
+ {
+  "number": 129,
+  "stem": "The lengths of the sides of a triangle are $10+x^2$, $10+x^2$, and $20-2x^2$. If for $x=k$, the area of the triangle is maximum, then $3k^2$ is equal to:",
+  "options": [
+   "$5$",
+   "$8$",
+   "$10$",
+   "$12$"
+  ],
+  "answer": "C",
+  "solution": "$a=20-2x^2,\\quad b=10+x^2,\\quad c=10+x^2$\\n$s=\\frac{a+b+c}{2}=20$\\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}$\\n$=\\sqrt{20\\times(2x^2)\\times(10-x^2)\\times(10-x^2)}$\\n$=2\\sqrt{10}\\sqrt{x^2(10-x^2)^2}$\\n$=2\\sqrt{10}|x(10-x^2)|$\\n$=2\\sqrt{10}|10x-x^3|$\\n$S=10x-x^3$\\n$\\frac{dS}{dx}=10-3x^2$\\n$\\frac{dS}{dx}=0\\Rightarrow x^2=\\frac{10}{3}$\\n$3x^2=10$",
+  "has_figure": true
+ },
+ {
+  "number": 130,
+  "stem": "The area of the region (in sq. units), in the first quadrant bounded by the parabola $y=9x^2$ and the lines $x=0$, $y=1$ and $y=4$, is :- [JEE-Main (On line)-2013]",
+  "options": [
+   "$7/9$",
+   "$14/3$",
+   "$14/9$",
+   "$7/3$"
+  ],
+  "answer": "C",
+  "solution": "Area $=\\int_1^4\\frac{\\sqrt{y}}{3}\\,dy=\\frac{14}{9}$",
+  "has_figure": true
+ }
+]

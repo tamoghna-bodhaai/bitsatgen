@@ -1,0 +1,12 @@
+{
+ "stem": "A circle touches both the $y$-axis and the line $x+y=0$. Then the locus of its center is",
+ "options": [
+  "$y=\\sqrt{2}x$",
+  "$x=\\sqrt{2}y$",
+  "$y^2-x^2=2xy$",
+  "$x^2-y^2=2xy$"
+ ],
+ "solution": "Let $(h,k)$ is centre of circle $\\left|\\frac{h-k}{\\sqrt{2}}\\right|=|h|,\\ k^2-h^2+2hk=0$",
+ "figure_description": "The coordinate axes intersect at the origin O, with the x-axis horizontal (positive direction to the right) and the y-axis vertical (positive direction upward). A diagonal line through O slopes down from left to right, representing x+y=0. Four circles are drawn around O: a small circle above-left of O, a larger circle above-right, a larger circle below-left, and a small circle below-right. Each is shown touching the y-axis and the diagonal line. The axes are labeled x and y; O is labeled at their intersection.",
+ "complete": true
+}

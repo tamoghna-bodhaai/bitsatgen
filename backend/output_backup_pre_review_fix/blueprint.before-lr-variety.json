@@ -1,0 +1,1448 @@
+{
+ "_note": "Derived from BITSAT 2025 S1/S2 and 2026 S1/S2 reference papers (130 Q each). Weights are relative frequencies observed across the four papers; the planner apportions section counts by largest remainder.",
+ "sections": [
+  {
+   "id": "physics",
+   "start": 1,
+   "count": 30,
+   "bonus": 4,
+   "order": "shuffled"
+  },
+  {
+   "id": "chemistry",
+   "start": 31,
+   "count": 30,
+   "bonus": 4,
+   "order": "shuffled"
+  },
+  {
+   "id": "english",
+   "start": 61,
+   "count": 10,
+   "bonus": 0,
+   "order": "fixed"
+  },
+  {
+   "id": "reasoning",
+   "start": 71,
+   "count": 20,
+   "bonus": 0,
+   "order": "fixed"
+  },
+  {
+   "id": "mathematics",
+   "start": 91,
+   "count": 40,
+   "bonus": 4,
+   "order": "chapter"
+  }
+ ],
+ "bonus_order": [
+  "physics",
+  "chemistry",
+  "mathematics"
+ ],
+ "difficulty_mix": {
+  "reference": {
+   "physics": {
+    "easy": 0.35,
+    "medium": 0.5,
+    "hard": 0.15
+   },
+   "chemistry": {
+    "easy": 0.4,
+    "medium": 0.45,
+    "hard": 0.15
+   },
+   "mathematics": {
+    "easy": 0.3,
+    "medium": 0.5,
+    "hard": 0.2
+   },
+   "english": {
+    "easy": 0.5,
+    "medium": 0.4,
+    "hard": 0.1
+   },
+   "reasoning": {
+    "easy": 0.55,
+    "medium": 0.4,
+    "hard": 0.05
+   }
+  },
+  "harder": {
+   "physics": {
+    "easy": 0.15,
+    "medium": 0.5,
+    "hard": 0.35
+   },
+   "chemistry": {
+    "easy": 0.15,
+    "medium": 0.5,
+    "hard": 0.35
+   },
+   "mathematics": {
+    "easy": 0.1,
+    "medium": 0.5,
+    "hard": 0.4
+   },
+   "english": {
+    "easy": 0.25,
+    "medium": 0.5,
+    "hard": 0.25
+   },
+   "reasoning": {
+    "easy": 0.3,
+    "medium": 0.5,
+    "hard": 0.2
+   }
+  },
+  "hardest": {
+   "physics": {
+    "easy": 0.05,
+    "medium": 0.35,
+    "hard": 0.6
+   },
+   "chemistry": {
+    "easy": 0.05,
+    "medium": 0.4,
+    "hard": 0.55
+   },
+   "mathematics": {
+    "easy": 0.0,
+    "medium": 0.35,
+    "hard": 0.65
+   },
+   "english": {
+    "easy": 0.1,
+    "medium": 0.5,
+    "hard": 0.4
+   },
+   "reasoning": {
+    "easy": 0.1,
+    "medium": 0.5,
+    "hard": 0.4
+   }
+  }
+ },
+ "topics": {
+  "physics": [
+   {
+    "t": "Units, dimensions and errors",
+    "w": 1.0,
+    "sub": [
+     "dimensional analysis of derived quantities",
+     "dimensions of G, h, L combinations",
+     "percentage error propagation",
+     "significant figures and rounding",
+     "least count of vernier / screw gauge"
+    ]
+   },
+   {
+    "t": "Kinematics",
+    "w": 1.2,
+    "sub": [
+     "motion under gravity",
+     "projectile range and height",
+     "position-time equations",
+     "relative velocity",
+     "motion graphs (v-t, x-t) interpretation",
+     "river-boat and rain-man problems",
+     "projectile on inclined plane"
+    ],
+    "no_numeric": [
+     "motion graphs (v-t, x-t) interpretation"
+    ]
+   },
+   {
+    "t": "Laws of motion and friction",
+    "w": 1.2,
+    "sub": [
+     "block on rough incline",
+     "connected bodies and pulleys",
+     "banking of roads",
+     "pseudo force in accelerating frame",
+     "impulse and momentum change",
+     "equilibrium of concurrent forces",
+     "friction between stacked blocks"
+    ]
+   },
+   {
+    "t": "Work, energy, power and collisions",
+    "w": 1.0,
+    "sub": [
+     "work by variable force",
+     "power of motors",
+     "explosion / splitting momentum and KE change",
+     "elastic and inelastic collisions",
+     "spring potential energy and compression",
+     "coefficient of restitution",
+     "work-energy theorem with friction"
+    ]
+   },
+   {
+    "t": "Circular motion",
+    "w": 0.8,
+    "sub": [
+     "vertical circle tension",
+     "angular velocity about different points",
+     "car on curved road",
+     "conical pendulum",
+     "minimum speed at top of loop"
+    ]
+   },
+   {
+    "t": "Centre of mass and rotational motion",
+    "w": 1.2,
+    "sub": [
+     "centre of mass of particle systems",
+     "rolling without slipping",
+     "moment of inertia and radius of gyration",
+     "torque and equilibrium of a rod",
+     "angular momentum conservation",
+     "rolling on incline acceleration",
+     "parallel and perpendicular axis theorems"
+    ]
+   },
+   {
+    "t": "Gravitation",
+    "w": 1.0,
+    "sub": [
+     "satellite energy",
+     "variation of g with height",
+     "Kepler's laws and orbital speed",
+     "escape velocity",
+     "gravitational potential and field of shells",
+     "geostationary satellite and time period",
+     "g variation with depth and latitude"
+    ]
+   },
+   {
+    "t": "Mechanical properties of solids",
+    "w": 1.0,
+    "sub": [
+     "Young's modulus and elongation",
+     "thermal stress in clamped rod",
+     "breaking stress and load",
+     "elastic energy",
+     "bulk modulus and compressibility",
+     "stress-strain curve interpretation"
+    ],
+    "no_numeric": [
+     "stress-strain curve interpretation"
+    ]
+   },
+   {
+    "t": "Mechanical properties of fluids",
+    "w": 0.8,
+    "sub": [
+     "hydrostatic force on vessel base",
+     "terminal velocity and viscosity",
+     "Bernoulli / equation of continuity",
+     "surface tension",
+     "capillary rise",
+     "excess pressure in drops and bubbles",
+     "Torricelli efflux speed and range"
+    ]
+   },
+   {
+    "t": "Thermal properties and calorimetry",
+    "w": 0.8,
+    "sub": [
+     "mixing ice and water",
+     "thermal expansion",
+     "black body radiation and Wien's law",
+     "Newton's law of cooling",
+     "conduction through composite slabs",
+     "specific heat and latent heat"
+    ]
+   },
+   {
+    "t": "Thermodynamics",
+    "w": 1.0,
+    "sub": [
+     "Carnot engine efficiency",
+     "work done in P-V processes",
+     "heat for isochoric heating of ideal gas",
+     "adiabatic processes",
+     "first law in cyclic processes",
+     "refrigerator COP",
+     "isothermal vs adiabatic work comparison"
+    ]
+   },
+   {
+    "t": "Kinetic theory of gases",
+    "w": 1.2,
+    "sub": [
+     "rms speed vs temperature",
+     "mean free path and collision time",
+     "degrees of freedom and energy",
+     "gas mixtures in connected vessels",
+     "pressure from molecular collisions",
+     "Cp, Cv and gamma of gas mixtures"
+    ]
+   },
+   {
+    "t": "Oscillations",
+    "w": 0.9,
+    "sub": [
+     "spring-mass system",
+     "SHM equation and phase",
+     "simple pendulum in accelerating frame",
+     "energy in SHM",
+     "springs in series and parallel",
+     "time period of physical pendulum"
+    ]
+   },
+   {
+    "t": "Waves and sound",
+    "w": 1.2,
+    "sub": [
+     "organ pipes",
+     "vibrating strings frequency ratio",
+     "intensity and amplitude of waves",
+     "beats and Doppler effect",
+     "equation of travelling wave",
+     "standing waves nodes and antinodes",
+     "speed of sound and temperature"
+    ]
+   },
+   {
+    "t": "Electrostatics",
+    "w": 1.5,
+    "sub": [
+     "Gauss law with non-uniform charge density",
+     "field of an electric dipole",
+     "potential energy of charge system",
+     "force between point charges",
+     "electric potential of charged spheres",
+     "work done moving charge in field",
+     "equipotential surfaces",
+     "conductors and charge sharing"
+    ],
+    "no_numeric": [
+     "equipotential surfaces"
+    ]
+   },
+   {
+    "t": "Capacitance",
+    "w": 1.2,
+    "sub": [
+     "capacitors in series with dielectric",
+     "energy stored and redistribution",
+     "parallel plate with dielectric slab",
+     "capacitor networks equivalent capacitance",
+     "charge sharing between capacitors",
+     "RC charging (qualitative-numeric)"
+    ]
+   },
+   {
+    "t": "Current electricity",
+    "w": 1.5,
+    "sub": [
+     "Wheatstone bridge",
+     "resistance of stretched / redrawn wire",
+     "network current using Kirchhoff's laws",
+     "terminal voltage and internal resistance",
+     "V-I graph and resistance",
+     "meter bridge and potentiometer",
+     "cells in series and parallel",
+     "drift velocity and current density",
+     "power dissipation in combinations"
+    ]
+   },
+   {
+    "t": "Moving charges and magnetism",
+    "w": 1.2,
+    "sub": [
+     "force on moving charge in B field",
+     "Ampere's circuital law",
+     "force between parallel currents",
+     "solenoid field",
+     "Biot-Savart: field of loop and arc",
+     "torque on current loop",
+     "galvanometer to ammeter / voltmeter conversion",
+     "cyclotron and helical path"
+    ]
+   },
+   {
+    "t": "Magnetism and matter",
+    "w": 0.7,
+    "sub": [
+     "dia/para/ferromagnetic behaviour",
+     "magnetic dip and compass",
+     "susceptibility",
+     "bar magnet field on axis and equator",
+     "magnetisation and hysteresis"
+    ],
+    "no_numeric": [
+     "dia/para/ferromagnetic behaviour",
+     "magnetisation and hysteresis"
+    ]
+   },
+   {
+    "t": "Electromagnetic induction and AC",
+    "w": 1.3,
+    "sub": [
+     "series LCR impedance and power factor",
+     "self and mutual inductance of coils",
+     "transformer efficiency",
+     "motional emf and loop in changing field",
+     "LR circuit growth and decay",
+     "resonance and quality factor",
+     "energy stored in inductor",
+     "rms and average values"
+    ]
+   },
+   {
+    "t": "Electromagnetic waves",
+    "w": 0.8,
+    "sub": [
+     "E and B amplitude relation",
+     "energy density and intensity",
+     "EM spectrum ordering",
+     "displacement current",
+     "radiation pressure and momentum"
+    ],
+    "no_numeric": [
+     "displacement current"
+    ]
+   },
+   {
+    "t": "Ray optics",
+    "w": 1.4,
+    "sub": [
+     "prism minimum deviation",
+     "critical angle and TIR",
+     "lens maker formula",
+     "astronomical telescope magnification",
+     "spherical mirror image formation",
+     "refraction at spherical surface",
+     "combination of thin lenses",
+     "apparent depth",
+     "compound microscope magnification"
+    ]
+   },
+   {
+    "t": "Wave optics",
+    "w": 1.3,
+    "sub": [
+     "YDSE fringe width and intensity",
+     "YDSE with slab or changed medium",
+     "diffraction minima",
+     "polarisation and Malus law",
+     "Huygens principle and refraction",
+     "Brewster angle",
+     "resolving power"
+    ],
+    "no_numeric": [
+     "Huygens principle and refraction"
+    ]
+   },
+   {
+    "t": "Dual nature of matter and radiation",
+    "w": 1.0,
+    "sub": [
+     "photoelectric effect stopping potential",
+     "de Broglie wavelength ratios",
+     "threshold frequency",
+     "photon flux and intensity",
+     "photoelectric current vs intensity graphs",
+     "de Broglie wavelength of accelerated electron"
+    ],
+    "no_numeric": [
+     "photoelectric current vs intensity graphs"
+    ]
+   },
+   {
+    "t": "Atoms and nuclei",
+    "w": 1.3,
+    "sub": [
+     "Bohr model energy levels",
+     "photon emission recoil",
+     "radioactive decay and activity",
+     "nuclear radius and binding energy",
+     "hydrogen spectral series wavelengths",
+     "mass defect and Q value",
+     "half-life and mean life",
+     "alpha particle scattering distance of closest approach"
+    ]
+   },
+   {
+    "t": "Semiconductor electronics",
+    "w": 1.0,
+    "sub": [
+     "logic gate truth tables",
+     "p-n junction biasing",
+     "diode circuits",
+     "Zener diode regulation",
+     "transistor as amplifier (current gain)",
+     "rectifier output frequency"
+    ],
+    "no_numeric": [
+     "p-n junction biasing"
+    ]
+   }
+  ],
+  "chemistry": [
+   {
+    "t": "Some basic concepts (mole concept)",
+    "w": 1.2,
+    "sub": [
+     "empirical formula from percentage composition",
+     "molar mass from gas density",
+     "stoichiometry and limiting reagent",
+     "molarity, molality and mole fraction interconversion",
+     "percentage purity and yield",
+     "equivalent volumes of gases (reacting volumes)"
+    ]
+   },
+   {
+    "t": "Atomic structure",
+    "w": 1.1,
+    "sub": [
+     "Bohr radius of hydrogen-like ions",
+     "quantum numbers of valence electron",
+     "energy difference of radiation",
+     "de Broglie wavelength and uncertainty principle",
+     "photoelectric effect for metals",
+     "orbital nodes (radial and angular)",
+     "Aufbau exceptions and electronic configuration"
+    ],
+    "no_numeric": [
+     "Aufbau exceptions and electronic configuration"
+    ]
+   },
+   {
+    "t": "Classification of elements and periodicity",
+    "w": 1.1,
+    "sub": [
+     "electron gain enthalpy order",
+     "melting point trends",
+     "electronegativity order",
+     "ionisation enthalpy",
+     "atomic and ionic radii order",
+     "isoelectronic species size",
+     "periodic trends of oxides"
+    ],
+    "no_numeric": [
+     "atomic and ionic radii order",
+     "electron gain enthalpy order",
+     "electronegativity order",
+     "isoelectronic species size",
+     "melting point trends",
+     "periodic trends of oxides"
+    ]
+   },
+   {
+    "t": "Chemical bonding and molecular structure",
+    "w": 1.3,
+    "sub": [
+     "hybridisation and shape (VSEPR)",
+     "MOT bond order and magnetism of O2 species",
+     "bond angles of hydrides",
+     "dipole moment",
+     "formal charge and resonance",
+     "hydrogen bonding effects",
+     "bond order and bond length (non-O2 species)",
+     "ionic character and Fajans rules"
+    ],
+    "no_numeric": [
+     "bond angles of hydrides",
+     "formal charge and resonance",
+     "hybridisation and shape (VSEPR)",
+     "hydrogen bonding effects",
+     "ionic character and Fajans rules"
+    ]
+   },
+   {
+    "t": "States of matter and thermodynamics",
+    "w": 1.2,
+    "sub": [
+     "enthalpy of atomisation / formation from data",
+     "relation between dH and dU",
+     "Gibbs energy and spontaneity",
+     "gas laws",
+     "Hess law calculations",
+     "entropy change in phase transitions",
+     "work in isothermal reversible expansion",
+     "bond enthalpy and reaction enthalpy"
+    ]
+   },
+   {
+    "t": "Equilibrium (chemical and ionic)",
+    "w": 1.4,
+    "sub": [
+     "Kp and Kc calculations",
+     "solubility product and molar solubility",
+     "pH of acid-base mixtures",
+     "relative strength of acids",
+     "Le Chatelier principle",
+     "buffer pH (Henderson equation)",
+     "salt hydrolysis pH",
+     "common ion effect",
+     "degree of dissociation from Kc"
+    ],
+    "no_numeric": [
+     "Le Chatelier principle"
+    ]
+   },
+   {
+    "t": "Redox and electrochemistry",
+    "w": 1.3,
+    "sub": [
+     "E cell and Nernst equation",
+     "standard Gibbs energy from E cell",
+     "molar conductivity vs concentration",
+     "standard reduction potentials ordering",
+     "balancing redox and oxidation numbers",
+     "Faraday laws of electrolysis",
+     "Kohlrausch law",
+     "concentration cells"
+    ]
+   },
+   {
+    "t": "Chemical kinetics",
+    "w": 1.0,
+    "sub": [
+     "half-life of zero and first order reactions",
+     "rate law and order",
+     "temperature dependence",
+     "integrated rate law calculations",
+     "Arrhenius activation energy from two temperatures",
+     "pseudo first order reactions"
+    ]
+   },
+   {
+    "t": "Solutions and colligative properties",
+    "w": 1.0,
+    "sub": [
+     "van't Hoff factor from freezing point",
+     "osmotic pressure comparisons",
+     "Raoult's law",
+     "relative lowering of vapour pressure",
+     "elevation of boiling point",
+     "Henry law",
+     "ideal and non-ideal solutions (deviations)"
+    ],
+    "no_numeric": [
+     "ideal and non-ideal solutions (deviations)"
+    ]
+   },
+   {
+    "t": "Solid state and surface chemistry",
+    "w": 0.8,
+    "sub": [
+     "fcc / bcc density and edge length",
+     "adsorption",
+     "packing efficiency and voids",
+     "point defects",
+     "colloids: types, properties and coagulation (Hardy-Schulze)",
+     "Freundlich adsorption isotherm",
+     "catalysis"
+    ],
+    "no_numeric": [
+     "catalysis",
+     "colloids: types, properties and coagulation (Hardy-Schulze)",
+     "point defects"
+    ]
+   },
+   {
+    "t": "s- and p-block elements",
+    "w": 1.0,
+    "sub": [
+     "xenon fluorides composition",
+     "group 13 hydroxides acidity",
+     "nitrogen family hydrides",
+     "oxides and oxoacids",
+     "alkali metal properties and anomalies",
+     "boron and aluminium compounds",
+     "oxides of nitrogen",
+     "interhalogen compounds",
+     "structures of oxoacids of sulphur and phosphorus",
+     "noble gas compounds"
+    ],
+    "no_numeric": [
+     "alkali metal properties and anomalies",
+     "boron and aluminium compounds",
+     "group 13 hydroxides acidity",
+     "interhalogen compounds",
+     "nitrogen family hydrides",
+     "noble gas compounds",
+     "oxides and oxoacids",
+     "oxides of nitrogen",
+     "structures of oxoacids of sulphur and phosphorus",
+     "xenon fluorides composition"
+    ]
+   },
+   {
+    "t": "d- and f-block elements",
+    "w": 1.0,
+    "sub": [
+     "coloured ions",
+     "lanthanide contraction and oxidation states",
+     "KMnO4 / K2Cr2O7 preparation",
+     "magnetic moment of transition ions",
+     "oxidation states of 3d series",
+     "actinoids vs lanthanoids",
+     "catalytic and interstitial properties"
+    ],
+    "no_numeric": [
+     "actinoids vs lanthanoids",
+     "catalytic and interstitial properties",
+     "coloured ions",
+     "lanthanide contraction and oxidation states"
+    ]
+   },
+   {
+    "t": "Coordination compounds",
+    "w": 1.2,
+    "sub": [
+     "crystal field splitting and spectrochemical series",
+     "isomerism (fac-mer, geometrical)",
+     "magnetic moment and valence electrons",
+     "IUPAC nomenclature",
+     "Werner theory and conductivity",
+     "VBT hybridisation of complexes",
+     "linkage and ionisation isomerism",
+     "stability of complexes and chelate effect"
+    ],
+    "no_numeric": [
+     "IUPAC nomenclature",
+     "VBT hybridisation of complexes",
+     "Werner theory and conductivity",
+     "linkage and ionisation isomerism",
+     "stability of complexes and chelate effect"
+    ]
+   },
+   {
+    "t": "General organic chemistry and purification",
+    "w": 1.1,
+    "sub": [
+     "stability of carbanions/carbocations",
+     "acidity of alpha hydrogens",
+     "sodium fusion test",
+     "chromatography and techniques",
+     "inductive, resonance and hyperconjugation effects",
+     "IUPAC nomenclature of organic compounds",
+     "Kjeldahl and Dumas estimation",
+     "Lassaigne test results"
+    ],
+    "no_numeric": [
+     "IUPAC nomenclature of organic compounds",
+     "Lassaigne test results",
+     "acidity of alpha hydrogens",
+     "chromatography and techniques",
+     "inductive, resonance and hyperconjugation effects",
+     "stability of carbanions/carbocations"
+    ]
+   },
+   {
+    "t": "Isomerism and stereochemistry",
+    "w": 1.0,
+    "sub": [
+     "optical activity",
+     "absolute configuration R/S",
+     "geometrical isomerism",
+     "structural isomer counting",
+     "number of stereoisomers",
+     "chirality and meso compounds"
+    ],
+    "no_numeric": [
+     "absolute configuration R/S",
+     "chirality and meso compounds",
+     "geometrical isomerism"
+    ]
+   },
+   {
+    "t": "Hydrocarbons",
+    "w": 0.9,
+    "sub": [
+     "free radical halogenation products",
+     "aromaticity",
+     "electrophilic substitution reactivity",
+     "ozonolysis products",
+     "Markovnikov and anti-Markovnikov addition",
+     "acidity of alkynes",
+     "Friedel-Crafts and directing effects",
+     "conformations of ethane"
+    ],
+    "no_numeric": [
+     "Friedel-Crafts and directing effects",
+     "Markovnikov and anti-Markovnikov addition",
+     "acidity of alkynes",
+     "aromaticity",
+     "conformations of ethane",
+     "electrophilic substitution reactivity"
+    ]
+   },
+   {
+    "t": "Haloalkanes and haloarenes",
+    "w": 1.0,
+    "sub": [
+     "SN1/SN2 reactivity order",
+     "elimination with alcoholic KOH",
+     "leaving group ability",
+     "nucleophilic aromatic substitution conditions",
+     "Grignard reagent reactions",
+     "stereochemistry of SN1 and SN2",
+     "preparation from alcohols"
+    ],
+    "no_numeric": [
+     "SN1/SN2 reactivity order",
+     "leaving group ability",
+     "nucleophilic aromatic substitution conditions",
+     "stereochemistry of SN1 and SN2"
+    ]
+   },
+   {
+    "t": "Alcohols, phenols and ethers",
+    "w": 1.1,
+    "sub": [
+     "Reimer-Tiemann reaction",
+     "preparation of alcohols",
+     "Williamson synthesis",
+     "cleavage of ethers by HI",
+     "acidity of phenols",
+     "Lucas test and alcohol classes",
+     "dehydration of alcohols",
+     "oxidation of alcohols",
+     "Kolbe reaction"
+    ],
+    "no_numeric": [
+     "Lucas test and alcohol classes",
+     "Reimer-Tiemann reaction",
+     "Williamson synthesis",
+     "acidity of phenols",
+     "preparation of alcohols"
+    ]
+   },
+   {
+    "t": "Aldehydes, ketones and carboxylic acids",
+    "w": 1.2,
+    "sub": [
+     "Rosenmund reduction",
+     "2,4-DNP and Tollens test",
+     "named reaction sequences (identify X)",
+     "acidity of carboxylic acids",
+     "aldol and Cannizzaro reactions",
+     "nucleophilic addition reactivity order",
+     "Clemmensen and Wolff-Kishner reductions",
+     "HVZ reaction",
+     "decarboxylation"
+    ],
+    "no_numeric": [
+     "2,4-DNP and Tollens test",
+     "Rosenmund reduction",
+     "acidity of carboxylic acids",
+     "nucleophilic addition reactivity order"
+    ]
+   },
+   {
+    "t": "Amines and nitrogen compounds",
+    "w": 0.9,
+    "sub": [
+     "basic strength order",
+     "diazotisation sequences",
+     "Hoffmann bromamide",
+     "Gabriel phthalimide synthesis",
+     "Hinsberg test",
+     "carbylamine reaction",
+     "azo coupling"
+    ],
+    "no_numeric": [
+     "Gabriel phthalimide synthesis",
+     "Hinsberg test",
+     "Hoffmann bromamide",
+     "azo coupling",
+     "basic strength order",
+     "carbylamine reaction"
+    ]
+   },
+   {
+    "t": "Biomolecules, polymers and everyday chemistry",
+    "w": 1.0,
+    "sub": [
+     "enzymes",
+     "carbohydrates and glyceraldehyde configuration",
+     "antihistamines and antiseptics",
+     "environmental chemistry",
+     "amino acids and peptide bonds",
+     "nucleic acids and bases",
+     "vitamins and deficiency diseases",
+     "addition and condensation polymers",
+     "monomers of common polymers",
+     "proteins structure and denaturation"
+    ],
+    "no_numeric": [
+     "addition and condensation polymers",
+     "amino acids and peptide bonds",
+     "antihistamines and antiseptics",
+     "carbohydrates and glyceraldehyde configuration",
+     "environmental chemistry",
+     "enzymes",
+     "monomers of common polymers",
+     "nucleic acids and bases",
+     "proteins structure and denaturation",
+     "vitamins and deficiency diseases"
+    ]
+   }
+  ],
+  "mathematics": [
+   {
+    "t": "Sets, relations and functions",
+    "w": 2.6,
+    "sub": [
+     "domain and range",
+     "types of relations",
+     "power set and set operations",
+     "one-one/onto functions and inverse",
+     "composition of functions",
+     "equivalence relations and classes",
+     "periodic and even/odd functions",
+     "greatest integer and fractional part functions"
+    ]
+   },
+   {
+    "t": "Trigonometry",
+    "w": 2.2,
+    "sub": [
+     "compound angles",
+     "trigonometric equations general solution",
+     "values of trig ratios",
+     "properties of triangles",
+     "maximum and minimum of trig expressions",
+     "heights and distances",
+     "sine and cosine rule",
+     "multiple and sub-multiple angles"
+    ]
+   },
+   {
+    "t": "Inverse trigonometric functions",
+    "w": 1.1,
+    "sub": [
+     "simplification of ITF expressions",
+     "solving ITF equations",
+     "principal values",
+     "sum of inverse tangents"
+    ]
+   },
+   {
+    "t": "Complex numbers",
+    "w": 1.6,
+    "sub": [
+     "real/imaginary part",
+     "argument and locus",
+     "modulus properties",
+     "conjugates and powers of i",
+     "cube roots of unity",
+     "polar form and De Moivre",
+     "square roots of complex numbers"
+    ]
+   },
+   {
+    "t": "Quadratic equations and inequalities",
+    "w": 2.0,
+    "sub": [
+     "roots and symmetric functions",
+     "range of k for real roots",
+     "linear and modulus inequalities",
+     "common roots of two quadratics",
+     "location of roots",
+     "equations reducible to quadratic"
+    ]
+   },
+   {
+    "t": "Sequences and series",
+    "w": 1.4,
+    "sub": [
+     "AP with conditions",
+     "GP and infinite GP",
+     "ratio of sums of APs",
+     "sum of special series (n, n^2, n^3)",
+     "AM-GM inequality",
+     "arithmetico-geometric series",
+     "HP and means"
+    ]
+   },
+   {
+    "t": "Permutations and combinations",
+    "w": 1.8,
+    "sub": [
+     "forming numbers with digits",
+     "selection with constraints",
+     "arrangement of letters with repetition",
+     "circular permutations",
+     "distribution into groups",
+     "geometric counting (lines, triangles, diagonals)",
+     "number of divisors"
+    ]
+   },
+   {
+    "t": "Binomial theorem",
+    "w": 1.3,
+    "sub": [
+     "coefficient of x^k",
+     "greatest term / coefficient",
+     "sum of coefficients",
+     "middle term",
+     "term independent of x",
+     "remainder by binomial expansion"
+    ]
+   },
+   {
+    "t": "Probability",
+    "w": 2.2,
+    "sub": [
+     "conditional probability and Bayes theorem",
+     "independent events",
+     "selection from bags",
+     "random selection from sets",
+     "binomial distribution",
+     "random variable mean and variance",
+     "total probability"
+    ]
+   },
+   {
+    "t": "Statistics",
+    "w": 1.6,
+    "sub": [
+     "mean deviation about mean/median",
+     "variance and standard deviation",
+     "combined mean and SD",
+     "median and mode of grouped data",
+     "effect of change of origin and scale"
+    ]
+   },
+   {
+    "t": "Matrices and determinants",
+    "w": 1.6,
+    "sub": [
+     "adjoint and determinant properties",
+     "skew-symmetric matrices counting",
+     "system of linear equations consistency",
+     "inverse of a matrix",
+     "properties of determinants (row operations)",
+     "area of triangle using determinants",
+     "matrix powers and idempotent / nilpotent"
+    ]
+   },
+   {
+    "t": "Limits and continuity",
+    "w": 1.5,
+    "sub": [
+     "trigonometric limits",
+     "L'Hospital type limits",
+     "continuity and differentiability of |x| functions",
+     "standard limits (e^x, log, power)",
+     "limits at infinity",
+     "value making function continuous"
+    ]
+   },
+   {
+    "t": "Differentiation",
+    "w": 0.8,
+    "sub": [
+     "implicit differentiation",
+     "parametric derivatives",
+     "derivative of inverse trig and log functions",
+     "logarithmic differentiation",
+     "higher order derivatives"
+    ]
+   },
+   {
+    "t": "Application of derivatives",
+    "w": 1.8,
+    "sub": [
+     "maxima and minima",
+     "increasing/decreasing intervals",
+     "tangent and normal",
+     "rate of change",
+     "Rolle and mean value theorem",
+     "approximation using differentials",
+     "optimisation word problems"
+    ]
+   },
+   {
+    "t": "Integrals",
+    "w": 2.6,
+    "sub": [
+     "indefinite integrals by substitution",
+     "partial fractions",
+     "definite integral properties",
+     "trigonometric integrals",
+     "integration by parts",
+     "standard forms (1/(a^2+x^2), sqrt)",
+     "definite integral as limit of sum",
+     "integrals with modulus and greatest integer"
+    ]
+   },
+   {
+    "t": "Area under curves",
+    "w": 1.6,
+    "sub": [
+     "area between curves",
+     "area of region in first quadrant",
+     "area bounded by parabola and line",
+     "area of circle / ellipse segments"
+    ]
+   },
+   {
+    "t": "Differential equations",
+    "w": 1.8,
+    "sub": [
+     "order and degree / forming DE",
+     "linear DE integrating factor",
+     "variable separable and homogeneous",
+     "growth and decay applications",
+     "exact form by inspection"
+    ]
+   },
+   {
+    "t": "Straight lines and pair of lines",
+    "w": 1.6,
+    "sub": [
+     "equation with intercept conditions",
+     "angle between pair of lines",
+     "parallelogram / rhombus vertices",
+     "distance between parallel lines",
+     "foot of perpendicular and image of point",
+     "concurrency of lines",
+     "angle bisectors"
+    ]
+   },
+   {
+    "t": "Circles",
+    "w": 1.2,
+    "sub": [
+     "chord of contact",
+     "locus of midpoint of chord",
+     "circle touching lines",
+     "tangent length and power of point",
+     "intersection of two circles / common chord",
+     "equation from three conditions",
+     "family of circles"
+    ]
+   },
+   {
+    "t": "Conic sections",
+    "w": 2.2,
+    "sub": [
+     "parabola directrix and focus",
+     "ellipse eccentricity",
+     "tangent to hyperbola",
+     "focal chord of parabola",
+     "normal to parabola",
+     "ellipse tangent condition",
+     "rectangular hyperbola",
+     "latus rectum and directrix of ellipse/hyperbola"
+    ]
+   },
+   {
+    "t": "Vector algebra",
+    "w": 1.8,
+    "sub": [
+     "scalar triple product",
+     "unit vectors and angles",
+     "collinearity of position vectors",
+     "vector product and area",
+     "projection of a vector",
+     "coplanarity of vectors",
+     "vector triple product"
+    ]
+   },
+   {
+    "t": "Three-dimensional geometry",
+    "w": 1.9,
+    "sub": [
+     "direction cosines",
+     "distance of point from plane/line",
+     "ratio of division by coordinate planes",
+     "plane through intersection of planes",
+     "angle between line and plane",
+     "shortest distance between skew lines",
+     "image of point in plane",
+     "equation of plane through three points"
+    ]
+   }
+  ]
+ },
+ "qtypes": {
+  "physics": [
+   {
+    "q": "numerical_mcq",
+    "w": 0.62,
+    "desc": "Numerical problem with four numerical options (with units)."
+   },
+   {
+    "q": "conceptual_mcq",
+    "w": 0.2,
+    "desc": "Conceptual / ratio / proportionality question with symbolic or short-text options."
+   },
+   {
+    "q": "statement_based",
+    "w": 0.06,
+    "desc": "'Consider the following statements and select the correct option' style."
+   },
+   {
+    "q": "figure_based",
+    "w": 0.12,
+    "desc": "Question that needs a diagram or graph (incline, circuit, graph, YDSE); supply a figure spec."
+   }
+  ],
+  "chemistry": [
+   {
+    "q": "conceptual_mcq",
+    "w": 0.38,
+    "desc": "Single-correct conceptual question (orders, trends, which-of-the-following)."
+   },
+   {
+    "q": "numerical_mcq",
+    "w": 0.24,
+    "desc": "Numerical problem with four numerical options."
+   },
+   {
+    "q": "match_list",
+    "w": 0.12,
+    "desc": "Match List-I with List-II (4 rows each, A-D with I-IV); options are mappings like 'A-II, B-IV, C-I, D-III'."
+   },
+   {
+    "q": "statement_based",
+    "w": 0.1,
+    "desc": "'Identify the correct/incorrect statements' or Statement I / Statement II or Assertion-Reason."
+   },
+   {
+    "q": "reaction_identify",
+    "w": 0.34,
+    "only_topics": [
+     "General organic chemistry and purification",
+     "Hydrocarbons",
+     "Haloalkanes and haloarenes",
+     "Alcohols, phenols and ethers",
+     "Aldehydes, ketones and carboxylic acids",
+     "Amines and nitrogen compounds",
+     "Biomolecules, polymers and everyday chemistry",
+     "s- and p-block elements",
+     "d- and f-block elements"
+    ],
+    "desc": "Reaction sequence 'Identify X / Z / major product'. The stem MUST show the reaction: reactant (name, condensed formula or [[smiles:...]] structure) and reagents written over arrows with $\\xrightarrow{...}$, or a chem figure scheme. For organic products prefer [[smiles:...]] structures as the four options. Not for trends, definitions or calculations."
+   }
+  ],
+  "mathematics": [
+   {
+    "q": "numerical_mcq",
+    "w": 0.8,
+    "desc": "Standard single-correct problem with four numeric or expression options."
+   },
+   {
+    "q": "conceptual_mcq",
+    "w": 0.15,
+    "desc": "Property / theory question whose four options are different mathematical statements or expressions (e.g. which relation holds, which function is one-one, nature of roots). Never four copies of one sentence that differ only in a number - ask for that number directly instead."
+   },
+   {
+    "q": "statement_based",
+    "w": 0.05,
+    "desc": "Statement 1 / Statement 2 true-false style."
+   }
+  ]
+ },
+ "english_slots": [
+  {
+   "qtype": "idiom",
+   "topic": "Idioms and phrases",
+   "desc": "A sentence containing an idiom; ask for its meaning. Options are meanings."
+  },
+  {
+   "qtype": "antonym",
+   "topic": "Vocabulary",
+   "desc": "'Choose the word opposite in meaning to the word given in capital.' followed by one CAPITALISED word."
+  },
+  {
+   "qtype": "synonym",
+   "topic": "Vocabulary",
+   "desc": "'Choose the word which is nearest in meaning to the given word.' followed by one word."
+  },
+  {
+   "qtype": "fill_blank",
+   "topic": "Sentence completion",
+   "desc": "'Choose the most effective word from the given options to fill in the blank and to make the sentence meaningfully complete.' Blank written as ____."
+  },
+  {
+   "qtype": "fill_blank",
+   "topic": "Sentence completion",
+   "desc": "Same as above with a different, more academic sentence."
+  },
+  {
+   "qtype": "error_spotting",
+   "topic": "Grammar",
+   "desc": "'In the questions given below, find out the part of the sentence which contains an error.' Sentence split into (A)(B)(C) parts with option (D) 'No error'."
+  },
+  {
+   "qtype": "error_spotting",
+   "topic": "Grammar",
+   "desc": "Same as above with a different grammatical rule (inversion, subject-verb agreement, tense, preposition)."
+  },
+  {
+   "qtype": "sentence_improvement",
+   "topic": "Grammar",
+   "desc": "'In the question below, a part of the sentence is underlined. Below are given alternatives to the underlined part which may improve the sentence. Choose the correct alternative. In case no improvement is needed, choose No improvement.' Underline using <u>..</u>."
+  }
+ ],
+ "english_tail_variants": [
+  [
+   {
+    "qtype": "para_jumble",
+    "topic": "Sentence arrangement",
+    "desc": "'In the question given below, the 1st and the last sentences of the passage are numbered 1 and 6. The rest of the passage is split into four parts and named P, Q, R and S. These four parts are not given in their proper order. Read the sentences and find out which of the four combinations is correct.' Options are orders such as 'QPSR'."
+   },
+   {
+    "qtype": "para_jumble",
+    "topic": "Sentence arrangement",
+    "desc": "Second para-jumble on a different theme (science, society, history)."
+   }
+  ],
+  [
+   {
+    "qtype": "reading_comprehension",
+    "topic": "Reading comprehension",
+    "desc": "A ~180-word passage followed by a question on its main idea.",
+    "group": "rc1"
+   },
+   {
+    "qtype": "reading_comprehension",
+    "topic": "Reading comprehension",
+    "desc": "Second question on the same passage (inference or vocabulary in context).",
+    "group": "rc1"
+   }
+  ],
+  [
+   {
+    "qtype": "para_jumble",
+    "topic": "Sentence arrangement",
+    "desc": "Para-jumble as described (1 and 6 fixed; P, Q, R, S to order)."
+   },
+   {
+    "qtype": "sentence_improvement",
+    "topic": "Grammar",
+    "desc": "Dangling modifier or parallelism sentence; choose the best rewrite of the whole sentence."
+   }
+  ]
+ ],
+ "reasoning": {
+  "figure_count_range": [
+   6,
+   8
+  ],
+  "text_pool": [
+   {
+    "qtype": "letter_analogy",
+    "topic": "Analogy",
+    "w": 1.3,
+    "desc": "Letter-cluster analogy (two 4-letter clusters related by a shift rule, find the cluster that pairs with a third) or word-rearrangement analogy (a 6-letter word and its rearrangement; apply the same rearrangement to another word). Invent your own letters and words."
+   },
+   {
+    "qtype": "coding_decoding",
+    "topic": "Coding-decoding",
+    "w": 1.6,
+    "desc": "Letter-shift or letter-to-number coding of one word, applied to another word of the same length; or a word-code language (three short coded sentences sharing words). Invent your own words and codes."
+   },
+   {
+    "qtype": "odd_one_out",
+    "topic": "Classification",
+    "w": 1.4,
+    "desc": "Four words/numbers/letter groups, three alike; choose the odd one."
+   },
+   {
+    "qtype": "letter_series",
+    "topic": "Series",
+    "w": 1.0,
+    "desc": "'Which one set of letters when sequentially placed at the gaps in the given letter series shall complete it?' with _ gaps."
+   },
+   {
+    "qtype": "alphanumeric_series",
+    "topic": "Series",
+    "w": 1.0,
+    "desc": "Next term of an alphanumeric series of 3-4 terms where letters and numbers each follow their own rule. Invent your own terms."
+   },
+   {
+    "qtype": "number_series",
+    "topic": "Series",
+    "w": 0.8,
+    "desc": "Missing number in a numeric series."
+   },
+   {
+    "qtype": "blood_relation",
+    "topic": "Blood relations",
+    "w": 1.8,
+    "desc": "'Pointing to a woman, X said ...' or coded family statements. Ask relation."
+   },
+   {
+    "qtype": "syllogism",
+    "topic": "Syllogism",
+    "w": 1.6,
+    "desc": "'Statements: ... Conclusions: I. ... II. ...' with standard options '(A) Only conclusion I follows (B) Only conclusion II follows (C) Either I or II follows (D) Neither I nor II follows' or the I-to-IV variant."
+   },
+   {
+    "qtype": "dictionary_order",
+    "topic": "Alphabetical order",
+    "w": 0.8,
+    "desc": "Arrange given words as in an English dictionary; options are digit sequences."
+   },
+   {
+    "qtype": "word_formation",
+    "topic": "Word formation",
+    "w": 0.9,
+    "desc": "'Select the word which cannot be formed using the letters of the given word <WORD>.' Choose your own 8-12 letter <WORD>; exactly one option needs a letter (or a repeat) that <WORD> lacks."
+   },
+   {
+    "qtype": "logical_sequence",
+    "topic": "Logical sequence of words",
+    "w": 0.8,
+    "desc": "Arrange the given words (1-5) in a meaningful sequence; options are digit orders."
+   },
+   {
+    "qtype": "missing_number_grid",
+    "topic": "Missing number",
+    "w": 1.0,
+    "desc": "A 3x3 table of numbers (markdown table) with one '?' following a row/column rule."
+   }
+  ],
+  "figure_pool": [
+   {
+    "generator": "paper_punch",
+    "topic": "Paper folding and punching",
+    "w": 1.4
+   },
+   {
+    "generator": "cube_dice",
+    "topic": "Cube and dice",
+    "w": 1.3
+   },
+   {
+    "generator": "mirror_image",
+    "topic": "Mirror image",
+    "w": 1.1
+   },
+   {
+    "generator": "figure_series",
+    "topic": "Figure series",
+    "w": 1.4
+   },
+   {
+    "generator": "odd_figure",
+    "topic": "Odd figure out",
+    "w": 1.0
+   },
+   {
+    "generator": "pattern_completion",
+    "topic": "Pattern completion",
+    "w": 1.2
+   },
+   {
+    "generator": "counting_figures",
+    "topic": "Counting figures",
+    "w": 0.8
+   }
+  ]
+ }
+}

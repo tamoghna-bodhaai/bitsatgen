@@ -1,0 +1,88 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 100,
+  "stem": "If $\\frac{x+3}{(1-x)^2(1+x^2)}=\\frac{A}{1-x}+\\frac{B}{(1-x)^2}+\\frac{Cx+D}{2(1+x^2)}$ then $B^2+C^2+D^2=$",
+  "options": [
+   "$\\frac{3}{4}$",
+   "$4\\frac{1}{2}$",
+   "$14$",
+   "$4$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 101,
+  "stem": "$\\int_{-\\frac{\\pi}{3}}^{\\frac{\\pi}{3}}\\frac{x+\\frac{\\pi}{2}}{2-\\sin x}\\,dx=$",
+  "options": [
+   "$\\frac{\\pi^2}{6\\sqrt{3}}$",
+   "$\\frac{\\pi}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{\\sqrt{3}}{\\sqrt{2}}\\right)$",
+   "$\\frac{\\pi^2}{3\\sqrt{2}}$",
+   "$\\frac{\\pi}{2}\\tan^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right)$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 102,
+  "stem": "If $f:\\mathbb{R}-\\left\\{\\frac{2a}{3}\\right\\}\\to\\mathbb{R}$ is a function defined by $f(x)=\\frac{2x+a}{3x-2a}$ and $(f\\circ f)(x)=x$ for all $x\\in\\mathbb{R}-\\left\\{\\frac{2a}{3}\\right\\}$, then find $f(3)$.",
+  "options": [
+   "$3$",
+   "$7$",
+   "$1$",
+   "$9$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 103,
+  "stem": "The sum of the coefficients of fractional powers of $x$ in the expansion of $(1-3x^{\\frac{1}{2}})^{2026}$ is",
+  "options": [
+   "$2^{2025}-2^{2026}$",
+   "$2^{2025}(2^{2026}-1)$",
+   "$2^{2025}(1-2^{2026})$",
+   "$2^{2026}-2^{2025}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 104,
+  "stem": "Let $A(1,2)$ and $C(3,4)$ be the end points of one of the diagonals of a square $ABCD$. If $B(\\alpha,\\beta)$ and $D(\\gamma,\\delta)$ are the end points of the other diagonal of this square, then find the value of $\\alpha+\\beta-\\gamma+\\delta$.",
+  "options": [
+   "$0$",
+   "$6$",
+   "$8$",
+   "$4$"
+  ],
+  "answer": "C",
+  "solution": "Slope of $AC=\\frac{4-2}{3-1}=1$. $AC$ makes $45^\\circ$ with x-axis and y-axis. $BC\\parallel AD$. $BC$ is parallel to y-axis. $AB\\parallel x$-axis. $B(3,2),D(1,4)$. $\\alpha=3,\\beta=2,\\gamma=1,\\delta=4$. $\\alpha+\\beta-\\gamma+\\delta=8$.",
+  "has_figure": true
+ },
+ {
+  "number": 105,
+  "stem": "Two adjacent sides of a parallelogram $ABCD$ are $x-y+1=0$ and $3x-y=9$. If one of its diagonals $7x-5y+3=0$, then the equation of the other diagonal is",
+  "options": [
+   "$x-3y+13=0$",
+   "$5x+7y=13$",
+   "$x+y-2=0$",
+   "$x+3y=4$"
+  ],
+  "answer": "A",
+  "solution": "Two adjacent sides of a parallelogram $ABCD$ are given by the equations: $x-y+1=0\\Rightarrow y=x+1$ .....(i) $3x-y=9$ ...(ii) Substitute the value of $y$ from the first equation into the second: $3x-(x+1)=9\\Rightarrow 2x=10\\Rightarrow x=5$. So, $y=5+1=6$. Thus, the sides intersect at point $A(5,6)$.",
+  "has_figure": true
+ }
+]

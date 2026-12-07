@@ -1,0 +1,88 @@
+[
+ {
+  "number": 30,
+  "stem": "Two long current carrying conductors are placed parallel to each other at a distance of $8\\,\\mathrm{cm}$ between them. The magnitude of magnetic field produced at mid-point between the two conductors due to current flowing in them is $300\\,\\mu\\mathrm{T}$. The equal current flowing in the two conductors is:\n[June 2022 : 29 June Shift 2]",
+  "options": [
+   "$30\\,\\mathrm{A}$ in the same direction.",
+   "$30\\,\\mathrm{A}$ in the opposite direction.",
+   "$60\\,\\mathrm{A}$ in the opposite direction.",
+   "$300\\,\\mathrm{A}$ in the opposite direction."
+  ],
+  "answer": "B",
+  "solution": "$B$ at $O = 2\\frac{\\mu_0 I}{2\\pi r}$\n\n$\\frac{2\\times4\\pi\\times10^{-7} I}{2\\pi\\,4\\times10^{-2}}=3\\times10^{-4}\\,\\mathrm{T}$\n\n$I=30\\,\\mathrm{A}$ in opp. direction",
+  "has_figure": true
+ },
+ {
+  "number": 31,
+  "stem": "Transition metal complex with highest value of crystal field splitting ($\\Delta_o$) will be",
+  "options": [
+   "$[\\mathrm{Cr}(\\mathrm{H_2O})_6]^{3+}$",
+   "$[\\mathrm{Mo}(\\mathrm{H_2O})_6]^{3+}$",
+   "$[\\mathrm{Fe}(\\mathrm{H_2O})_6]^{3+}$",
+   "$[\\mathrm{Os}(\\mathrm{H_2O})_6]^{3+}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 32,
+  "stem": "The large difference between the melting and boiling points of oxygen and sulphur may be explained on the basis of",
+  "options": [
+   "Atomic size",
+   "Atomicity",
+   "Electronegativity",
+   "Electronegativity?"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 33,
+  "stem": "The molar solubility (s) of zirconium phosphate with molecular formula $(\\mathrm{Zr}^{4+})_3(\\mathrm{PO_4}^{3-})_4$ is given by relation: [... ]",
+  "options": [
+   "$\\left(\\frac{K_{sp}}{6912}\\right)^{\\frac{1}{7}}$",
+   "$\\left(\\frac{K_{sp}}{5348}\\right)^{\\frac{1}{6}}$",
+   "$\\left(\\frac{K_{sp}}{8435}\\right)^{\\frac{1}{7}}$",
+   "$\\left(\\frac{K_{sp}}{9612}\\right)^{\\frac{1}{3}}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 34,
+  "stem": "Which of the following is NOT a correct method of the preparation of benzylamine from cyanobenzene?",
+  "options": [
+   "$\\mathrm{H_2/Ni}$",
+   "(i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_3O^+}$ (iii) $\\mathrm{NaBH_4}$",
+   "(i) $\\mathrm{SnCl_2 + HCl\\ (gas)}$",
+   "(i) $\\mathrm{HCl/H_2O}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 35,
+  "stem": "A vessel at $1000\\,\\mathrm{K}$ contains $\\mathrm{CO_2}$ with a pressure of $0.5\\,\\mathrm{atm}$. Some of $\\mathrm{CO_2}$ is converted into CO on addition of graphite. If total pressure at equilibrium is $0.8\\,\\mathrm{atm}$, then $K_p$ is:",
+  "options": [
+   "$0.18\\,\\mathrm{atm}$",
+   "$1.8\\,\\mathrm{atm}$",
+   "$0.3\\,\\mathrm{atm}$",
+   "$3\\,\\mathrm{atm}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 36,
+  "stem": "Which of the following compounds will give silver m[... ]",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

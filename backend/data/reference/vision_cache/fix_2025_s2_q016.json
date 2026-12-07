@@ -1,0 +1,12 @@
+{
+ "stem": "A car moves at a speed of $20\\,\\mathrm{ms^{-1}}$ on a banked track describes an arc of a circle of radius $40\\sqrt{3}\\,\\mathrm{m}$. The angle of banking is $(g=10\\,\\mathrm{ms^{-2}})$",
+ "options": [
+  "$25^\\circ$",
+  "$60^\\circ$",
+  "$45^\\circ$",
+  "$30^\\circ$"
+ ],
+ "solution": "$\\tan\\theta=\\frac{v^2}{rg}$",
+ "figure_description": null,
+ "complete": true
+}

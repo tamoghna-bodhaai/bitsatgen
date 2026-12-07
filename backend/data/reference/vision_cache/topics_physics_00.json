@@ -1,0 +1,104 @@
+{
+ "labels": [
+  {
+   "i": 0,
+   "topic": "Electromagnetic induction and AC"
+  },
+  {
+   "i": 1,
+   "topic": "Gravitation"
+  },
+  {
+   "i": 2,
+   "topic": "Centre of mass and rotational motion"
+  },
+  {
+   "i": 3,
+   "topic": "Current electricity"
+  },
+  {
+   "i": 4,
+   "topic": "Thermodynamics"
+  },
+  {
+   "i": 5,
+   "topic": "Electrostatics"
+  },
+  {
+   "i": 6,
+   "topic": "Work, energy, power and collisions"
+  },
+  {
+   "i": 7,
+   "topic": "Atoms and nuclei"
+  },
+  {
+   "i": 8,
+   "topic": "Units, dimensions and errors"
+  },
+  {
+   "i": 9,
+   "topic": "Work, energy, power and collisions"
+  },
+  {
+   "i": 10,
+   "topic": "Circular motion"
+  },
+  {
+   "i": 11,
+   "topic": "Dual nature of matter and radiation"
+  },
+  {
+   "i": 12,
+   "topic": "Oscillations"
+  },
+  {
+   "i": 13,
+   "topic": "Kinematics"
+  },
+  {
+   "i": 14,
+   "topic": "Wave optics"
+  },
+  {
+   "i": 15,
+   "topic": "Electrostatics"
+  },
+  {
+   "i": 16,
+   "topic": "Kinematics"
+  },
+  {
+   "i": 17,
+   "topic": "Capacitance"
+  },
+  {
+   "i": 18,
+   "topic": "Waves and sound"
+  },
+  {
+   "i": 19,
+   "topic": "Laws of motion and friction"
+  },
+  {
+   "i": 20,
+   "topic": "Mechanical properties of solids"
+  },
+  {
+   "i": 21,
+   "topic": "Ray optics"
+  },
+  {
+   "i": 22,
+   "topic": "Kinetic theory of gases"
+  },
+  {
+   "i": 23,
+   "topic": "Ray optics"
+  },
+  {
+   "i": 24,
+   "topic": "Electrostatics"
+  }
+ ]
+}

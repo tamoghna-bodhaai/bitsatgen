@@ -1,0 +1,75 @@
+[
+ {
+  "number": null,
+  "stem": "Centre of mass of system depends upon position and masses of particle. Also, it depends upon relative distance between particles.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 19,
+  "stem": "The electric intensity due to a dipole of length $10\\ \\mathrm{cm}$ and having a charge of $500\\mu\\mathrm{C}$, at a point on the axis at a distance $20\\ \\mathrm{cm}$ from one of the charges in air, is",
+  "options": [
+   "$6.25\\times10^{7}\\ \\mathrm{N/C}$",
+   "$9.28\\times10^{7}\\ \\mathrm{N/C}$",
+   "$13.1\\times10^{11}\\ \\mathrm{N/C}$",
+   "$20.5\\times10^{7}\\ \\mathrm{N/C}$"
+  ],
+  "answer": "A",
+  "solution": "Length of the dipole $(2l)=10\\ \\mathrm{cm}=0.1\\ \\mathrm{m}$ or $l=0.05\\ \\mathrm{m}$. Charge on the dipole $(q)=500\\mu\\mathrm{C}=500\\times10^{-6}\\ \\mathrm{C}$ and distance of the point on the axis from the midpoint of the dipole $(r)=20+5=25\\ \\mathrm{cm}=0.25\\ \\mathrm{m}$. We know that the electric field intensity due to dipole on the given point $(E)$\n\\[=\\frac{1}{4\\pi\\epsilon_0}\\times\\frac{2(q\\cdot2l)r}{(r^2-l^2)^2}\\]\n\\[=9\\times10^9\\times\\frac{2(500\\times10^{-6}\\times0.1)\\times0.25}{[(0.25)^2-(0.05)^2]^2}\\]\n\\[=6.25\\times10^7\\ \\mathrm{N/C}\\]",
+  "has_figure": false
+ },
+ {
+  "number": 20,
+  "stem": "Focal length of a convex lens of refractive index $1.5$ is $2\\ \\mathrm{cm}$. Focal length of lens when immersed in a liquid of refractive index of $1.25$ will be",
+  "options": [
+   "$10\\ \\mathrm{cm}$",
+   "$2.5\\ \\mathrm{cm}$",
+   "$5\\ \\mathrm{cm}$",
+   "$7.5\\ \\mathrm{cm}$"
+  ],
+  "answer": "C",
+  "solution": "\\[\\frac{f_l}{f_a}=\\frac{\\mu_{lg}-1}{\\mu_{ag}-1}=\\frac{\\frac{\\mu_{ag}}{\\mu_{al}}-1}{\\mu_{ag}-1}\\Rightarrow\\frac{f_l}{2}=\\frac{\\frac{1.5}{1.25}-1}{1.5-1}\\Rightarrow f_l=5\\ \\mathrm{cm}\\]",
+  "has_figure": false
+ },
+ {
+  "number": 21,
+  "stem": "A square loop of side $1\\ \\mathrm{m}$ and resistance $1\\Omega$ is placed in a magnetic field of $0.5\\ \\mathrm{T}$. If the plane of loop is perpendicular to the direction of magnetic field, the magnetic flux through the loop is:",
+  "options": [
+   "$0.5$ weber",
+   "$1$ weber",
+   "Zero weber",
+   "$2$ weber"
+  ],
+  "answer": "A",
+  "solution": "$B=0.5\\ \\mathrm{T}$. Angle between $\\vec{B}$ & $\\vec{A}$ is zero.\\n\\[\\phi=B.A.\\cos 0\\]\\n\\[=0.5\\times(1)\\times1\\]\\n\\[=0.5\\ \\mathrm{Wb}\\]",
+  "has_figure": true
+ },
+ {
+  "number": 22,
+  "stem": "From Ampere's circuital law for a long straight wire circular cross-section carrying a steady current, the variation of magnetic field in the inside and outside region of the wire is:",
+  "options": [
+   "a linearly increasing function of distance upto the boundary of the wire and then linearly decreasing in the outside region.",
+   "a linearly increasing function of distance $r$ upto the boundary of the wire and then decreasing one with $1/r$ dependence for the outside region.",
+   "a linearly decreasing function of distance upto boundary of the wire and then a linearly increasing one for the outside region.",
+   "uniform and remains constant for both the regions"
+  ],
+  "answer": "B",
+  "solution": "[Graph shown: $B\\propto r$ up to $r=R$; beyond $r=R$, $B\\propto\\frac{1}{r}$.]",
+  "has_figure": true
+ },
+ {
+  "number": 23,
+  "stem": "In a reverse-biased diode, when the applied voltage changes by $1\\ \\mathrm{V}$, the current is found to change by $0.5\\mu[...]$ The reverse bias resistance of the diode is",
+  "options": [
+   "$2\\times10^5\\Omega$",
+   "$2\\times10^6\\Omega$",
+   "$200\\Omega$",
+   "$2\\Omega$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

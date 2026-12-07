@@ -1,0 +1,101 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "We know that, Breaking stress $=\\frac{Breaking\\ force}{Area\\ of\\ cross-section}$ When length of the wire changes, area of crosssection remains same. Hence, breaking force will be same when length changes.",
+  "has_figure": false
+ },
+ {
+  "number": 23,
+  "stem": "Suppose we have an airplane, the compass in the plane indicates that it is headed due east and is moving through air with speed $215\\ \\mathrm{km/h}$. A steady wind of $65\\ \\mathrm{km/h}$ is blowing due north. What is the speed of the plane with respect to the ground?",
+  "options": [
+   "$215\\ \\mathrm{km/h}$",
+   "$225\\ \\mathrm{km/h}$",
+   "$280\\ \\mathrm{km/h}$",
+   "$150\\ \\mathrm{km/h}$"
+  ],
+  "answer": "B",
+  "solution": "$v=\\sqrt{215^2+65^2}\\approx 225\\ \\mathrm{km/h}$",
+  "has_figure": false
+ },
+ {
+  "number": 24,
+  "stem": "The following circuit represents",
+  "options": [
+   "OR gate",
+   "AND gate",
+   "NAND gate",
+   "None of these"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 25,
+  "stem": "A hydrogen atom at rest emits a photon of wavelength $122\\ \\mathrm{nm}$. Then the recoil speed of the hydrogen atom is approximately:",
+  "options": [
+   "$3.25\\ \\mathrm{m/s}$",
+   "$6.5\\ \\mathrm{m/s}$",
+   "$1.75\\ \\mathrm{m/s}$",
+   "$4.5\\ \\mathrm{m/s}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 26,
+  "stem": "A plumb line is suspended from a ceiling of a car moving with horizontal acceleration $a$. What will be the angle of inclination with vertical?",
+  "options": [
+   "$\\tan^{-1}(a/g)$",
+   "$\\tan^{-1}(g/a)$",
+   "$\\cos^{-1}(a/g)$",
+   "$\\cos^{-1}(g/a)$"
+  ],
+  "answer": "A",
+  "solution": "When car moves towards right with acceleration $a$ then due to pseudo force the plumb line will tilt in backward direction making an angle $\\theta$ with vertical From the figure $\\tan\\theta=\\frac{a}{g}$ $\\therefore\\ \\theta=\\tan^{-1}\\left(\\frac{a}{g}\\right)$",
+  "has_figure": true
+ },
+ {
+  "number": 27,
+  "stem": "The activity of a radioactive material is $2.56\\times10^{-3}\\ \\mathrm{Ci}$. If the half life of the material is 5 days, after how many days the activity will become $2\\times10^{-5}\\ \\mathrm{Ci}$?",
+  "options": [
+   "30 days",
+   "35 days",
+   "40 days",
+   "25 days"
+  ],
+  "answer": "B",
+  "solution": "$\\frac{A}{A_0}=\\frac{N}{N_0}$ $\\frac{2\\times10^{-5}}{2.56\\times10^{-3}}=\\frac{N}{N_0}$ $\\frac{N}{N_0}=\\frac{1}{128}\\Rightarrow N=\\frac{N_0}{128}$ After 7 half lives activity comes down to given value $T=7\\times5=35$ days",
+  "has_figure": false
+ },
+ {
+  "number": 28,
+  "stem": "The current $i$ in the network is:",
+  "options": [
+   "$0.2\\ \\mathrm{A}$",
+   "$0.6\\ \\mathrm{A}$",
+   "$0.3\\ \\mathrm{A}$",
+   "$0\\ \\mathrm{A}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 29,
+  "stem": "In an A.C. circuit, a resistance of $R$ ohm is connected in series with an inductance $L$. If phase angle between voltage and current is $45$ degree, what is the value of inductive reactance?",
+  "options": [
+   "$R/4$",
+   "$R/2$",
+   "$R$",
+   "$R/8$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ }
+]

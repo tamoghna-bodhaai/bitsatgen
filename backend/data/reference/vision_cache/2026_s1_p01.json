@@ -1,0 +1,93 @@
+[
+ {
+  "number": 1,
+  "stem": "An ideal gas is enclosed in a cylinder at pressure of $2\\,\\mathrm{atm}$ and temperature, $300\\,\\mathrm{K}$. The mean time between two successive collisions is $6\\times10^{-8}\\,\\mathrm{s}$. If the pressure is doubled and temperature is increased to $500\\,\\mathrm{K}$, the mean time between two successive collisions will be close to:\n[2019 : 12 Jan Shift 2]",
+  "options": [
+   "$4\\times10^{-8}\\,\\mathrm{s}$",
+   "$3\\times10^{-6}\\,\\mathrm{s}$",
+   "$2\\times10^{-7}\\,\\mathrm{s}$",
+   "$0.5\\times10^{-8}\\,\\mathrm{s}$"
+  ],
+  "answer": "A",
+  "solution": "$t\\propto\\frac{\\text{Volume}}{\\text{velocity}}\\quad\\text{volume}\\propto\\frac{T}{P}\\quad\\frac{t_1}{6\\times10^{-8}}=\\frac{\\sqrt{500}}{2P}\\times\\frac{P}{\\sqrt{300}}\\quad t_1=3.8\\times10^{-8}\\approx4\\times10^{-8}$",
+  "has_figure": false
+ },
+ {
+  "number": 2,
+  "stem": "Proton with kinetic energy of $1\\,\\mathrm{MeV}$ moves from south to north. It gets an acceleration of $10^{12}\\,\\mathrm{m/s^2}$ by an applied magnetic field (west to east). The value of magnetic field: (Rest mass of proton is $1.6\\times10^{-27}\\,\\mathrm{kg}$)",
+  "options": [
+   "$0.71\\,\\mathrm{mT}$",
+   "$7.1\\,\\mathrm{mT}$",
+   "$0.071\\,\\mathrm{mT}$",
+   "$71\\,\\mathrm{mT}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 3,
+  "stem": "A stone is thrown vertically upward. On its way up it passes point $A$ with speed of $v$, and point $B$, $3\\,\\mathrm{m}$ higher than $A$, with speed $\\frac{v}{2}$. The maximum height reached by stone above point $B$ is:",
+  "options": [
+   "$1\\,\\mathrm{m}$",
+   "$2\\,\\mathrm{m}$",
+   "$3\\,\\mathrm{m}$",
+   "$5\\,\\mathrm{m}$"
+  ],
+  "answer": "A",
+  "solution": "$\\left(\\frac{v}{2}\\right)^2=v^2-2g\\times3$\n\n$\\therefore\\ v=\\sqrt{8g}$\n\nIf $h$ is the further height, then\n\n$0=\\left(\\frac{v}{2}\\right)^2-2gh$\n\n$\\therefore\\ h=\\frac{v^2}{8g}=\\frac{8g}{8g}=1\\,\\mathrm{m}$",
+  "has_figure": false
+ },
+ {
+  "number": 4,
+  "stem": "A sphere of radius $R$ has a volume density of charge $\\rho=kr$, where $r$ is the distance from the centre of the sphere and $k$ is constant. The magnitude of the electric field which exists at the surface of the sphere is given by ($\\varepsilon_0=$ permittivity of the free space)",
+  "options": [
+   "$\\frac{4\\pi kR^4}{3\\varepsilon_0}$",
+   "$\\frac{kR}{3\\varepsilon_0}$",
+   "$\\frac{4\\pi kR}{\\varepsilon_0}$",
+   "$\\frac{kR^2}{4\\varepsilon_0}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 5,
+  "stem": "A cylinder with fixed capacity of $67.2\\,\\mathrm{l}$ contains helium gas at STP. The amount of heat needed to raise the temperature of the gas by $20^\\circ\\mathrm{C}$ is : [Given that $R=8.31\\,\\mathrm{Jmol^{-1}K^{-1}}$]",
+  "options": [
+   "$350\\,\\mathrm{J}$",
+   "$374\\,\\mathrm{J}$",
+   "$748\\,\\mathrm{J}$",
+   "$700\\,\\mathrm{J}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 6,
+  "stem": "A light wave is incident normally on a glass slab of refractive index $1.5$. If $4\\%$ of light gets reflected and the amplitude of the electric field of the incident light is $30\\,\\mathrm{V/m}$, then the amplitude of the electric field for the wave propagating in the glass medium will be:",
+  "options": [
+   "$10\\,\\mathrm{V/m}$",
+   "$24\\,\\mathrm{V/m}$",
+   "$30\\,\\mathrm{V/m}$",
+   "$6\\,\\mathrm{V/m}$"
+  ],
+  "answer": "B",
+  "solution": "$P_{refracted}=\\frac{96}{100}P_I\\Rightarrow K_2A_t^2=\\frac{96}{100}K_1A_i^2$\n\n$\\Rightarrow n_2A_t^2=\\frac{96}{100}n_1A_i^2$\n\n$\\Rightarrow A_t^2=\\frac{96}{100}\\times\\frac{1}{\\frac{3}{2}}\\times(30)^2$\n\n$A_t=\\sqrt{\\frac{64}{100}\\times(30)^2}=24$",
+  "has_figure": false
+ },
+ {
+  "number": 7,
+  "stem": "A block kept on a rough inclined plane, as shown in the figure, remains at rest up to a maximum force $2\\,\\mathrm{N}$ down the inclined plane. The maximum external force up the inclined plane that does not move the block is $10\\,\\mathrm{N}$. The coefficient of static friction between the block and the plane is: [Take $g=10\\,\\mathrm{m/s^2}$]",
+  "options": [
+   "$\\frac{\\sqrt{3}}{2}$",
+   "$\\frac{\\sqrt{3}}{4}$",
+   "$\\frac{1}{2}$",
+   "$\\frac{2}{3}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ }
+]

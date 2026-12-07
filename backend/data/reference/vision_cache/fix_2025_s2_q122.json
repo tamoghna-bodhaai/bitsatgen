@@ -1,0 +1,12 @@
+{
+ "stem": "The height of the cylinder of maximum volume that be inscribed in a sphere of radius $a$ is",
+ "options": [
+  "$\\frac{a}{\\sqrt{3}}$",
+  "$\\frac{2a}{\\sqrt{3}}$",
+  "$\\frac{3}{2}a$",
+  "None"
+ ],
+ "solution": "If $a$ is the radius of sphere and $h$ the height of cylinder, then from adjacent figure,\\n\\nr^2+(h^2/4)=a^2\\ or\\ h^2=4(a^2-r^2)$\\n\\nNow, $V=\\pi r^2h=\\pi\\left(a^2-\\frac{1}{4}h^2\\right)h=\\pi\\left(a^2h-\\frac{1}{4}h^3\\right)$ $\\Rightarrow\\frac{dV}{dh}=\\pi\\left(a^2-\\frac{3}{4}h^2\\right)=0$ (for maximum or minimum). This gives $h=(2/\\sqrt{3})a$ for which $d^2V/dh^2=-6h/4<0$. Hence, $V$ is maximum when $h=2a/\\sqrt{3}$.",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "$[\\mathrm{Fe(H_2O)_6}]^{2+}$ and $[\\mathrm{Fe(CN)_6}]^{4-}$ differ in :",
+ "options": [
+  "geometry, magnetic moment",
+  "geometry, hybridization",
+  "magnetic moment, colour",
+  "hybridization, number of d-electrons"
+ ],
+ "solution": "Fe$^{2+}$ in $[\\mathrm{Fe(H_2O)_6}]^{2+}$;",
+ "figure_description": null,
+ "complete": true
+}

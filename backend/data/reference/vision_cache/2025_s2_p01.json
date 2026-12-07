@@ -1,0 +1,88 @@
+[
+ {
+  "number": 1,
+  "stem": "Three identical bars A, B and C are made of different magnetic materials. When kept in a uniform magnetic field, the field lines around them look as follows: Make the correspondence of these bars with their material being diamagnetic (D), ferromagnetic (F) and paramagnetic (P):",
+  "options": [
+   "$A \\leftrightarrow D, B \\leftrightarrow P, C \\leftrightarrow F$",
+   "$A \\leftrightarrow F, B \\leftrightarrow D, C \\leftrightarrow P$",
+   "$A \\leftrightarrow P, B \\leftrightarrow F, C \\leftrightarrow D$",
+   "$A \\leftrightarrow F, B \\leftrightarrow P, C \\leftrightarrow D$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 2,
+  "stem": "If $\\vec{F}$ is the force acting on a particle having position vector $\\vec{r}$ and $\\vec{\\tau}$ be the torque of this force about the origin, then:",
+  "options": [
+   "$\\vec{r} \\cdot \\vec{\\tau} > 0$ and $\\vec{F} \\cdot \\vec{\\tau} < 0$",
+   "$\\vec{r} \\cdot \\vec{\\tau} = 0$ and $\\vec{F} \\cdot \\vec{\\tau} = 0$",
+   "$\\vec{r} \\cdot \\vec{\\tau} = 0$ and $\\vec{F} \\cdot \\vec{\\tau} \\ne 0$",
+   "$\\vec{r} \\cdot \\vec{\\tau} \\ne 0$ and $\\vec{F} \\cdot \\vec{\\tau} = 0$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 3,
+  "stem": "A 12 V, 60 W lamp is connected to the secondary of a step-down transformer, whose primary is connected to ac mains of 220 V. Assuming the transformer to be ideal, what is the current in the primary winding?",
+  "options": [
+   "$0.27\\,\\mathrm{A}$",
+   "$2.7\\,\\mathrm{A}$",
+   "$3.7\\,\\mathrm{A}$",
+   "$0.37\\,\\mathrm{A}$"
+  ],
+  "answer": "A",
+  "solution": "As transformer is ideal and for ideal transformer $P_{input}=P_{output}$ $\\therefore\\ (VI)_{in}=60 \\Rightarrow 220 \\times I=60$ $\\therefore\\ I=0.27\\,\\mathrm{A}$",
+  "has_figure": true
+ },
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "As transformer is ideal and for ideal transformer $P_{input}=P_{output}$ $\\therefore\\ (VI)_{in}=60 \\Rightarrow 220 \\times I=60$ $\\therefore\\ I=0.27\\,\\mathrm{A}$",
+  "has_figure": false
+ },
+ {
+  "number": 4,
+  "stem": "A block of mass $M$ is pulled along a horizontal friction surface by a rope of mass $m$. If a force $P$ is applied at the free end of the rope, the force exerted by the rope on the block is",
+  "options": [
+   "$\\frac{Pm}{M+m}$",
+   "$\\frac{Pm}{M-m}$",
+   "$P$",
+   "$\\frac{PM}{M+m}$"
+  ],
+  "answer": "D",
+  "solution": "Taking the rope and the block as a system we get $P=(m+M)a$ $\\therefore\\ a=\\frac{P}{m+M}$ Taking the block as a system, we get $T=Ma$ $\\therefore\\ T=\\frac{MP}{m+M}$",
+  "has_figure": true
+ },
+ {
+  "number": 5,
+  "stem": "A closed organ pipe has a fundamental frequency of [...] kHz. The number of overtones that can be distinctly h[...] by a person with this organ pipe will be: (Assume that highest frequency of person can hear up to 20,000 Hz)",
+  "options": [
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 6,
+  "stem": "Light of frequency 1.5 times the threshold frequency is incident on a photosensitive material. What will be the photoelectric current if the frequency is halved and intensit[...] doubled?",
+  "options": [
+   "four times",
+   "one-fourth",
+   "zero",
+   "doubled"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ }
+]

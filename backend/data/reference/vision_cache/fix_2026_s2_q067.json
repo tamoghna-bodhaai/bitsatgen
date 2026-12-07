@@ -1,0 +1,12 @@
+{
+ "stem": "In the sentences given below, find out the part which contains an error:",
+ "options": [
+  "The report recommends that the department should reconsider",
+  "its current policy in view of the evidence",
+  "that has emerged since the investigation began.",
+  "No error"
+ ],
+ "solution": "The sentence is grammatically acceptable: \"The report recommends that the department should reconsider its current policy...\" The use of should after recommend is a recognised construction, particularly in British English and formal usage. Therefore, there is no error.",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "The ratio in which the YZ-plane divide the line segment formed by joining the points $(-2,4,7)$ and $(3,-5,8)$ is $2:m$. The value of $m$ is",
+ "options": [
+  "$2$",
+  "$3$",
+  "$4$",
+  "$1$"
+ ],
+ "solution": "Let the points be $A(-2,4,7)$ and $B(3,-5,8)$ on YZ-plane, $x$-coordinate $=0$. Let the ratio be $K:1$. The coordinates of $C$ are $\\left(\\frac{3K-2}{K+1},\\frac{-5K+4}{K+1},\\frac{8K+7}{K+1}\\right)$. Clearly $\\frac{3K-2}{K+1}=0\\Rightarrow 3K=2\\Rightarrow K=\\frac{2}{3}$. Hence required ratio $2:3$.",
+ "figure_description": "A horizontal line segment runs from A on the left to B on the right, with C at the point where it crosses a vertical rectangular plane labeled “YZ-plane” and “x = 0.” A is labeled $(-2,4,7)$ and B is labeled $(3,-5,8)$. The segment from A to C is marked K, and the segment from C to B is marked 1.",
+ "complete": true
+}

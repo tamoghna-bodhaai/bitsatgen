@@ -1,0 +1,12 @@
+{
+ "stem": "The area bounded by curves $(x-1)^2+y^2=1$ and $x^2+y^2=1$ is",
+ "options": [
+  "$\\left(\\frac{2\\pi}{3}-\\frac{\\sqrt{3}}{2}\\right)$",
+  "$\\frac{2\\pi}{3}$",
+  "$\\frac{\\sqrt{3}}{2}$",
+  "$\\frac{2\\pi}{3}+\\frac{\\sqrt{3}}{2}$"
+ ],
+ "solution": "Given circles are $x^2+y^2=1$ ...(i) and $(x-1)^2+y^2=1$ ...(ii) Centre of (i) is $O(0,0)$ and radius $=1$ Both these circles are symmetrical about x-axis. solving (i) and (ii), we get, $-2x+1=0\\Rightarrow x=\\frac{1}{2}$ then $y^2=1-\\left(\\frac{1}{2}\\right)^2=\\frac{3}{4}\\Rightarrow y=\\frac{\\sqrt{3}}{2}$ $\\therefore$ The points of intersection are $P\\left(\\frac{1}{2},\\frac{\\sqrt{3}}{2}\\right)$ and $Q\\left(\\frac{1}{2},-\\frac{\\sqrt{3}}{2}\\right)$ It is clear from the figure that the shaded portion is the region whose area is required. $\\therefore$ Required area = area OQAPO $=2\\times$ area of the region OLAP $=2\\times($ area of the region OLPO + area of LAPL$)$ $=2\\left[\\int_0^{1/2}\\sqrt{1-(x-1)^2}\\,dx+\\int_{1/2}^{1}\\sqrt{1-x^2}\\,dx\\right]$ $=2\\left[\\frac{(x-1)\\sqrt{1-(x-1)^2}}{2}+\\frac{1}{2}",
+ "figure_description": null,
+ "complete": false
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "This reduction reaction is known as:",
+ "options": [
+  "Rosenmund reduction",
+  "Wolff-Kishner reduction",
+  "Stephen reduction",
+  "Etard reduction"
+ ],
+ "solution": "It is known as rosenmund reduction that is the partial reduction of acid chloride to aldehyde",
+ "figure_description": "A benzene ring attached to a carbonyl carbon bearing Cl (C₆H₅COCl) is shown on the left. A right-pointing reaction arrow is labelled H₂ above and Pd-BaSO₄ below. On the right is a benzene ring attached to a CHO group (C₆H₅CHO).",
+ "complete": true
+}

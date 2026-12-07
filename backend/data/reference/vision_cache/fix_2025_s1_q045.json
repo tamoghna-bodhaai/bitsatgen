@@ -1,0 +1,12 @@
+{
+ "stem": "In the given conversion the compound A is :",
+ "options": [
+  "Bromine replaced by lithium; phenolic $mathrm{OH}$ group unchanged",
+  "Bromine replaced by lithium; phenolic group is $mathrm{OLi}$",
+  "Bromine retained; phenolic group is $mathrm{OC(CH_3)_3}$",
+  "Bromine replaced by $mathrm{C(CH_3)_3}$; phenolic $mathrm{OH}$ group unchanged"
+ ],
+ "solution": "$mathrm{(CH_3)_3CLi}$ acts as a base or it can give halogen exchange reaction",
+ "figure_description": "The reaction shows a benzene ring bearing adjacent Br and OH substituents, treated with $(CH_3)_3CLi$ to form compound A. A subsequent arrow labeled (i) $CO_2$, (ii) $H_3O^+$ leads to a benzene ring bearing adjacent COOH and OH substituents. Four structural choices for A are shown: (A) adjacent Li and OH; (B) adjacent Li and OLi; (C) adjacent Br and $OC(CH_3)_3$; (D) adjacent $C(CH_3)_3$ and OH.",
+ "complete": true
+}

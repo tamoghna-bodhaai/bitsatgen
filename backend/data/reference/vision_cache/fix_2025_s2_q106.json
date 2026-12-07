@@ -1,0 +1,12 @@
+{
+ "stem": "A line makes the same angle $\\theta$ with each of the x and axes. If the angle $\\beta$, which it makes with the y-axis, is such that $\\sin^2\\beta=3\\sin^2\\theta$, then $\\cos^2\\theta$ equals:",
+ "options": [
+  "$\\frac{2}{5}$",
+  "$\\frac{1}{5}$",
+  "$\\frac{3}{5}$",
+  "$\\frac{2}{3}$"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

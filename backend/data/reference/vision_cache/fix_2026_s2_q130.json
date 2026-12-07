@@ -1,0 +1,12 @@
+{
+ "stem": "The area (in sq. units) of the region bounded by the curve $x^2=4y$ and the straight line $x=4y-2$ :",
+ "options": [
+  "$\\frac{5}{4}$",
+  "$\\frac{9}{8}$",
+  "$\\frac{3}{4}$",
+  "$\\frac{7}{8}$"
+ ],
+ "solution": "$x=4y-2\\ \\&\\ x^2=4y\\Rightarrow x^2=x+2\\Rightarrow x^2-x-2=0$ $x=2,-1$ So, $\\int_{-1}^{2}\\left(\\frac{x+2}{4}-\\frac{x^2}{4}\\right)dx=\\frac{9}{8}$",
+ "figure_description": "An unlabeled coordinate sketch with a horizontal x-axis and a vertical y-axis crossing at the origin, with no tick marks or values. An upward-opening parabola with vertex at the origin represents $x^2=4y$. A straight line with positive slope represents $x=4y-2$ and intersects the parabola at two points, one to the left and one to the right of the vertical axis. The region between the line above and the parabola below, from their left intersection to their right intersection, is shaded.",
+ "complete": true
+}

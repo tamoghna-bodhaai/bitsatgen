@@ -1,0 +1,12 @@
+{
+ "stem": "The function $f(x)=xe^{x(1-x)}, x\\in R$, is:",
+ "options": [
+  "increasing in $(-\\frac{1}{2},1)$",
+  "decreasing in $(\\frac{1}{2},2)$",
+  "increasing in $(-1,-\\frac{1}{2})$",
+  "decreasing in $(-\\frac{1}{2},\\frac{1}{2})$"
+ ],
+ "solution": "$f(x)=xe^{x(1-x)}$; $f'(x)=-e^{x(1-x)}(2x+1)(x-1)=0$. $x=1,-\\frac{1}{2}$. Sign chart: $(-\\infty,-\\frac{1}{2})$ is $-$, $(-\\frac{1}{2},1)$ is $+$, and $(1,\\infty)$ is $-$. $\\therefore f(x)$ is increasing in $(-\\frac{1}{2},1)$",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "As shown in the figure, a battery of emf $\\epsilon$ is connected to an inductor $L$ and resistance $R$ in series. The switch is closed at $t=0$. The total charge that flows from the battery between $t=0$ and $t=t_c$ ($t_c$ is the time constant of the circuit) is:",
+ "options": [
+  "$\\frac{\\epsilon R}{eL^2}$",
+  "$\\frac{\\epsilon L}{R^2}\\left(1-\\frac{1}{e}\\right)$",
+  "$\\frac{\\epsilon L}{R^2}$",
+  "$\\frac{\\epsilon R}{eL^2}$"
+ ],
+ "solution": "For series connection of a resistor and inductor, time variation of current is $I=I_0\\left(1-e^{-t/t_c}\\right)$ Here, $t_c=\\frac{L}{R}$ $q=\\int_{0}^{t_c} i\\,dt$ $\\Rightarrow q=\\int_{0}^{t_c}\\frac{E}{R}\\left(1-e^{-t/t_c}\\right)dt$ $\\Rightarrow q=\\frac{E}{R}\\left[t+t_c e^{-t/t_c}\\right]_{0}^{t_c}$ $\\Rightarrow q=\\frac{E}{R}\\left[t_c+\\frac{t_c}{e}-t_c\\right]$ $\\Rightarrow q=\\frac{E}{R}\\frac{L}{R e}\\;::\\;q=\\frac{EL}{R^2e}$",
+ "figure_description": "A rectangular series circuit. Along the top branch, an inductor labeled L is to the left of a resistor labeled R. On the bottom branch is a battery labeled ε, with the longer plate on the left and shorter plate on the right, and a switch labeled S to its right. The switch is drawn open. Wires connect the components around the loop.",
+ "complete": true
+}

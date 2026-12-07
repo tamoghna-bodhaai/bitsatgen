@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "$\n\\text{Bromobenzene} \\\\xrightarrow[\\mathrm{H_2SO_4}]{\\mathrm{SO_3}} A\\;\\text{(Major product)} \\\\xrightarrow{\\mathrm{Br_2,Fe}} B\\;\\text{(Major product)}$",
+  "options": [
+   "A: A is 2-bromobenzenesulfonic acid; B is 2,3-dibromobenzenesulfonic acid.",
+   "A: A is 4-bromobenzenesulfonic acid; B is 2,4-dibromobenzenesulfonic acid.",
+   "A: A is 2-bromobenzenesulfonic acid; B is 2,5-dibromobenzenesulfonic acid.",
+   "A: A is 4-bromobenzenesulfonic acid; B is 3,4-dibromobenzenesulfonic acid."
+  ],
+  "answer": "B",
+  "solution": "Both reactions are electrophilic substitution reaction first is sulphonation and second is halogenation. Bromine is o- and p-directing and gives a para product (major) while $\\mathrm{SO_3H}$ is meta directing and so cumulative directive influence of $-\\mathrm{Br}$ and $\\mathrm{SO_3H}$ give the final product (B).",
+  "has_figure": true
+ },
+ {
+  "number": 54,
+  "stem": "While titrating dilute HCl solution with aqueous NaOH, which of the following will not be required?",
+  "options": [
+   "Burette and porcelain tile",
+   "Pipette and distilled water",
+   "Clamp and phenolphthalein",
+   "Bunsen burner and measuring cylinder"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 55,
+  "stem": "In sodium fusion test of organic compounds, the nitrogen of the organic compound is converted into",
+  "options": [
+   "Sodamide",
+   "Sodium cyanide",
+   "Sodium nitrite",
+   "Sodium nitrate"
+  ],
+  "answer": "B",
+  "solution": "When the nitrogen containing compound is heated with sodium, the nitrogen and carbon of organic compound converted into sodium cyanide.\n\n$\\mathrm{Na + C + N \\longrightarrow NaCN}$\n\nFrom organic compound",
+  "has_figure": true
+ },
+ {
+  "number": 56,
+  "stem": "The incorrect statements regarding enzymes are:\n(A) Enzymes are biocatalysts.\n(B) Enzymes are non-specific and can catalyse different [...] kinds of reactions.\n(C) Most Enzymes are globular proteins.\n(D) Enzyme - oxidase catalyses the hydrolysis of ma[...]\nChoose the correct answer from the option given below:",
+  "options": [
+   "(B) and (C)",
+   "(B), (C) and (D)",
+   "(B) and (D)",
+   "(A), (B) and (C)"
+  ],
+  "answer": "C",
+  "solution": "Directly NCERT Based",
+  "has_figure": false
+ },
+ {
+  "number": 57,
+  "stem": "Which of the following reactions are used in the preparation of aliphatic primary amines?\nI. Gabriel-phthalimide reaction\nII. Hoffmann Bromamide reaction\nIII. Carbylamine reaction\n[...]",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

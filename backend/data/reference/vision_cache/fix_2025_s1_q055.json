@@ -1,0 +1,12 @@
+{
+ "stem": "The molar conductivity for electrolytes A and B are plotted against $C^{1/2}$ as shown below. Electrolytes A and B respectively are:",
+ "options": [
+  "Weak electrolyte weak electrolyte",
+  "Strong electrolyte strong electrolyte",
+  "Weak electrolyte strong electrolyte",
+  "Strong electrolyte weak electrolyte"
+ ],
+ "solution": "",
+ "figure_description": "A graph plots molar conductivity, $\\Lambda_m$ (S cm² mol⁻¹), on the vertical axis against $C^{1/2}$ (mol L⁻¹)^{1/2} on the horizontal axis. The vertical axis has marks at 200 and 400; the horizontal axis has marks at 0, 0.2, and 0.4. Curve A starts high, decreases steeply, crosses curve B near $C^{1/2}=0.2$, then levels off at a low value. Curve B starts at a lower value and decreases gradually, remaining above A after their crossing.",
+ "complete": true
+}

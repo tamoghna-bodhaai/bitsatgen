@@ -1,0 +1,12 @@
+{
+ "stem": "Two identical coils each of self-inductance $L$, are connected in series and placed so close to each other that all the flux from one coil links with the other. The total self-inductance of the system is:",
+ "options": [
+  "$L$",
+  "$2L$",
+  "$3L$",
+  "$4L$"
+ ],
+ "solution": "$M=k\\sqrt{L_1L_2}=L$ $\\phi=LI+LI+2MI=4LI=L_{eq}I$ $L_{eq}=4L$",
+ "figure_description": null,
+ "complete": true
+}

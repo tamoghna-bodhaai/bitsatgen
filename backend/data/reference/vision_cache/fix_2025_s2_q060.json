@@ -1,0 +1,12 @@
+{
+ "stem": "Allyl phenyl ether can be prepared by heating:",
+ "options": [
+  "$\\mathrm{CH_2=CH-Br+C_6H_5-CH_2-ONa}$",
+  "$\\mathrm{C_6H_5Br+CH_2=CH-CH_2-ONa}$",
+  "$\\mathrm{C_6H_5-CH=CH-Br+CH_3-ONa}$",
+  "$\\mathrm{CH_2=CH-CH_2-Br+C_6H_5ONa}$"
+ ],
+ "solution": "$\\mathrm{C_6H_5ONa+CH_2=CH-CH_2-Br\\longrightarrow C_6H_5O-CH_2-CH=CH_2}$ Allyl phenyl ether",
+ "figure_description": null,
+ "complete": true
+}

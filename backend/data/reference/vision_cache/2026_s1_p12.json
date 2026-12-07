@@ -1,0 +1,101 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 63,
+  "stem": "For much of human history, silence was not regarded merely as the absence of sound. It was a deliberate condition in which thought could mature without constant interruption. Monasteries, libraries, and secluded study rooms were designed around this principle, recognising that sustained attention often requires a temporary withdrawal from the noise of ordinary life. Modern societies, however, increasingly treat silence as an uncomfortable void that must be filled with conversation, entertainment, or digital stimulation.\nYet silence can perform a function that noise cannot. It allows individuals to notice subtle distinctions, reconsider habitual assumptions, and listen to thoughts that might otherwise remain submerged beneath continual stimulation. This does not mean that silence is inherently superior to speech or activity. Excessive withdrawal can itself become unproductive, and meaningful dialogue is indispensable to intellectual development. The issue, therefore, is not whether one should choose silence over sound, but whether one possesses the freedom to choose between them.\nIn an environment saturated with competing demands for attention, the ability to remain silent may consequently represent something more significant than personal preference. It may be an exercise in intellectual autonomy—the capacity to determine what deserves one's attention rather than allowing external stimuli to determine it automatically.\nWhich of the following can be most reasonably inferred from the passage?",
+  "options": [
+   "Intellectual autonomy partly depends on an individual's ability to control where attention is directed.",
+   "Modern individuals are incapable of concentrating because they are constantly exposed to noise.",
+   "Historical institutions such as monasteries deliberately discouraged intellectual exchange.",
+   "Meaningful dialogue becomes unnecessary when individuals regularly practise silence."
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 64,
+  "stem": "Choose the word opposite in meaning to the word given in capital.\nOBDURATE",
+  "options": [
+   "Compliant",
+   "Resolute",
+   "Inflexible",
+   "Obstinate"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 65,
+  "stem": "PERSPICACIOUS",
+  "options": [
+   "Impulsive",
+   "Perceptive",
+   "Indifferent",
+   "Gullible"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 66,
+  "stem": "The committee remained ____ despite repeated attempts to persuade its members to reconsider the proposal.",
+  "options": [
+   "amenable",
+   "obsequious",
+   "recalcitrant",
+   "tentative"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 67,
+  "stem": "The researcher refused to draw a definitive conclusi[...] from the preliminary findings, maintaining a suitab[...] attitude until further evidence became available.",
+  "options": [
+   "dogmatic",
+   "presumptuous",
+   "unequivocal",
+   "circumspect"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 68,
+  "stem": "In the questions given below, find out the part of the sen[...] which contains an error.",
+  "options": [
+   "The principal, along with several senior teachers",
+   "have agreed to reconsider",
+   "the proposed changes to the examination schedule",
+   "after receiving feedback from the students."
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 69,
+  "stem": "In the questions given below, find out the part of the sentence which contains an error. No sooner had the negoti[...] begun when the representatives of both parties raised objections to the proposed terms and requested fu[...] clarification.",
+  "options": [
+   "No sooner had the negotiations begun",
+   "when the representatives of both parties",
+   "raised objections to the proposed terms",
+   "and requested further clarification."
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ }
+]

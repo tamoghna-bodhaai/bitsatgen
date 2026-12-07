@@ -1,0 +1,12 @@
+{
+ "stem": "From Ampere's circuital law for a long straight wire circular cross-section carrying a steady current, the variation of magnetic field in the inside and outside region of the wire is:",
+ "options": [
+  "a linearly increasing function of distance upto the boundary of the wire and then linearly decreasing in the outside region.",
+  "a linearly increasing function of distance $r$ upto the boundary of the wire and then decreasing one with $1/r$ dependence for the outside region.",
+  "a linearly decreasing function of distance upto boundary of the wire and then a linearly increasing one for the outside region.",
+  "uniform and remains constant for both the regions"
+ ],
+ "solution": "[Graph shown: $B\\propto r$ up to $r=R$; beyond $r=R$, $B\\propto\\frac{1}{r}$.]",
+ "figure_description": null,
+ "complete": true
+}

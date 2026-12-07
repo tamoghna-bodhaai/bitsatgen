@@ -1,0 +1,12 @@
+{
+ "stem": "At $300\\,\\mathrm{K}$, the density of a certain gaseous molecule at [...] bar is double that of dinitrogen $(\\mathrm{N_2})$ at $4$ bar. The molar mass of the gaseous molecule is:",
+ "options": [
+  "$28\\ \\mathrm{g\\ mol^{-1}}$",
+  "$56\\ \\mathrm{g\\ mol^{-1}}$",
+  "$112\\ \\mathrm{g\\ mol^{-1}}$",
+  "$224\\ \\mathrm{g\\ mol^{-1}}$"
+ ],
+ "solution": "Density $(\\rho)=\\frac{PM}{RT}$ $(1\\mathrm{bar}=0.987\\mathrm{atm})$ $\\rho_{\\mathrm{N_2}}=\\frac{4\\times0.987\\ \\mathrm{atm}\\times28\\ \\mathrm{g/mol}}{R\\times300\\ \\mathrm{K}}$ Let the molar mass of gas be $x$ $\\rho_{\\mathrm{gas}}=\\frac{2\\times0.987\\ \\mathrm{atm}\\times x}{R\\times300\\ \\mathrm{K}}$ Given $\\rho_{\\mathrm{gas}}=\\rho_{\\mathrm{N_2}}\\times2$ $\\frac{2\\times0.987\\ \\mathrm{atm}\\times x}{R\\times300\\ \\mathrm{K}}=\\frac{4\\times0.987\\ \\mathrm{atm}\\times28\\ \\mathrm{g/mol}}{R\\times300}\\times2$ $\\therefore\\ x=112\\ \\mathrm{g/mol}$",
+ "figure_description": null,
+ "complete": false
+}

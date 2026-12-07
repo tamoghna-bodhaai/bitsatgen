@@ -1,0 +1,70 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "N. of fringe(n) $=\\frac{length\\ of\\ segment(x)}{fringe\\ width(\\beta)}$\n$\\Rightarrow n=\\frac{x}{\\beta}$\n$\\Rightarrow x=n\\beta=cons.$\n$\\Rightarrow n_1\\beta_1=n_2\\beta_2$\n$\\Rightarrow n_2=12$",
+  "has_figure": false
+ },
+ {
+  "number": 29,
+  "stem": "In the given figure, a body of mass $M$ is held between two massless springs, on a smooth inclined plane. The free ends of the springs are attached to firm supports. If each spring has spring constant $k$, the frequency of oscillation of given body is:",
+  "options": [
+   "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{Mg\\sin\\alpha}}$",
+   "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{Mg\\sin\\alpha}}$",
+   "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{M}}$",
+   "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{2M}}$"
+  ],
+  "answer": "C",
+  "solution": "(1)\n$K_{eq}=K_1+K_2=K+K=2K$\n$T=2\\pi\\sqrt{\\frac{m}{K_{eq}}}=2\\pi\\sqrt{\\frac{m}{2K}}$\n$f=\\frac{1}{T}=\\frac{1}{2\\pi}\\sqrt{\\frac{2K}{m}}$",
+  "has_figure": true
+ },
+ {
+  "number": 30,
+  "stem": "A parallel plate capacitor has a uniform electric field $E$ in the space between the plates. If the distance between the plates is $d$ and area of each plate is $A$, the energy stored in the capacitor is",
+  "options": [
+   "$\\frac{1}{2}\\varepsilon_0 E^2$",
+   "$\\frac{E^2Ad}{\\varepsilon_0}$",
+   "$\\frac{1}{2}\\varepsilon_0 E^2Ad$",
+   "$\\varepsilon_0 Ead$"
+  ],
+  "answer": "C",
+  "solution": "$U=\\frac{1}{2}CV^2$\n$V=E\\cdot d,\\ C=\\frac{A\\varepsilon_0}{d}$\n$U=\\frac{1}{2}\\frac{A\\varepsilon_0}{d}(Ed)^2=\\frac{1}{2}A\\varepsilon_0 E^2d$.",
+  "has_figure": false
+ },
+ {
+  "number": 31,
+  "stem": "Reaction of trans 2-phenyl 1-bromocyclopentane on r[...]tion with alcoholic KOH produces",
+  "options": [
+   "1-phenylcyclopentene",
+   "3-phenylcyclopente[...]",
+   "4-phenylcyclopentene",
+   "2-phenylcyclopente[...]"
+  ],
+  "answer": "A",
+  "solution": "The reaction is dehydrohalogenation\n[Reaction diagram: alc. KOH produces 1-phenyl cyclopentene]",
+  "has_figure": true
+ },
+ {
+  "number": 32,
+  "stem": "Salicylaldehyde is synthesized from phenol, when rea[...] with",
+  "options": [
+   "$\\mathrm{HCOCl,\\ NaOH}$",
+   "$\\mathrm{CO_2,\\ NaOH}$",
+   "$\\mathrm{CCl_4,\\ NaOH}$",
+   "$\\mathrm{HCCl_3,\\ NaOH}$"
+  ],
+  "answer": "D",
+  "solution": "[Reaction diagram: phenol $\\xrightarrow[3\\mathrm{NaOH}]{\\mathrm{CHCl_3}}$ salicylaldehyde]\n(Reimer-Tiemann reaction)",
+  "has_figure": true
+ },
+ {
+  "number": 33,
+  "stem": "Which of the following are aromatic?",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

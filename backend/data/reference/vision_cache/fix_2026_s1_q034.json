@@ -1,0 +1,12 @@
+{
+ "stem": "What will be the difference between electromagnetic radiation shown in A and B respectively? (i) Velocity (ii) Wavelength (iii) Frequency (iv) Energy",
+ "options": [
+  "(ii) only",
+  "(ii) and (iv)",
+  "(ii), (iii) and (iv)",
+  "(iv) only"
+ ],
+ "solution": "(c) e/m waves shown in figure A has higher wavelength in comparison to e/m waves shown in figure B. Thus these waves also differ in frequency and energy. $v = \\frac{c}{\\lambda}$ $\\Rightarrow\\quad E_1 = \\frac{hc}{\\lambda_1}$ $\\Rightarrow E_2=\\frac{hc}{\\lambda_2}>\\lambda_2\\Rightarrow E_1<E_2$",
+ "figure_description": "Two vertically stacked transverse wave sketches are shown. Each has a vertical double-headed arrow at the left and a horizontal axis with an arrow pointing right. The upper wave is labeled (A) at the right and shows about one and a half cycles; the lower wave is labeled (B) at the right and shows several shorter oscillations. No numerical values or units are marked.",
+ "complete": true
+}

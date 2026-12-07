@@ -1,0 +1,12 @@
+{
+ "stem": "Two uniform brass rods $A$ and $B$ of length $l$ and $2l$ and radii $2r$ and $r$ respectively are heated to the same temperature. The ratio of the increase in the volume of $A$ to that of $B$ is",
+ "options": [
+  "$1:1$",
+  "$1:2$",
+  "$2:1$",
+  "$1:4$"
+ ],
+ "solution": "Let the original temperature be $0^\\circ C$; Volume of\\n$A = l \\times \\pi (2r)^2 = V_1;\\quad V_1' = V_1(1 + \\gamma \\Delta T)$\\n$\\frac{(V_1' - V_1)}{V_1} = \\gamma \\Delta T \\Rightarrow V_1' - V_1 \\propto V_1 \\Rightarrow \\frac{(V_2' - V_2)}{V_2} = \\gamma \\Delta T$\\n$\\Rightarrow V_2' - V_2 \\propto V_2 \\therefore \\frac{\\Delta V_1}{\\Delta V_2} = \\frac{l(2r)^2}{2lr^2} = \\frac{2}{1}$",
+ "figure_description": null,
+ "complete": true
+}

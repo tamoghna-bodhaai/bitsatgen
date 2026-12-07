@@ -1,0 +1,12 @@
+{
+ "stem": "The following circuit represents",
+ "options": [
+  "OR gate",
+  "AND gate",
+  "NAND gate",
+  "None of these"
+ ],
+ "solution": "",
+ "figure_description": "The circuit has inputs A (upper left) and B (lower left). A branches: one path passes through an inverter and enters the upper AND gate; the other runs diagonally to the lower AND gate. B branches: one path passes through an inverter and enters the lower AND gate; the other runs diagonally to the upper AND gate. The diagonal wires cross without connecting. The outputs of the two AND gates feed a final OR gate, whose output is Y on the right.",
+ "complete": true
+}

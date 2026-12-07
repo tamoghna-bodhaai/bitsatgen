@@ -1,0 +1,12 @@
+{
+ "stem": "Identify Z in $\\mathrm{CH_3CH_2CH_2Br \\xrightarrow{aq.NaOH} X \\xrightarrow{Al_2O_3} Y \\xrightarrow{Cl_2} Z}$",
+ "options": [
+  "Mixture of $\\mathrm{CH_3CHClCH_2Cl}$ and $\\mathrm{CH_3CHOHCH_2(}$ Cl",
+  "$\\mathrm{CH_3CHOHCH_2Cl}$",
+  "$\\mathrm{CH_3CHClCH_2OH}$",
+  "$\\mathrm{CH_3CHClCH_2Cl}$"
+ ],
+ "solution": "$\\mathrm{CH_3CH_2CH_2Br \\xrightarrow{aq.NaOH} CH_3CH_2CH_2OH \\xrightarrow[heat]{Al_2O_3} CH_3CH=CH_2 \\xrightarrow{Cl_2/H_2O} CH_3\\cdot CHOH\\cdot CH_2Cl}$",
+ "figure_description": null,
+ "complete": true
+}

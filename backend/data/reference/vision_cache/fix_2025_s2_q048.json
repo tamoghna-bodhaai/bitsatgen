@@ -1,0 +1,12 @@
+{
+ "stem": "Preparation of potassium permanganate from $\\mathrm{MnO_2}$ involves two step process in which the 1st step is a reaction with KOH and $\\mathrm{KNO_3}$ to produce $\\mathrm{K_2MnO_4}$",
+ "options": [
+  "$\\mathrm{K_4[Mn(OH)_6]}$",
+  "$\\mathrm{K_3MnO_4}$",
+  "$\\mathrm{KMnO_4}$",
+  "$\\mathrm{K_2MnO_4}$"
+ ],
+ "solution": "$\\mathrm{MnO_2 \\xrightarrow[ KNO_3,\\Delta ]{KOH} K_2MnO_4}$",
+ "figure_description": null,
+ "complete": true
+}

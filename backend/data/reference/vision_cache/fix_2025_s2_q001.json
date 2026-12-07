@@ -1,0 +1,12 @@
+{
+ "stem": "Three identical bars A, B and C are made of different magnetic materials. When kept in a uniform magnetic field, the field lines around them look as follows: Make the correspondence of these bars with their material being diamagnetic (D), ferromagnetic (F) and paramagnetic (P):",
+ "options": [
+  "$A \\leftrightarrow D, B \\leftrightarrow P, C \\leftrightarrow F$",
+  "$A \\leftrightarrow F, B \\leftrightarrow D, C \\leftrightarrow P$",
+  "$A \\leftrightarrow P, B \\leftrightarrow F, C \\leftrightarrow D$",
+  "$A \\leftrightarrow F, B \\leftrightarrow P, C \\leftrightarrow D$"
+ ],
+ "solution": "",
+ "figure_description": "Three horizontal rectangular bars are shown in a uniform magnetic field, with A at the upper left, B at the upper right, and C below them at the left. Around A, field lines are crowded near both ends and bend inward toward the bar. Around B, the field lines bend away from the bar, leaving a sparse region near it. Around C, field lines pass through the bar and are slightly more concentrated there than in the surrounding region. Arrows are drawn along the curved field lines.",
+ "complete": true
+}

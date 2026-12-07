@@ -1,0 +1,12 @@
+{
+ "stem": "Reaction of trans 2-phenyl 1-bromocyclopentane on reaction with alcoholic KOH produces",
+ "options": [
+  "1-phenylcyclopentene",
+  "3-phenylcyclopentene",
+  "4-phenylcyclopentene",
+  "2-phenylcyclopentene"
+ ],
+ "solution": "The reaction is dehydrohalogenation [Reaction diagram: alc. KOH produces 1-phenyl cyclopentene]",
+ "figure_description": null,
+ "complete": true
+}

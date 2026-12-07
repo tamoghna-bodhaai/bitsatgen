@@ -1,0 +1,12 @@
+{
+ "stem": "Identify [A], [B], and [C], respectively in the following reaction sequence :",
+ "options": [
+  "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5Cl}$; [C] $\\mathrm{C_6H_5I}$",
+  "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5Cl}$; [C] $\\mathrm{C_6H_6}$",
+  "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5I}$; [C] $\\mathrm{C_6H_5{-}C_6H_5}$",
+  "[A] $\\mathrm{C_6H_5NO_2}$; [B] $\\mathrm{C_6H_5I}$; [C] $\\mathrm{C_6H_5{-}C_6H_5}$"
+ ],
+ "solution": "$\\mathrm{C_6H_5NH_2}\\xrightarrow[273{-}278\\,K]{\\mathrm{NaNO_2,HCl}}\\mathrm{C_6H_5N_2Cl}\\xrightarrow{\\mathrm{KI}}\\mathrm{C_6H_5I}\\xrightarrow[\\text{Dry ether}]{2\\,\\mathrm{Na}}\\mathrm{C_6H_5{-}C_6H_5}$",
+ "figure_description": "The reaction sequence shows [A] followed by an arrow labelled NaNO₂, HCl, with 273–278 K beneath it, leading to a benzene ring bearing an N₂Cl group (diazonium chloride). A second arrow, labelled KI, leads to [B]. A third arrow leads to [C] and is labelled 2Na above and Dry ether below. The figure-based answer choices are drawn as chemical structures.",
+ "complete": false
+}

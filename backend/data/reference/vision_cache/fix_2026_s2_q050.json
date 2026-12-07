@@ -1,0 +1,12 @@
+{
+ "stem": "Match Column-I with Column-IIChoose the correct answer from the options below: Column-I (Molecule): (A) $\\mathrm{NH_3}$, (B) $\\mathrm{BrF_5}$, (C) $\\mathrm{PCl_5}$, (D) $\\mathrm{CH_4}$. Column-II (Shape): (p) Square pyramid, (q) Tetrahedral, (r) Trigonal pyramidal, (s) Trigonal bipyramidal. Choose the correct answer from the options given below:",
+ "options": [
+  "A-(r), B-(p), C-(s), D-(q)",
+  "A-(s), B-(r), C-(p), D-(q)",
+  "A-(q), B-(s), C-(p), D-(r)",
+  "A-(r), B-(s), C-(p), D-(q)"
+ ],
+ "solution": "(C) Molecules and their shapes are: [diagram showing (A) NH₃ — Trigonal pyramidal; (B) BrF₅ — Square pyramidal; (C) PCl₅ — Trigonal bipyramidal; (D) CH₄ — Tetrahedral]",
+ "figure_description": null,
+ "complete": true
+}

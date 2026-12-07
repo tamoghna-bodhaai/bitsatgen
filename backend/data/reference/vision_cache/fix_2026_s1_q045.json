@@ -1,0 +1,12 @@
+{
+ "stem": "In the following reaction '$X$' is $\\mathrm{CH_3(CH_2)_4CH_3}\\xrightarrow[\\mathrm{HCl},\\Delta]{\\mathrm{Anhy.AlCl_3}}'X'\\ \\mathrm{Major\\ product}$",
+ "options": [
+  "$\\mathrm{CH_3(CH_2)_4CH_2Cl}$",
+  "$\\mathrm{Cl-CH_2-(CH_2)_4-CH_2-Cl}$",
+  "$\\mathrm{CH_3CH(CH_3)(CH_2)_2CH_3}$",
+  "$\\text{cyclohexane}$"
+ ],
+ "solution": "(c) n-alkanes on heating in this presence of anhydrous AlCl$_3$ and hydrogen chloride gas isomerise to branched chain alkanes. The major product has one methyl side chain. $\\mathrm{CH_3-(CH_2)_4-CH_3}\\xrightarrow[\\mathrm{HCl},\\Delta]{\\mathrm{Anhy.AlCl_3}}\\mathrm{CH_3-CH(CH_3)-(CH_2)_2-CH_3}$ 2-methylpentane (major)",
+ "figure_description": "The reaction scheme shows CH₃(CH₂)₄CH₃ on the left, with an arrow to the right. Anhy. AlCl₃ is written above the arrow and HCl, Δ below it; the product position is marked 'X' and 'Major product'. The four options are structures: (A) a straight chain ending in CH₂Cl, CH₃(CH₂)₄CH₂Cl; (B) Cl–CH₂–(CH₂)₄–CH₂–Cl; (C) CH₃–CH–(CH₂)₂CH₃, with a CH₃ branch attached to the CH; (D) an unlabelled six-sided ring.",
+ "complete": true
+}

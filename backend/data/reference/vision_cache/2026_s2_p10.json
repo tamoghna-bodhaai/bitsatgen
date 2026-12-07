@@ -1,0 +1,67 @@
+[
+ {
+  "number": null,
+  "stem": "Statement II : The Lattice Enthalpy of an ionic solid is defined as the energy required to completely separate one mole of a solid ionic compound into gaseous constituent ions.",
+  "options": [
+   "Both statement I and II are correct.",
+   "Both statement I and II are incorrect.",
+   "Statement I is correct but statement II is incorrect.",
+   "Statement II is correct but statement I is incorrect."
+  ],
+  "answer": "D",
+  "solution": "The electron gain process may be exothermic or endothermic whereas ionization is always endothermic.",
+  "has_figure": false
+ },
+ {
+  "number": "53",
+  "stem": "Pick out the wrong statement.",
+  "options": [
+   "Nitrogen has the ability to form $p\\pi-p\\pi$ bonds with itself.",
+   "Bismuth forms metallic bonds in elemental state.",
+   "Catenation tendency is higher in nitrogen when compared with other elements of the same group.",
+   "Nitrogen has higher first ionisation enthalpy when compared with other elements of the same group."
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "54",
+  "stem": "In which of the following pairs is there the greatest difference in the oxidation numbers of the underlined elements?",
+  "options": [
+   "$\\underline{\\mathrm{N}}\\mathrm{O}_2$ and $\\underline{\\mathrm{N}}_2\\mathrm{O}_4$",
+   "$\\underline{\\mathrm{P}}_2\\mathrm{O}_5$ and $\\underline{\\mathrm{P}}_4\\mathrm{O}_{10}$",
+   "$\\underline{\\mathrm{N}}_2\\mathrm{O}$ and $\\underline{\\mathrm{N}}\\mathrm{O}$",
+   "$\\underline{\\mathrm{S}}\\mathrm{O}_2$ and $\\underline{\\mathrm{S}}\\mathrm{O}_3$"
+  ],
+  "answer": "D",
+  "solution": "(1) $\\mathrm{NO}_2 (x = 4), \\mathrm{N}_2\\mathrm{O}_4 (x = 4)$\n\nDifference in oxidation state of $\\mathrm{N} = 0$\n\n(2) $\\mathrm{P}_2\\mathrm{O}_5$ and $\\mathrm{P}_4\\mathrm{O}_{10}$ (Difference in oxidation state of P is zero)\n\n(3) $\\mathrm{N}_2\\mathrm{O} (x = 1)$ and $\\mathrm{NO} (x = 2)$.\n\n(4) $\\mathrm{SO}_2 (x = 4)$ and $(\\mathrm{SO}_3) (x = 6)$\n\nDifference in oxidation state of $\\mathrm{S} = 2$",
+  "has_figure": false
+ },
+ {
+  "number": "55",
+  "stem": "Compound A contains 8.7% Hydrogen, 74% Carbon and 17.3% Nitrogen. The molecular formula of the compound is, Given : Atomic masses of C, H and N are 12, 1 and 14 amu respectively. The molar mass of the compound A is $162\\ \\mathrm{g\\ mol^{-1}}$.",
+  "options": [
+   "$\\mathrm{C}_4\\mathrm{H}_6\\mathrm{N}_2$",
+   "$\\mathrm{C}_2\\mathrm{H}_3\\mathrm{N}$",
+   "$\\mathrm{C}_5\\mathrm{H}_7\\mathrm{N}$",
+   "$\\mathrm{C}_{10}\\mathrm{H}_{14}\\mathrm{N}_2$"
+  ],
+  "answer": "D",
+  "solution": "Empirical formula = $\\mathrm{C}_5\\mathrm{NH}_7$\n\nEmpirical weight = $(12 \\times 5) + (14 \\times 1) + (1 \\times 7) = 81\\mathrm{amu}$\n\nGiven, molecular weight = $162\\ \\mathrm{g/mol}$\n\nMultiplying factor = $\\frac{Molecular\\ weight}{Empirical\\ weight}$\n\n$= \\frac{162}{81} = 2$\n\nMolecular formula = $2 \\times (\\text{Empirical formula})$\n\n$\\mathrm{C}_{10}\\ \\mathrm{N}_2\\mathrm{H}_{14}$",
+  "has_figure": false
+ },
+ {
+  "number": "56",
+  "stem": "Which of the following type of isomerism is shown given complex compound?",
+  "options": [
+   "Facial",
+   "Meridional",
+   "Cis",
+   "Both b and c"
+  ],
+  "answer": "B",
+  "solution": "Given compound shows meridional isomerism.",
+  "has_figure": true
+ }
+]

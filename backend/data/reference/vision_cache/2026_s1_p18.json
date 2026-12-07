@@ -1,0 +1,114 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "Given the equation of one diagonal is: $7x-5y+3=0$\n\nSubstitute $A(5,6)$ into this equation:\n\n$\\Rightarrow 7(5)-5(6)+3=35-30+3=8\\ne0$\n\nThus, the given diagonal does not pass through point $A$. It intersects the other two vertices $B$ and $D$. From the given diagonal equation, find points $B$ and $D$ as $(1,2)$ and $(6,9)$ respectively.\n\nLet $M$ be the midpoint of diagonal $BD$:\n\n$M=\\left(\\frac{1+6}{2},\\frac{2+9}{2}\\right)=\\left(\\frac{7}{2},\\frac{11}{2}\\right)$\n\nSince the diagonal $AC$ passes through $A(5,6)$ and midpoint $M\\left(\\frac{7}{2},\\frac{11}{2}\\right)$, its slope is:\n\nSo, slope of $C=m=\\frac{\\frac{11}{2}-6}{\\frac{7}{2}-5}=\\frac{1}{3}$\n\nThus, equation of diagonal $AC$ passes through\n\n$A(5,6)$ and slope $(m)=\\frac{1}{3}$'s:\n\n$y-6=\\frac{1}{3}(x-5)$\n\n$\\Rightarrow x-3y+13=0$\n\n$8+7+15+12+12+60+15$",
+  "has_figure": false
+ },
+ {
+  "number": 106,
+  "stem": "Mean deviation from the mean for the ungrouped data $8, 7, 15, 12, 12, 60, 15, 6, 65, 4, 6, 18$ is",
+  "options": [
+   "$14.5$",
+   "$11.16$",
+   "$12.6$",
+   "$13.4$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 107,
+  "stem": "The mean deviation from the median of the given frequency distribution is:\n\nClass-interval: $1$-$7$, $7$-$13$, $13$-$19$, $19$-$25$, $25$-$31$\nFrequency: $4$, $5$, $3$, $6$, $2$",
+  "options": [
+   "$7$",
+   "$7.5$",
+   "$6$",
+   "$5$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 108,
+  "stem": "If the sets $A$ and $B$ are given by $A=\\{1,2,3,4\\}$, $B=\\{2,4,6,8,10\\}$ and the universal set $U=\\{1,2,3,4,5,6,7,8,9,10\\}$, then",
+  "options": [
+   "$(A\\cup B)'=\\{5,7,9\\}$",
+   "$(A\\cap B)'=\\{1,3,5,6,7\\}$",
+   "$(A\\cap B)'=\\{1,3,5,6,7,8\\}$",
+   "None of these"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 109,
+  "stem": "Let $L=0$ be the chord of contact of $(5,1)$ with respect to the circle $S\\equiv x^2+y^2+8x+10y-8=0$. If the pole of $L=0$ with respect to the circle $S'=x^2+y^2+4y-21=0$ is $(-k,-h)$, then $k+h=$",
+  "options": [
+   "$35$",
+   "$77$",
+   "$143$",
+   "$15$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 110,
+  "stem": "The distance of a point $(1,2)$ from the directrix of the parabola $y^2-4x-4y+8=0$ is",
+  "options": [
+   "$2$",
+   "$1$",
+   "$4$",
+   "$3$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 111,
+  "stem": "If the eccentricity of an ellipse $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b)$ is $e=\\frac{\\sqrt{3}}{2}$ and the equation of one of its directrices is $\\sqrt{3}x-4=0$, then $ab=$",
+  "options": [
+   "$a$",
+   "$b$",
+   "$a^2-b^2$",
+   "$\\frac{e}{a}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 112,
+  "stem": "If the straight line $x+y+k=0$ touches the hyperbola $x^2-5y^2=5$ and it makes intercepts on positive coordinate axes then its point of contact is",
+  "options": [
+   "$(5,2)$",
+   "$(5,-2)$",
+   "$\\left(-\\frac{5}{2},\\frac{1}{2}\\right)$",
+   "$\\left(\\frac{5}{2},-\\frac{1}{2}\\right)$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 113,
+  "stem": "$\\lim_{x\\to\\frac{\\pi}{2}}\\frac{\\left(1-\\tan\\frac{x}{2}\\right)(1-\\sin x)}{\\left(1+\\tan\\frac{x}{2}\\right)(\\pi-2x)^3}$",
+  "options": [
+   "$0$",
+   "$\\frac{1}{8}$",
+   "$\\frac{1}{16}$",
+   "$\\frac{1}{32}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ }
+]

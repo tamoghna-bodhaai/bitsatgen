@@ -1,0 +1,99 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$\\Rightarrow E_2=\\frac{hc}{\\lambda_2}>\\lambda_2\\Rightarrow E_1<E_2$",
+  "has_figure": false
+ },
+ {
+  "number": 35,
+  "stem": "An organic compound has $42.1\\%$ carbon, $6.4\\%$ hydrogen and remainder is oxygen. If its molecular weight is $342$, then its molecular formula is:",
+  "options": [
+   "$\\mathrm{C_{11}H_{18}O_{12}}$",
+   "$\\mathrm{C_{12}H_{20}O_{12}}$",
+   "$\\mathrm{C_{14}H_{20}O_{10}}$",
+   "$\\mathrm{C_{12}H_{22}O_{11}}$"
+  ],
+  "answer": "D",
+  "solution": "only $\\mathrm{C_{12}H_{22}O_{11}}$ has $42.1\\%$ carbon, $6.4\\%$ hydrogen & $51.5$ percent oxygen.",
+  "has_figure": false
+ },
+ {
+  "number": 36,
+  "stem": "The standard enthalpy of atomization of ethane according to the equation $\\mathrm{C_2H_6(g)\\rightarrow 2C(g)+6H(g)}$ is $622\\ \\mathrm{kJ\\ mol^{-1}}$. If standard mean $\\mathrm{C-H}$ bond dissociation enthalpy is $90\\ \\mathrm{kJ\\ mol^{-1}}$, the standard mean dissociation enthalpy of $\\mathrm{C-C}$ bond (in $\\mathrm{kJ\\ mol^{-1}}$) is",
+  "options": [
+   "$540$",
+   "$90$",
+   "$85$",
+   "$82$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 37,
+  "stem": "Solid $\\mathrm{AgNO_3}$ is slowly added to a solution containing each of $0.01\\ \\mathrm{M}$ NaCl and $0.001\\ \\mathrm{M}$ NaBr. What will be the concentration of $\\mathrm{Cl^-}$ ions in solution when $\\mathrm{AgBr}$ will just start to precipitate? $K_{sp}(\\mathrm{AgBr})=3.6\\times10^{-13}$, $K_{sp}(\\mathrm{AgCl})=1.8\\times10^{-10}$.",
+  "options": [
+   "$1.8\\times10^{-7}$",
+   "$3.6\\times10^{-10}$",
+   "$0.01$",
+   "$2\\times10^{-4}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 38,
+  "stem": "A compound of Xe and F is found to have $53.5\\%$ of Xe. What is oxidation number of Xe in this compound ?",
+  "options": [
+   "$-4$",
+   "$0$",
+   "$+4$",
+   "$+6$"
+  ],
+  "answer": "D",
+  "solution": "Xe $=53.5\\%\\ \\therefore\\ $ F $=46.5\\%$\n\nRelative number of atoms Xe $=\\frac{53.5}{131.2}=0.4$ and F $=\\frac{46.5}{19}=2.4$\n\nSimple ratio Xe $=1$ and F $=6$;\n\nMolecular formula is $\\mathrm{XeF_6}$\n\nO.N.of Xe is $+6$",
+  "has_figure": false
+ },
+ {
+  "number": 39,
+  "stem": "The correct order of melting points of Al, Ga, In is",
+  "options": [
+   "Ga $<$ In $<$ Al",
+   "In $<$ Ga $<$ Al",
+   "Al $<$ Ga $<$ In",
+   "Ga $<$ Al $<$ In"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 40,
+  "stem": "In nucleophilic substitution reaction, order of halogens : incoming (attacking) nucleophile is: $\\mathrm{I^- > Br^- > Cl^-}$ The order of halogens as departing nucleophile should b[...] :",
+  "options": [
+   "$\\mathrm{Br^- > I^- > Cl^-}$",
+   "$\\mathrm{I^- > Br^- > Cl^-}$",
+   "$\\mathrm{Cl^- > Br^- > I^-}$",
+   "$\\mathrm{Cl^- > I^- > Br^-}$"
+  ],
+  "answer": "B",
+  "solution": "Since the leaving group breaks away as a base, it is easier to displace weaker bases as compared to stronger bases. Thus less basic the substituent, the more easily it is displaced. Since the basic strength of the given groups is in order.\n\n$\\mathrm{I^- < Br^- < Cl^-}$\n\nThus the order of halogen leaving groups is\n\n$\\mathrm{I^- > Br^- > Cl^-}$",
+  "has_figure": false
+ },
+ {
+  "number": 41,
+  "stem": "Which of the following is optically active ?",
+  "options": [
+   "(A) [diagram: $\\mathrm{CH_3-C(H)(OH)-C(H)(OH)-C_2H_5}$]",
+   "(B) $\\mathrm{CH_3-CH(OH)-CH_3}$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "Two bodies of mass $4\\ \\mathrm{kg}$ and $6\\ \\mathrm{kg}$ are tied to the ends of a massless string. The string passes over a pulley which is frictionless (see figure). The acceleration of the system in terms of acceleration due to gravity ($g$) is :",
+ "options": [
+  "$g/10$",
+  "$g$",
+  "$g/2$",
+  "$g/5$"
+ ],
+ "solution": "$a=\\frac{(m_{2}-m_{1})g}{m_{1}+m_{2}}$ $a=\\frac{(6-4)g}{6+4}=\\frac{2g}{10}$ $a=\\frac{g}{5}$",
+ "figure_description": "A pulley is at the top with a string passing over it. A block labeled 4 kg hangs from the left side of the string; a block labeled 6 kg hangs from the right side, slightly lower than the 4 kg block.",
+ "complete": true
+}

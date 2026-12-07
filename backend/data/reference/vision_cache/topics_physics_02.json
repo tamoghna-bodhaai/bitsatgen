@@ -1,0 +1,104 @@
+{
+ "labels": [
+  {
+   "i": 150,
+   "topic": "Electromagnetic induction and AC"
+  },
+  {
+   "i": 151,
+   "topic": "Moving charges and magnetism"
+  },
+  {
+   "i": 152,
+   "topic": "Semiconductor electronics"
+  },
+  {
+   "i": 153,
+   "topic": "Gravitation"
+  },
+  {
+   "i": 154,
+   "topic": "Atoms and nuclei"
+  },
+  {
+   "i": 155,
+   "topic": "Current electricity"
+  },
+  {
+   "i": 156,
+   "topic": "Dual nature of matter and radiation"
+  },
+  {
+   "i": 157,
+   "topic": "Wave optics"
+  },
+  {
+   "i": 158,
+   "topic": "Oscillations"
+  },
+  {
+   "i": 159,
+   "topic": "Capacitance"
+  },
+  {
+   "i": 260,
+   "topic": "Kinetic theory of gases"
+  },
+  {
+   "i": 261,
+   "topic": "Moving charges and magnetism"
+  },
+  {
+   "i": 262,
+   "topic": "Work, energy, power and collisions"
+  },
+  {
+   "i": 263,
+   "topic": "Electrostatics"
+  },
+  {
+   "i": 264,
+   "topic": "Thermodynamics"
+  },
+  {
+   "i": 265,
+   "topic": "Electromagnetic waves"
+  },
+  {
+   "i": 266,
+   "topic": "Laws of motion and friction"
+  },
+  {
+   "i": 267,
+   "topic": "Thermodynamics"
+  },
+  {
+   "i": 268,
+   "topic": "Circular motion"
+  },
+  {
+   "i": 269,
+   "topic": "Thermal properties and calorimetry"
+  },
+  {
+   "i": 270,
+   "topic": "Current electricity"
+  },
+  {
+   "i": 271,
+   "topic": "Ray optics"
+  },
+  {
+   "i": 272,
+   "topic": "Capacitance"
+  },
+  {
+   "i": 273,
+   "topic": "Waves and sound"
+  },
+  {
+   "i": 274,
+   "topic": "Mechanical properties of fluids"
+  }
+ ]
+}

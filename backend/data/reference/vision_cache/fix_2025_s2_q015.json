@@ -1,0 +1,12 @@
+{
+ "stem": "Two solid metal balls of radii $r$ and $2r$ are falling with their terminal speeds in a viscous liquid. What is the ratio of drag force acting on these two balls?",
+ "options": [
+  "$1:2$",
+  "$1:4$",
+  "$1:8$",
+  "$4:1$"
+ ],
+ "solution": "$F_v=mg-F_b$ $=\\rho Vg-\\rho_lVg=Vg(\\rho-\\rho_l)$ $So,\\ \\frac{F_{v_1}}{F_{v_2}}=\\frac{V_1}{V_2}=\\left(\\frac{r}{2r}\\right)^3=\\frac{1}{8}$",
+ "figure_description": null,
+ "complete": true
+}

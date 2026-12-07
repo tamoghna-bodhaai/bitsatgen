@@ -1,0 +1,12 @@
+{
+ "stem": "The displacement-time graphs for two sound waves A and B are shown in the figure, then the ratio of their intensities $I_A/I_B$ is equal to :-",
+ "options": [
+  "$1:4$",
+  "$1:16$",
+  "$1:2$",
+  "$1:1$"
+ ],
+ "solution": "Intensity $\\propto a^2\\omega^2$. Here $\\frac{a_A}{a_B}=\\frac{2}{1}$ and $\\frac{\\omega_A}{\\omega_B}=\\frac{1}{2}$ $\\Rightarrow\\ \\frac{I_A}{I_B}=\\left(\\frac{2}{1}\\right)^2\\times\\left(\\frac{1}{2}\\right)^2=\\frac{1}{1}$",
+ "figure_description": "A displacement-versus-time graph has a horizontal axis with a right-pointing arrow and a vertical axis with an upward-pointing arrow. The vertical axis is marked 2, 1, 0, −1 and −2 at evenly spaced levels, with the letter C beside the −1 level; the horizontal axis has no visible label or scale. Two curves begin at the origin and rise: A is the larger-amplitude curve, reaching 2 before descending to cross the horizontal axis near the right side. B reaches 1, crosses the horizontal axis, descends to −1, and rises to cross the axis again near the right side. The curves are labelled A and B respectively.",
+ "complete": true
+}

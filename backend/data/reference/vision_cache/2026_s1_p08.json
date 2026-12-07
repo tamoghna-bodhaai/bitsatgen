@@ -1,0 +1,78 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$\\text{(C) }\\mathrm{CH_3COCBr_2COOH}$",
+   "$\\text{(D) }\\mathrm{CH_3CH_2COOH}$"
+  ],
+  "answer": "A",
+  "solution": "$\n\\mathrm{CH_3-C^*-C^*-C_2H_5}\n$\nThe first and second starred carbon atoms each have an $\u0007mathrm{H}$ above and an $\u0007mathrm{OH}$ below.",
+  "has_figure": true
+ },
+ {
+  "number": 42,
+  "stem": "If the $E^\\circ_{cell}$ for a given reaction has a negative value, which of the following gives correct relationships for the values of $\\Delta G^\\circ$ and $K_{eq}$?",
+  "options": [
+   "$\\Delta G^\\circ>0$ and $K_{eq}<1$",
+   "$\\Delta G^\\circ>0$ and $K_{eq}>1$",
+   "$\\Delta G^\\circ<0$ and $K_{eq}>1$",
+   "$\\Delta G^\\circ<0$ and $K_{eq}<1$"
+  ],
+  "answer": "A",
+  "solution": "$\\Delta G^\\circ=-2.303RT\\log K_{eq}.$\n\n$\\Delta G^\\circ=-nFE^\\circ_{cell}$",
+  "has_figure": false
+ },
+ {
+  "number": 43,
+  "stem": "The standard reduction potentials at $298\\ \\mathrm{K}$ for the following half reactions are given against each\n$\\mathrm{Zn^{2+}(aq)+2e\\rightleftharpoons Zn(s); -0.762}$\n$\\mathrm{Cr^{3+}(aq)+3e\\rightleftharpoons Cr(s); -0.740}$\n$\\mathrm{2H^+(aq)+2e\\rightleftharpoons H_2(g); 0.00}$\n$\\mathrm{Fe^{3+}(aq)+e\\rightleftharpoons Fe^{2+}(aq); 0.770}$\nWhich is the strongest reducing agent",
+  "options": [
+   "$\\mathrm{Zn(s)}$",
+   "$\\mathrm{Cr(s)}$",
+   "$\\mathrm{H_2(g)}$",
+   "$\\mathrm{Fe^{2+}(aq)}$"
+  ],
+  "answer": "A",
+  "solution": "More negative is the reduction potential, higher will be the reducing property, i.e. the power to give up electrons.",
+  "has_figure": false
+ },
+ {
+  "number": 44,
+  "stem": "If $0.1\\ \\mathrm{M}$ solution of glucose and $0.1\\ \\mathrm{M}$ solution of urea are placed on two sides of the semipermeable membrane to equal heights, then it will be correct to say that",
+  "options": [
+   "there will be no net movement across the membrane",
+   "glucose will flow towards urea solution",
+   "urea will flow towards glucose solution",
+   "water will flow from urea solution to glucose"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 45,
+  "stem": "In the following reaction '$X$' is\n$\\mathrm{CH_3(CH_2)_4CH_3}\\xrightarrow[\\mathrm{HCl},\\Delta]{\\mathrm{Anhy.AlCl_3}}'X'\\ \\mathrm{Major\\ product}$",
+  "options": [
+   "$\\mathrm{CH_3(CH_2)_4CH_2Cl}$",
+   "$\\mathrm{Cl-CH_2-(CH_2)_4-CH_2-Cl}$",
+   "$\\mathrm{CH_3CH(CH_3)(CH_2)_2CH_3}$",
+   "$\\text{cyclohexane}$"
+  ],
+  "answer": "C",
+  "solution": "(c) n-alkanes on heating in this presence of anhydrous AlCl$_3$ and hydrogen chloride gas isomerise to branched chain alkanes. The major product has one methyl side chain.\n\n$\\mathrm{CH_3-(CH_2)_4-CH_3}\\xrightarrow[\\mathrm{HCl},\\Delta]{\\mathrm{Anhy.AlCl_3}}\\mathrm{CH_3-CH(CH_3)-(CH_2)_2-CH_3}$\n\n2-methylpentane (major)",
+  "has_figure": true
+ },
+ {
+  "number": 46,
+  "stem": "Consider a gas phase reaction which occurs in a close vessel\n$2\\ \\mathrm{A}\\rightarrow4\\ \\mathrm{B}+\\mathrm{C}$\nThe concentration of B is found to be increased by $5\\times[...]$\n$10^{-3}\\ \\mathrm{mol\\ L^{-1}}$ in 10 seconds.\nThe rate of disappearance of A (in $\\mathrm{mol\\ L^{-1}\\ s^{-1}}$) is",
+  "options": [
+   "$4.75\\times10^{-4}$",
+   "$7.5\\times10^{-4}$",
+   "$1.25\\times10^{-4}$",
+   "$2.5\\times10^{-4}$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

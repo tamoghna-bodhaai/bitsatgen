@@ -1,0 +1,12 @@
+{
+ "stem": "A square loop of side $1\\ \\mathrm{m}$ and resistance $1\\Omega$ is placed in a magnetic field of $0.5\\ \\mathrm{T}$. If the plane of loop is perpendicular to the direction of magnetic field, the magnetic flux through the loop is:",
+ "options": [
+  "$0.5$ weber",
+  "$1$ weber",
+  "Zero weber",
+  "$2$ weber"
+ ],
+ "solution": "$B=0.5\\ \\mathrm{T}$. Angle between $\\vec{B}$ & $\\vec{A}$ is zero.\\n\\[\\phi=B.A.\\cos 0\\]\\n\\[=0.5\\times(1)\\times1\\]\\n\\[=0.5\\ \\mathrm{Wb}\\]",
+ "figure_description": null,
+ "complete": true
+}

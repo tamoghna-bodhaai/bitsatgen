@@ -1,0 +1,106 @@
+[
+ {
+  "number": 70,
+  "stem": "In the question below, a part of the sentence is underlined. Below are given alternatives to the underlined part which may improve the sentence. Choose the correct alternative. In case no improvement is needed, mark your answer as option (d).\nThe new policy is not only intended to reduce administrative delays but also improving transparency.",
+  "options": [
+   "not only intended to reduce administrative delays but also to improve transparency",
+   "intended not only to reduce administrative delays but also improving transparency",
+   "not only intending to reduce administrative delays but also to improve transparency",
+   "No improvement"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 71,
+  "stem": "MUSCLE: SUMLEC:: OUTPUT: ____",
+  "options": [
+   "TOUTUP",
+   "UTOPUT",
+   "PUTOUT",
+   "TUOUTP"
+  ],
+  "answer": "D",
+  "solution": "MUSCLE: SUMLEC:: OUTPUT: ____\nAs,\nMUSCLE is rearranged to SUMLEC.\nThen, OUTPUT is rearranged to TUOUTP.",
+  "has_figure": true
+ },
+ {
+  "number": 72,
+  "stem": "CHANNEL : XSZMMVO : MUSICAL : ?",
+  "options": [
+   "NFHRXZO",
+   "NFHQYZ?",
+   "NEHRXZ?",
+   "NFIRXZO"
+  ],
+  "answer": "A",
+  "solution": "As,\nCHANNEL\n↓\nXSZMMVO\nSimilarly,\nMUSICAL\n↓\nNFHRXZO",
+  "has_figure": true
+ },
+ {
+  "number": 73,
+  "stem": "In the following question, four words have been give[...] out of which three are alike in some manner and th[...] fourth one is different. Choose out the odd one.",
+  "options": [
+   "Fish : Piciculture",
+   "Birds : Horticulture",
+   "Bees : Apiculture",
+   "Silkworm : Sericulture"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 74,
+  "stem": "Select the odd word from the given alternatives.",
+  "options": [
+   "Obstetrician",
+   "Podiatrist",
+   "Pulmonologist",
+   "Prosthetist"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 75,
+  "stem": "Which one set of letters when sequentially placed at th[...] gaps in the given series shall complete it ?\nSH_ELAS_EELA_HEELASHEE_A",
+  "options": [
+   "ELHA",
+   "EHSL",
+   "EEHS",
+   "HHSS"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 76,
+  "stem": "Find the next term in the following series: X24C, V22[...] T20G, ____",
+  "options": [
+   "RI 19",
+   "R19I",
+   "R18I",
+   "RI 18"
+  ],
+  "answer": "C",
+  "solution": "The series is shown as X24C, V22E, T20G, R18I.",
+  "has_figure": true
+ },
+ {
+  "number": 77,
+  "stem": "From the given alternatives select the word which cann[...] be formed using the letters of the given word ESTRANGE.",
+  "options": [
+   "GENERATE",
+   "SERGEANT",
+   "REAGENTS",
+   "GREAT"
+  ],
+  "answer": "A",
+  "solution": "There are only two Es in the keyword.",
+  "has_figure": false
+ }
+]

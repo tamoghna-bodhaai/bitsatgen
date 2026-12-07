@@ -1,0 +1,12 @@
+{
+ "stem": "Which of the following is optically active ?",
+ "options": [
+  "(A) [diagram: $\\mathrm{CH_3-C(H)(OH)-C(H)(OH)-C_2H_5}$]",
+  "(B) $\\mathrm{CH_3-CH(OH)-CH_3}$",
+  "$\\text{(C) }\\mathrm{CH_3COCBr_2COOH}$",
+  "$\\text{(D) }\\mathrm{CH_3CH_2COOH}$"
+ ],
+ "solution": "$ \\mathrm{CH_3-C^*-C^*-C_2H_5} $ The first and second starred carbon atoms each have an $mathrm{H}$ above and an $mathrm{OH}$ below.",
+ "figure_description": "Option (A): a horizontal chain CH₃—C—C—C₂H₅; each of the two adjacent middle carbons has H above and OH below. Option (C): a horizontal CH₃—C—C—COOH chain; the first internal carbon is double-bonded to O below, and the next carbon has Br above and Br below. Option (D): CH₃—CH₂—C(=O)—OH, with O double-bonded above the carbonyl carbon and OH to its right.",
+ "complete": true
+}

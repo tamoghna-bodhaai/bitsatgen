@@ -1,0 +1,67 @@
+[
+ {
+  "number": 25,
+  "stem": "A point charge $q_1=4q_0$ is placed at origin. Another point charge $q_2=-q_0$ is placed at $x=12\\,cm$. A proton of charge $q_0$ is placed on the x-axis such that the electrostatic force on the proton is zero. In this situation, the position of the proton from the origin is:",
+  "options": [
+   "$12\\,cm$",
+   "$24\\,cm$",
+   "$36\\,cm$",
+   "$48\\,cm$"
+  ],
+  "answer": "B",
+  "solution": "Let $x$ be the distance from charge $-q_0$ where electric field is zero.\n\nUsing the Coulomb's law\n\n$\\frac{1}{4\\pi E_0}\\frac{q_0}{x^2}=\\frac{1}{4\\pi E_0}=\\frac{4q_0}{(x+12)^2}$\n\n$\\Rightarrow x+12=2x$\n\n$x=12$\n\nDistance from origin $=x+12=24\\,cm$.",
+  "has_figure": true
+ },
+ {
+  "number": 26,
+  "stem": "There are two open organ pipes of the same length and the same material but of different radii. When they are emitting fundamental notes, which of the following is true?",
+  "options": [
+   "broader pipe gives note of smaller frequency",
+   "both the pipes give notes of the same frequency",
+   "narrower pipe gives note of smaller frequency",
+   "either of them gives note of smaller or larger frequency depending on the wavelength of the wave."
+  ],
+  "answer": "A",
+  "solution": "$f=\\frac{v}{\\lambda}=\\frac{v}{(l+e)}\\quad f=\\frac{v}{4(L+e)}\\quad (e=0.3r)$",
+  "has_figure": false
+ },
+ {
+  "number": 27,
+  "stem": "The momentum of an electron revolving in $n^{th}$ orbit of hydrogen atom is given by :",
+  "options": [
+   "$\\frac{nh}{2\\pi r}$",
+   "$\\frac{nh}{2r}$",
+   "$\\frac{nh}{2\\pi}$",
+   "$\\frac{2\\pi r}{nh}$"
+  ],
+  "answer": "A",
+  "solution": "Bohr's quantum condition\n\n$mvr=n\\frac{h}{2\\pi}$\n\n$mv=\\frac{nh}{2\\pi r}$",
+  "has_figure": false
+ },
+ {
+  "number": 28,
+  "stem": "A perfectly diamagnetic sphere has a small spherical cavity at its centre, which is filled with a paramagnetic substance. The whole system is placed in a uniform magnetic field $\\vec{B}$. Then the field inside the paramagnetic substance is:",
+  "options": [
+   "much larger than $|\\vec{B}|$ and parallel to $\\vec{B}$",
+   "much larger than $|\\vec{B}|$ but opposite to $\\vec{B}$",
+   "$\\vec{B}$",
+   "Zero"
+  ],
+  "answer": "D",
+  "solution": "A perfect diamagnetic substance will completely expel the magnetic field. Therefore, there will be no magnetic field inside the cavity of sphere. Hence the paramagnetic substance kept inside the cavity will experience no force.",
+  "has_figure": true
+ },
+ {
+  "number": 29,
+  "stem": "A car is moving on a horizontal curved road with radius $50\\,m$. The approximate maximum speed of car will be, friction between tyres and road is $0.34$ [Take $g:10\\,ms^{-2}$]",
+  "options": [
+   "$3.4\\,ms^{-1}$",
+   "$22.4\\,ms^{-1}$",
+   "$13\\,ms^{-1}$",
+   "$17\\,ms^{-1}$"
+  ],
+  "answer": "C",
+  "solution": "$f_s=\\frac{mv^2}{r}$\n\nFor maximum speed in safe turning,\n\n$f_s=f_s\\max=\\mu mg$\n\n$v_{\\max}(\\text{ for safe turning})=\\sqrt{\\mu rg}$\n\n$=\\sqrt{0.34\\times50\\times10}\\approx13\\,m/s$.",
+  "has_figure": false
+ }
+]

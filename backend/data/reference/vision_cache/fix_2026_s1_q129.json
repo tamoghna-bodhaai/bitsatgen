@@ -1,0 +1,12 @@
+{
+ "stem": "The lengths of the sides of a triangle are $10+x^2$, $10+x^2$, and $20-2x^2$. If for $x=k$, the area of the triangle is maximum, then $3k^2$ is equal to:",
+ "options": [
+  "$5$",
+  "$8$",
+  "$10$",
+  "$12$"
+ ],
+ "solution": "$a=20-2x^2,\\quad b=10+x^2,\\quad c=10+x^2$\\n$s=\\frac{a+b+c}{2}=20$\\n$\\Delta=\\sqrt{s(s-a)(s-b)(s-c)}$\\n$=\\sqrt{20\\times(2x^2)\\times(10-x^2)\\times(10-x^2)}$\\n$=2\\sqrt{10}\\sqrt{x^2(10-x^2)^2}$\\n$=2\\sqrt{10}|x(10-x^2)|$\\n$=2\\sqrt{10}|10x-x^3|$\\n$S=10x-x^3$\\n$\\frac{dS}{dx}=10-3x^2$\\n$\\frac{dS}{dx}=0\\Rightarrow x^2=\\frac{10}{3}$\\n$3x^2=10$",
+ "figure_description": "A triangle with vertex A at the top, B at the lower left, and C at the lower right. The left sloping side AB is labelled $10+x^2$, the right sloping side AC is labelled $10+x^2$, and the horizontal base BC is labelled $20-2x^2$.",
+ "complete": true
+}

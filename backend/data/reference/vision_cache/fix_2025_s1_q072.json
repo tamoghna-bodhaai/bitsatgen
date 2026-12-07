@@ -1,0 +1,12 @@
+{
+ "stem": "X told Y, \"Though I am the son of your father, you are not my brother\". How is $X$ related to $Y$?",
+ "options": [
+  "Son",
+  "Daughter",
+  "Father",
+  "None of these"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

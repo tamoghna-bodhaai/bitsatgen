@@ -1,0 +1,12 @@
+{
+ "stem": "In the given reaction cycle $\\mathrm{CaCl_2 + Na_2CO_3 \\longrightarrow X + Y}$, X, Y and Z respectively are",
+ "options": [
+  "$\\mathrm{CaO}$; $\\mathrm{NaCl + CO_2}$; $\\mathrm{KCl}$",
+  "$\\mathrm{CaCO_3}$; $\\mathrm{NaCl}$; $\\mathrm{KCl}$",
+  "$\\mathrm{CaCO_3}$; $\\mathrm{NaCl}$; $\\mathrm{HCl}$",
+  "$\\mathrm{CaO}$; $\\mathrm{NaCl + CO_2}$; $\\mathrm{NaCl}$"
+ ],
+ "solution": "$\\mathrm{CaCl_2 + Na_2CO_3 \\rightarrow CaCO_3 + NaCl}$, with $X=\\mathrm{CaCO_3}$, $Y=\\mathrm{NaCl}$, and $Z=\\mathrm{HCl}$.",
+ "figure_description": "The reaction $\\mathrm{CaCl_2 + Na_2CO_3 \\longrightarrow X + Y}$ is shown across the top, with X and Y underlined. A U-shaped return path runs from the product side down the right, left along the bottom, and up the left; the upward arrowhead points toward the reactants. Z labels the bottom return path.",
+ "complete": true
+}

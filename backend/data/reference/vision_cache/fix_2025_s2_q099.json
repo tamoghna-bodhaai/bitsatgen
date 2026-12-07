@@ -1,0 +1,12 @@
+{
+ "stem": "Let $f(x)=\\begin{cases}\\frac{x-4}{|x-4|}+a, & x<4\\\\ a+b, & x=4\\\\ \\frac{x-4}{|x-4|}+b, & x>4\\end{cases}$ Then $f(x)$ is continuous at $x=4$ when",
+ "options": [
+  "$a=0, b=0$",
+  "$a=1, b=1$",
+  "$a=-1, b=1$",
+  "$a=1, b=-1$"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

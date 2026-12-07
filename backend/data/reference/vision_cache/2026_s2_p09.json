@@ -1,0 +1,88 @@
+[
+ {
+  "number": null,
+  "stem": "(A) Distillation — (p) Separation of glycerol from spently; (B) Fractional distillation — (q) Aniline-Water mixture; (C) Steam distillation — (r) Separation of crude oil fractions; (D) Distillation under [...]. Choose the correct answer from the options given below:",
+  "options": [
+   "A-(s), B-(p), C-(q), D-(r)",
+   "A-(s), B-(r), C-(q), D-(p)",
+   "A-(p), B-(q), C-(s), D-(r)",
+   "A-(q), B-(r), C-(p), D-(s)"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "47",
+  "stem": "Acidic hydroxide formed by group 13 is:",
+  "options": [
+   "$\u0000\\mathrm{Al(OH)_3}$",
+   "$\u0000\\mathrm{Ca(OH)_3}$",
+   "$\u0000\\mathrm{Tl(OH)_3}$",
+   "$\u0000\\mathrm{B(OH)_3}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "48",
+  "stem": "The half life period for catalytic decomposition of $\u0000\\mathrm{AB_3}$ at $50\\,\\mathrm{mm\\ Hg}$ is $4\\,\\mathrm{hrs}$ and at $100\\,\\mathrm{mm\\ Hg}$ it is $2\\,\\mathrm{hrs}$. The order of reaction is",
+  "options": [
+   "$1$",
+   "$3$",
+   "$2$",
+   "$0$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "49",
+  "stem": "The dissociation constant of two acids $\u0000\\mathrm{HA_1}$ and $\u0000\\mathrm{HA_2}$ are $3.14 \\times 10^{-4}$ and $1.96 \\times 10^{-5}$ respectively. The relative strength of the acids will be approximately",
+  "options": [
+   "$1:4$",
+   "$4:1$",
+   "$1:16$",
+   "$16:1$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "50",
+  "stem": "Match Column-I with Column-IIChoose the correct answer from the options below: Column-I (Molecule): (A) $\u0000\\mathrm{NH_3}$, (B) $\u0000\\mathrm{BrF_5}$, (C) $\u0000\\mathrm{PCl_5}$, (D) $\u0000\\mathrm{CH_4}$. Column-II (Shape): (p) Square pyramid, (q) Tetrahedral, (r) Trigonal pyramidal, (s) Trigonal bipyramidal. Choose the correct answer from the options given below:",
+  "options": [
+   "A-(r), B-(p), C-(s), D-(q)",
+   "A-(s), B-(r), C-(p), D-(q)",
+   "A-(q), B-(s), C-(p), D-(r)",
+   "A-(r), B-(s), C-(p), D-(q)"
+  ],
+  "answer": "A",
+  "solution": "(C) Molecules and their shapes are: [diagram showing (A) NH₃ — Trigonal pyramidal; (B) BrF₅ — Square pyramidal; (C) PCl₅ — Trigonal bipyramidal; (D) CH₄ — Tetrahedral]",
+  "has_figure": true
+ },
+ {
+  "number": "51",
+  "stem": "Assertion : Threshold frequency is the maximum frequency required for the ejection of electron from the metal surface. Reason : Threshold frequency is characteristic of a meta[...].",
+  "options": [
+   "If both Assertion and Reason are correct and the Reason is a correct explanation of the Assertion.",
+   "If both Assertion and Reason are correct but Reason is not a correct explanation of the Assertion.",
+   "If the Assertion is correct but Reason is incorrect.",
+   "If the Assertion is incorrect but Reason is correct."
+  ],
+  "answer": "D",
+  "solution": "The threshold frequency is the minimum frequency required for the ejection of electron from the metal surface[...]",
+  "has_figure": false
+ },
+ {
+  "number": "52",
+  "stem": "Statement I : The electron gain process may be exothermic or endothermic whereas ionization is always exothermic.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

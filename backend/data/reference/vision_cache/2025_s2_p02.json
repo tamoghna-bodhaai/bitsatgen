@@ -1,0 +1,93 @@
+[
+ {
+  "number": 7,
+  "stem": "If the rms speed of oxygen molecules at $0^{\\circ}\\mathrm{C}$ is $160\\ \\mathrm{m/s}$, find the rms speed of hydrogen molecules at $0^{\\circ}\\mathrm{C}$.",
+  "options": [
+   "$640\\ \\mathrm{m/s}$",
+   "$40\\ \\mathrm{m/s}$",
+   "$80\\ \\mathrm{m/s}$",
+   "$332\\ \\mathrm{m/s}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 8,
+  "stem": "The ratio of powers of two motors is $\\frac{\\sqrt[3]{x}}{\\sqrt{x+1}}$, that are capable of raising $300\\ \\mathrm{kg}$ water in $5$ minutes and $50\\ \\mathrm{kg}$ water in $2$ minutes respectively from a well of $100\\ \\mathrm{m}$ deep. The value of $x$ will be",
+  "options": [
+   "$2$",
+   "$4$",
+   "$2.4$",
+   "$16$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 9,
+  "stem": "The amplitude of magnetic field in an electromagnetic wave propagating along $y$-axis is $6.0\\times 10^{-7}\\ \\mathrm{T}$. The maximum value of electric field in the electromagnetic wave is:",
+  "options": [
+   "$5\\times 10^{14}\\ \\mathrm{V\\,m^{-1}}$",
+   "$180\\ \\mathrm{V\\,m^{-1}}$",
+   "$2\\times 10^{15}\\ \\mathrm{V\\,m^{-1}}$",
+   "$6.0\\times 10^{-7}\\ \\mathrm{V\\,m^{-1}}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 10,
+  "stem": "If $E$ and $G$ respectively denote energy and gravitational constant, then $\\frac{E}{G}$ has the dimensions of :",
+  "options": [
+   "$[\\mathrm{M}^{2}][\\mathrm{L}^{-1}][\\mathrm{T}^{0}]$",
+   "$[\\mathrm{M}][\\mathrm{L}^{-1}][\\mathrm{T}^{-1}]$",
+   "$[\\mathrm{M}][\\mathrm{L}^{0}][\\mathrm{T}^{0}]$",
+   "$[\\mathrm{M}^{2}][\\mathrm{L}^{-2}][\\mathrm{T}^{-1}]$"
+  ],
+  "answer": "A",
+  "solution": "$E=energy=[\\mathrm{M L^{2}T^{-2}}]$\n\n$G=Gravitational\\ constant=[\\mathrm{M^{-1}L^{3}T^{-2}}]$\n\nSo $\\frac{E}{G}=\\frac{[E]}{[G]}=\\frac{\\mathrm{ML^{2}T^{-2}}}{\\mathrm{M^{-1}L^{3}T^{-2}}}=[\\mathrm{M^{2}L^{-1}T^{0}}]$",
+  "has_figure": false
+ },
+ {
+  "number": 11,
+  "stem": "Two bodies of mass $4\\ \\mathrm{kg}$ and $6\\ \\mathrm{kg}$ are tied to the ends of a massless string. The string passes over a pulley which is frictionless (see figure). The acceleration of the system in terms of acceleration due to gravity ($g$) is :",
+  "options": [
+   "$g/10$",
+   "$g$",
+   "$g/2$",
+   "$g/5$"
+  ],
+  "answer": "D",
+  "solution": "$a=\\frac{(m_{2}-m_{1})g}{m_{1}+m_{2}}$\n\n$a=\\frac{(6-4)g}{6+4}=\\frac{2g}{10}$\n\n$a=\\frac{g}{5}$",
+  "has_figure": true
+ },
+ {
+  "number": 12,
+  "stem": "A student measures the terminal potential difference (of a cell (of emf $E$ and internal resistance $r$) as a function of the current ($I$) flowing through it. The slope and intercept, of the graph between $V$ and $I$, then, respectively, equal:",
+  "options": [
+   "$-r$ and $E$",
+   "$r$ and $-E$",
+   "$-E$ and $r$",
+   "$E$ and [...]"
+  ],
+  "answer": "A",
+  "solution": "The terminal potential difference of a cell is given by\n\n$V+Ir=E$\n\n$V=V_A-V_B$\n\nor $V=E-Ir$\n\n$\\Rightarrow\\ \\frac{dV}{dI}=-r$, Also for, $i=0$ then $V=E$\n\n$\\therefore\\ slope=-r,\\ intercept=E$",
+  "has_figure": false
+ },
+ {
+  "number": 13,
+  "stem": "The length of a rubber cord is $l_1$ meter when tension is [...] N and $l_2$ meter when tension is $6\\ \\mathrm{N}$ respectively. The length when tension is $9\\ \\mathrm{N}$ is",
+  "options": [
+   "$(6l_2-1.5l_1)\\ \\mathrm{m}$",
+   "$(3l_2-2l_1)\\ \\mathrm{m}$",
+   "$(2.5l_1-3.5l_2)\\ \\mathrm{m}$",
+   "$(2.5l_2-1.5l_1)\\ \\mathrm{m}$"
+  ],
+  "answer": "D",
+  "solution": "Let $L$ be the original length of the rubber [...]",
+  "has_figure": false
+ }
+]

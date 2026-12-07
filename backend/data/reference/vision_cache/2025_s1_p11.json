@@ -1,0 +1,153 @@
+[
+ {
+  "number": 62,
+  "stem": "(a) The professor discussed / (b) about the new policy / (c) in detail / (d) during the seminar.",
+  "options": [
+   "The professor discussed",
+   "about the new policy",
+   "in detail",
+   "during the seminar"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 63,
+  "stem": "(a) She insisted / (b) to meet the committee members / (c) before making / (d) the final decision.",
+  "options": [
+   "She insisted",
+   "to meet the committee members",
+   "before making",
+   "the final decision"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 64,
+  "stem": "Though the evidence was circumstantial, the lawyer skilfully [...] doubts about the witness's credibility during cross-examination.",
+  "options": [
+   "concealed",
+   "fabricated",
+   "instilled",
+   "neglected"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 65,
+  "stem": "Despite being an expert in her field, she remained ______ and always credited her team for the success.",
+  "options": [
+   "arrogant",
+   "modest",
+   "boastful",
+   "dominant"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 66,
+  "stem": "Choose the word which is nearest in meaning to the given word. Finicky",
+  "options": [
+   "Easy-going",
+   "Punctual",
+   "Fussy",
+   "Polite"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 67,
+  "stem": "Choose the word opposite in meaning to the word given in capital. BRUSQUE",
+  "options": [
+   "Affable",
+   "Abrupt",
+   "Stern",
+   "Terse"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 68,
+  "stem": "According to the passage, how is attention treated in the digital age?",
+  "options": [
+   "It is protected by apps and platforms",
+   "It is considered a limited resource exploited by algorithms",
+   "It is irrelevant in modern multitasking",
+   "It is enhanced through constant connectivity"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 69,
+  "stem": "What is the main goal of digital minimalism according to the passage?",
+  "options": [
+   "To eliminate all use of digital devices",
+   "To promote increased use of social media responsib[...]",
+   "To encourage purposeful and mindful use of technology",
+   "To create new algorithms that reduce screen time"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 70,
+  "stem": "By criticizing the local authorities, the journalist stirred hornet's nest.",
+  "options": [
+   "Discovered a beehive",
+   "Got himself into a comfortable situation",
+   "Helped resolve a major conflict",
+   "Created a troublesome or chaotic situation"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 71,
+  "stem": "If DANGER is coded as 11-8-21-14-12-25, then how will be coded the word MACHINE?",
+  "options": [
+   "10-21-15-14-26-17-18",
+   "20-8-10-16-17-22-13",
+   "20-10-8-12-15-16-7",
+   "20-8-10-15-16-21-12"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 72,
+  "stem": "X told Y, \"Though I am the son of your father, you are [...] my brother\". How is $X$ related to $Y$?",
+  "options": [
+   "Son",
+   "Daughter",
+   "Father",
+   "None of these"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 73,
+  "stem": "Select the figure that will replace the question mark (?) in the following figure series.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

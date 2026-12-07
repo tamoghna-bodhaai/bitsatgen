@@ -1,0 +1,12 @@
+{
+ "stem": "Let $A(1,2)$ and $C(3,4)$ be the end points of one of the diagonals of a square $ABCD$. If $B(\\alpha,\\beta)$ and $D(\\gamma,\\delta)$ are the end points of the other diagonal of this square, then find the value of $\\alpha+\\beta-\\gamma+\\delta$.",
+ "options": [
+  "$0$",
+  "$6$",
+  "$8$",
+  "$4$"
+ ],
+ "solution": "Slope of $AC=\\frac{4-2}{3-1}=1$. $AC$ makes $45^\\circ$ with x-axis and y-axis. $BC\\parallel AD$. $BC$ is parallel to y-axis. $AB\\parallel x$-axis. $B(3,2),D(1,4)$. $\\alpha=3,\\beta=2,\\gamma=1,\\delta=4$. $\\alpha+\\beta-\\gamma+\\delta=8$.",
+ "figure_description": "A square is drawn with A at the lower left, B at the lower right, C at the upper right, and D at the upper left. Its sides are horizontal and vertical. A is labeled (1, 2), B is labeled (α, β), C is labeled (3, 4), and D is labeled (γ, δ). The diagonal AC runs from A to C, with a 45° angle marked at A between AC and the horizontal side AB.",
+ "complete": true
+}

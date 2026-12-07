@@ -1,0 +1,12 @@
+{
+ "stem": "Two long current carrying conductors are placed parallel to each other at a distance of $8\\,\\mathrm{cm}$ between them. The magnitude of magnetic field produced at mid-point between the two conductors due to current flowing in them is $300\\,\\mu\\mathrm{T}$. The equal current flowing in the two conductors is",
+ "options": [
+  "$30\\,\\mathrm{A}$ in the same direction.",
+  "$30\\,\\mathrm{A}$ in the opposite direction.",
+  "$60\\,\\mathrm{A}$ in the opposite direction.",
+  "$300\\,\\mathrm{A}$ in the opposite direction."
+ ],
+ "solution": "$B$ at $O = 2\\frac{\\mu_0 I}{2\\pi r}$ $\\frac{2\\times4\\pi\\times10^{-7} I}{2\\pi\\,4\\times10^{-2}}=3\\times10^{-4}\\,\\mathrm{T}$ $I=30\\,\\mathrm{A}$ in opp. direction",
+ "figure_description": null,
+ "complete": true
+}

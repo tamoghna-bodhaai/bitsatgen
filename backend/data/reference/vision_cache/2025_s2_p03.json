@@ -1,0 +1,75 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "cord and $K$ be the force constant of rubber cord.\n\nFinal length = initial length + elongation\n\n$L'=L+\\frac{F}{K}$\n\nFor tension $4\\,\\mathrm{N}$\n\n$\\ell_1=L+\\frac{4}{K}$\n\nFor tension $6\\,\\mathrm{N}$\n\n$\\ell_2=L+\\frac{6}{K}$\n\nSolving (i) and (ii) we get\n\n$L=3\\ell_1-2\\ell_2$ and $K=\\frac{2}{\\ell_2-\\ell_1}$\n\nwhen tension is $9\\,\\mathrm{N}$, then\n\n$length=L+\\frac{9}{K}=2.5\\ell_2-1.5\\ell_1$",
+  "has_figure": false
+ },
+ {
+  "number": 14,
+  "stem": "A metre scale is balanced on a knife edge at its centre. When two coins, each of mass $10\\,\\mathrm{g}$ are put one on the top of the other at the $10.0\\,\\mathrm{cm}$ mark the scale is found to be balanced at $40.0\\,\\mathrm{cm}$ mark. The mass of the metre scale is found to be $x\\times10^{-2}\\,\\mathrm{kg}$. The value of $x$ is",
+  "options": [
+   "$6$",
+   "$12$",
+   "$18$",
+   "$24$"
+  ],
+  "answer": "A",
+  "solution": "Let mass of scale be '$m$'. Then,\n\nAbout '$P'\\ \\hat{\\tau}_{net}=0$\n\n$\\Rightarrow 2\\times10^{-2}\\,\\mathrm{g}\\times30-mg\\times10=0$\n\n$\\Rightarrow 6\\times10^{-1}-10m=0\\Rightarrow0.6=10m$\n\n$\\Rightarrow m=\\frac{0.6}{10}\\Rightarrow m=0.06\\,\\mathrm{kg}$",
+  "has_figure": true
+ },
+ {
+  "number": 15,
+  "stem": "Two solid metal balls of radii $r$ and $2r$ are falling with their terminal speeds in a viscous liquid. What is the r[...] of drag force acting on these two balls?",
+  "options": [
+   "$1:2$",
+   "$1:4$",
+   "$1:8$",
+   "$4:1$"
+  ],
+  "answer": "C",
+  "solution": "$F_v=mg-F_b$\n\n$=\\rho Vg-\\rho_lVg=Vg(\\rho-\\rho_l)$\n\n$So,\\ \\frac{F_{v_1}}{F_{v_2}}=\\frac{V_1}{V_2}=\\left(\\frac{r}{2r}\\right)^3=\\frac{1}{8}$",
+  "has_figure": false
+ },
+ {
+  "number": 16,
+  "stem": "A car moves at a speed of $20\\,\\mathrm{ms^{-1}}$ on a banked track describes an arc of a circle of radius $40\\sqrt{3}\\,\\mathrm{m}$. The ang[...] of banking is $(g=10\\,\\mathrm{ms^{-2}})$",
+  "options": [
+   "$25^\\circ$",
+   "$60^\\circ$",
+   "$45^\\circ$",
+   "$30^\\circ$"
+  ],
+  "answer": "D",
+  "solution": "$\\tan\\theta=\\frac{v^2}{rg}$",
+  "has_figure": false
+ },
+ {
+  "number": 17,
+  "stem": "The height $y$ and the distance $x$ along the horizontal p[...] of a projectile on a certain planet [with no surrounding atmosphere] are given by $y=[5t-8t^2]$ metre and $x=[...]$ metre where $t$ is the time in second. The velocity with which the projectile is projected, is:",
+  "options": [
+   "$5\\,\\mathrm{m/s}$",
+   "$12\\,\\mathrm{m/s}$",
+   "$13\\,\\mathrm{m/s}$",
+   "not obtainable from data"
+  ],
+  "answer": "C",
+  "solution": "$v_x=\\frac{dx}{dt}=\\frac{d(12t)}{dt}=12$ and\n\n$v_y=\\frac{dy}{dt}=\\frac{d(5t-8t^2)}{dt}=5-16t.$\n\n$\\therefore\\ v_{t=0}=\\sqrt{v_x^2+v_y^2}=\\sqrt{12^2+5^2}=13\\,\\mathrm{m/s}$",
+  "has_figure": false
+ },
+ {
+  "number": 18,
+  "stem": "The centre of mass of a system of particles does not depend upon",
+  "options": [
+   "masses of the particles",
+   "forces acting on the particles",
+   "position of the particles",
+   "relative distances between the particles"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ }
+]

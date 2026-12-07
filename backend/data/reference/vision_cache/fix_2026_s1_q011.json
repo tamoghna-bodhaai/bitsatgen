@@ -1,0 +1,12 @@
+{
+ "stem": "Variation of current passing through a conductor as the voltage applied across its ends is varied as shown in the adjoining diagram. If the resistance ($R$) is determined at the points $A$, $B$, $C$ and $D$, we will find that",
+ "options": [
+  "$R_C=R_D$",
+  "$R_B>R_A$",
+  "$R_C>R_B$",
+  "None of these"
+ ],
+ "solution": "From the curve it is clear that slopes at points $A$, $B$, $C$, $D$ have following order $A>B>C>D$. And also resistance at any point equals to slope of the $V$ osi curve. So order of resistance at three points will be $R_A>R_B>R_C>R_D$.",
+ "figure_description": "A graph has voltage $V$ on the vertical axis and current $i$ on the horizontal axis, both increasing to the right/upward from the origin. A rising curve from the origin bends over and becomes less steep. Points $A$, $B$, $C$, and $D$ are marked in that order along the curve, with $A$ nearest the origin and $D$ at the farthest, upper-right end.",
+ "complete": true
+}

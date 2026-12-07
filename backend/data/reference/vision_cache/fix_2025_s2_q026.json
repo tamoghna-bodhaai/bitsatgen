@@ -1,0 +1,12 @@
+{
+ "stem": "A wire of resistance $160\\,\\Omega$ is melted and drawn in wire of one-fourth of its length. The new resistance of the wire will be",
+ "options": [
+  "$10\\,\\Omega$",
+  "$640\\,\\Omega$",
+  "$40\\,\\Omega$",
+  "$16\\,\\Omega$"
+ ],
+ "solution": "Volume = Constant $A_1L_1=A_2L_2$ $A_1L=A_2\\frac{L}{4}$ $4A_1=A_2$ $R_1=\\frac{\\rho L_1}{A_1}\\qquad R_2=\\frac{\\rho L_2}{A_2}$ $\\frac{R_2}{R_1}=\\frac{L_2A_1}{A_2L_1}=\\frac{L}{4}\\frac{A_1}{4A_1L}$ $R_2=\\frac{1}{16}R_1=10\\,\\Omega$",
+ "figure_description": null,
+ "complete": true
+}

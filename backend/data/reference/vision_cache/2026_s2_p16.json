@@ -1,0 +1,51 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "",
+   "",
+   ""
+  ],
+  "answer": "A",
+  "solution": "(a)",
+  "has_figure": true
+ },
+ {
+  "number": 83,
+  "stem": "In the following question, a set of three figures A, B, and C show a sequence of folding of a piece of paper. Fig. (C) shows the manner in which the folded paper has been cut. These three figures are followed by four answer figures from which you have to choose a figure which would most closely resemble the unfolded form of fig. (C).",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 84,
+  "stem": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives.",
+  "options": [
+   "45",
+   "30",
+   "40",
+   "35"
+  ],
+  "answer": "D",
+  "solution": "$7\\xrightarrow{\\times 3}21\\xrightarrow{\\times 3}63$\n$4\\xrightarrow{\\times 4}16\\xrightarrow{\\times 3}64$\n$5\\xrightarrow{\\times 7}35\\xrightarrow{\\times 7}245$",
+  "has_figure": true
+ },
+ {
+  "number": 85,
+  "stem": "In the question, there is a problem figure and four answer figures marked (a), (b), (c), (d) are given. Select the answer figure which is exactly the mirror image of the problem figure. [...]",
+  "options": [
+   "",
+   ""
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

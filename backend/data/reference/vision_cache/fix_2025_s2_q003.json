@@ -1,0 +1,12 @@
+{
+ "stem": "A 12 V, 60 W lamp is connected to the secondary of a step-down transformer, whose primary is connected to ac mains of 220 V. Assuming the transformer to be ideal, what is the current in the primary winding?",
+ "options": [
+  "$0.27\\,\\mathrm{A}$",
+  "$2.7\\,\\mathrm{A}$",
+  "$3.7\\,\\mathrm{A}$",
+  "$0.37\\,\\mathrm{A}$"
+ ],
+ "solution": "As transformer is ideal and for ideal transformer $P_{input}=P_{output}$ $\\therefore\\ (VI)_{in}=60 \\Rightarrow 220 \\times I=60$ $\\therefore\\ I=0.27\\,\\mathrm{A}$ As transformer is ideal and for ideal transformer $P_{input}=P_{output}$ $\\therefore\\ (VI)_{in}=60 \\Rightarrow 220 \\times I=60$ $\\therefore\\ I=0.27\\,\\mathrm{A}$",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "number": null,
+  "stem": "Choose the correct answer from the options given below:",
+  "options": [
+   "Formic acid",
+   "Formaldehyde",
+   "Benzaldehyde",
+   "Acetone",
+   "C and D only",
+   "A, b and c Only",
+   "A Only",
+   "B and c Only"
+  ],
+  "answer": "B",
+  "solution": "Apart from aldehyde, Formic acid also gives silver mirror test with ammoniacal silver nitrate.",
+  "has_figure": true
+ },
+ {
+  "number": 37,
+  "stem": "Which of these reactions is not a part of breakdown of ozone in stratosphere?",
+  "options": [
+   "$\\mathrm{ClO(g)+O(g)\\rightarrow Cl(g)+O_2(g)}$",
+   "$\\mathrm{Cl(g)+O_3(g)\\rightarrow ClO(g)+O_2(g)}$",
+   "$\\mathrm{2ClO\\rightarrow ClO_2(g)+Cl(g)}$",
+   "$\\mathrm{CF_2Cl_2(g)\\xrightarrow{uv}Cl(g)+CF_2Cl(g)}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 38,
+  "stem": "Among $\\mathrm{SO_2, NF_3, NH_3, XeF_2, ClF_3}$ and $\\mathrm{SF_4}$, the hybridization of the molecule with non-zero dipole moment and highest number of lone-pairs of electrons on the central atom is",
+  "options": [
+   "$\\mathrm{sp^3}$",
+   "$\\mathrm{dsp^2}$",
+   "$\\mathrm{sp^3d^2}$",
+   "$\\mathrm{sp^3d}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 39,
+  "stem": "The radius of the $2^{nd}$ orbit of $\\mathrm{Li^{2+}}$ is $x$. The expected radius of the $3^{rd}$ orbit of $\\mathrm{Be^{3+}}$ is",
+  "options": [
+   "$\\frac{9}{4}x$",
+   "$\\frac{4}{9}x$",
+   "$\\frac{27}{16}x$",
+   "$\\frac{16}{27}x$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 40,
+  "stem": "Compound 'B' is",
+  "options": [
+   "Structure shown",
+   "Structure shown",
+   "Structure shown",
+   "Structure shown"
+  ],
+  "answer": "B",
+  "solution": "$\\mathrm{NaNO_2+HCl\\rightarrow HNO_2+NaCl}$\n\nNitroso group will attack at para position due to steric considerations.",
+  "has_figure": true
+ },
+ {
+  "number": 41,
+  "stem": "Which of the following compounds is likely to show both Frenkel and Schottky defects in its crystalline form?",
+  "options": [
+   "$\\mathrm{AgBr}$",
+   "$\\mathrm{CsCl}$",
+   "$\\mathrm{KBr}$",
+   "$\\mathrm{ZnS}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 42,
+  "stem": "Find out the major product from the following reaction [...]",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

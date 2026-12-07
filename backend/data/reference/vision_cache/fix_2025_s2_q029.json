@@ -1,0 +1,12 @@
+{
+ "stem": "In the given figure, a body of mass $M$ is held between two massless springs, on a smooth inclined plane. The free ends of the springs are attached to firm supports. If each spring has spring constant $k$, the frequency of oscillation of given body is:",
+ "options": [
+  "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{Mg\\sin\\alpha}}$",
+  "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{Mg\\sin\\alpha}}$",
+  "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{M}}$",
+  "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{2M}}$"
+ ],
+ "solution": "(1) $K_{eq}=K_1+K_2=K+K=2K$ $T=2\\pi\\sqrt{\\frac{m}{K_{eq}}}=2\\pi\\sqrt{\\frac{m}{2K}}$ $f=\\frac{1}{T}=\\frac{1}{2\\pi}\\sqrt{\\frac{2K}{m}}$",
+ "figure_description": "A block labeled M rests on a plane inclined upward to the right. Two springs, each labeled K, lie along the plane, one on each side of the block; their outer ends are attached to fixed supports. The angle between the inclined plane and a horizontal line is labeled α.",
+ "complete": true
+}

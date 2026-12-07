@@ -1,0 +1,75 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "B",
+  "solution": "Reverse resistance $=\\frac{\\Delta V}{\\Delta I}=\\frac{1}{0.5\\times10^{-6}}=2\\times10^{6}\\,\\Omega$",
+  "has_figure": false
+ },
+ {
+  "number": 24,
+  "stem": "The approximate height from the surface of earth at which the weight of the body becomes $\\frac{1}{3}$ of its weight on the surface of earth is : [Radius of earth $R=6400\\,\\mathrm{km}$ and $\\sqrt{3}=1.732$]",
+  "options": [
+   "$3840\\,\\mathrm{km}$",
+   "$4685\\,\\mathrm{km}$",
+   "$2133\\,\\mathrm{km}$",
+   "$4267\\,\\mathrm{km}$"
+  ],
+  "answer": "B",
+  "solution": "$Mg'=\\frac{M}{3}g$\n\n$g'=\\frac{g}{3}$\n\n$g'=g\\left(\\frac{R}{R+h}\\right)^2=\\frac{g}{3}$\n\n$\\frac{R}{R+h}=\\frac{1}{\\sqrt{3}}$\n\n$h=(\\sqrt{3}-1)R$\n\n$=(1.732-1)6400$\n\n$h=4685\\,\\mathrm{km}$",
+  "has_figure": false
+ },
+ {
+  "number": 25,
+  "stem": "If the nucleus $_{13}^{27}\\mathrm{Al}$ has nuclear radius of about $3.6\\,\\mathrm{fm}$, then $_{32}^{125}\\mathrm{Te}$ would have its radius approximately as",
+  "options": [
+   "$9.6\\,\\mathrm{fm}$",
+   "$12.0\\,\\mathrm{fm}$",
+   "$4.8\\,\\mathrm{fm}$",
+   "$6.0\\,\\mathrm{fm}$"
+  ],
+  "answer": "D",
+  "solution": "If $R$ is the radius of the nucleus, the corresponding volume $\\frac{4}{3}\\pi R^3$ has been found to be proportional to $A$.\n\nThe relationship is expressed in inverse form as\n\n$R=R_0A^{1/3}$\n\nThe value of $R_0$ is $1.2\\times10^{-15}\\,\\mathrm{m}$, i.e., $1.2\\,\\mathrm{fm}$\n\nTherefore $\\frac{R_{\\mathrm{Al}}}{R_{\\mathrm{Te}}}=\\frac{R_0(A_{\\mathrm{Al}})^{1/3}}{R_0(A_{\\mathrm{Te}})^{1/3}}$\n\n$\\frac{R_{\\mathrm{Al}}}{R_{\\mathrm{Te}}}=\\frac{(A_{\\mathrm{Al}})^{1/3}}{(A_{\\mathrm{Te}})^{1/3}}=\\frac{(27)^{1/3}}{(125)^{1/3}}=\\frac{3}{5}$ or $R_{\\mathrm{Te}}=\\frac{5}{3}\\times R_{\\mathrm{Al}}=\\frac{5}{3}\\times3.6=6\\,\\mathrm{fm}$.",
+  "has_figure": false
+ },
+ {
+  "number": 26,
+  "stem": "A wire of resistance $160\\,\\Omega$ is melted and drawn in wi[...] one-fourth of its length. The new resistance of the [...] will be",
+  "options": [
+   "$10\\,\\Omega$",
+   "$640\\,\\Omega$",
+   "$40\\,\\Omega$",
+   "$16\\,\\Omega$"
+  ],
+  "answer": "A",
+  "solution": "Volume = Constant\n\n$A_1L_1=A_2L_2$\n\n$A_1L=A_2\\frac{L}{4}$\n\n$4A_1=A_2$\n\n$R_1=\\frac{\\rho L_1}{A_1}\\qquad R_2=\\frac{\\rho L_2}{A_2}$\n\n$\\frac{R_2}{R_1}=\\frac{L_2A_1}{A_2L_1}=\\frac{L}{4}\\frac{A_1}{4A_1L}$\n\n$R_2=\\frac{1}{16}R_1=10\\,\\Omega$",
+  "has_figure": false
+ },
+ {
+  "number": 27,
+  "stem": "Proton (P) and electron (e) will have same deBroglie wavelength when the ratio of their momentum is (assume, $m_p=1849\\,m_e$)",
+  "options": [
+   "$1:43$",
+   "$43:1$",
+   "$1:1849$",
+   "$1:1$"
+  ],
+  "answer": "D",
+  "solution": "De Broglie wavelength is $\\lambda=\\frac{h}{mv}$\n\n$\\lambda_p=\\lambda_e\\Rightarrow m_pv_p=m_ev_e\\Rightarrow p_p=p_e$",
+  "has_figure": false
+ },
+ {
+  "number": 28,
+  "stem": "In a Young's double slit experiment, a student observe[...] fringes in a certain segment of screen when a monoch[...]matic light of $600\\,\\mathrm{nm}$ wavelength is used. If the wave[...] length of light is changed to $400\\,\\mathrm{nm}$, then the numbe[...] fringes he would observe in the same region of the sc[...] is:",
+  "options": [
+   "$8$",
+   "$9$",
+   "$12$",
+   "$6$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ }
+]

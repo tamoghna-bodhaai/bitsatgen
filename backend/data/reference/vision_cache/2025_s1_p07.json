@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "2,6,6-trimethyl-2-propylcyclohexanone",
+   "2,6,6-trimethyl-4-propylcyclohexanone",
+   "1,4,4-trimethyl-1-propylcyclohexane",
+   "1-hydroxy-1,3-dimethylcyclohexene"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": "43",
+  "stem": "Suitable reaction condition for preparation of methyl phenyl ether is",
+  "options": [
+   "$\u0001mathrm{Ph-Br, MeO^-Na^+}$",
+   "$\u0001mathrm{PhO^-Na^+, MeOH}$",
+   "$\u0001mathrm{PhO^-Na^+, MeBr}$",
+   "$\u0001mathrm{Benzene, MeBr}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "44",
+  "stem": "Which type of isomerism is shown by 2, 3-dichlorobutane?",
+  "options": [
+   "Structural",
+   "Geometric",
+   "Optical",
+   "Diastereo"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "45",
+  "stem": "In the given conversion the compound A is :",
+  "options": [
+   "Bromine replaced by lithium; phenolic $\u0001mathrm{OH}$ group unchanged",
+   "Bromine replaced by lithium; phenolic group is $\u0001mathrm{OLi}$",
+   "Bromine retained; phenolic group is $\u0001mathrm{OC(CH_3)_3}$",
+   "Bromine replaced by $\u0001mathrm{C(CH_3)_3}$; phenolic $\u0001mathrm{OH}$ group unchanged"
+  ],
+  "answer": "B",
+  "solution": "$\u0001mathrm{(CH_3)_3CLi}$ acts as a base or it can give halogen exchange reaction",
+  "has_figure": true
+ },
+ {
+  "number": "46",
+  "stem": "The absolute configuration of is:",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

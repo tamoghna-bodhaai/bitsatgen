@@ -1,0 +1,12 @@
+{
+ "stem": "For a biased dice, the probability for the different faces turn up are Face | 1 | 2 | 3 | 4 | 5 | 6 P | 0.10 | 0.32 | 0.21 | 0.15 | 0.05 | 0.17 The dice is tossed and it is told that either the face 1 face 2 has shown up, then the probability that it is face 1 is",
+ "options": [
+  "$\\frac{16}{21}$",
+  "$\\frac{1}{10}$",
+  "$\\frac{5}{16}$",
+  "$\\frac{5}{21}$"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,64 @@
+[
+ {
+  "number": 123,
+  "stem": "A particle moves along the curve $6y=x^3+2$. The point 'P' on the curve at which the $y$-coordinate is changing 8 times as fast as the $x$-coordinate are $(4,11)$ and $(-4,-\\frac{31}{3})$.",
+  "options": [
+   "$x$-coordinates at the point P are $\\pm 4$",
+   "$y$-coordinates at the point $P$ are $11$ and $-\\frac{31}{3}$",
+   "Both (a) and (b)",
+   "None of the above"
+  ],
+  "answer": "C",
+  "solution": "Given, $6y=x^3+2$. On differentiating w.r.t. $t$, we get $6\\frac{dy}{dt}=3x^2\\frac{dx}{dt}\\Rightarrow 6\\times 8\\frac{dx}{dt}=3x^2\\frac{dx}{dt}\\Rightarrow 3x^2=48\\Rightarrow x^2=16\\Rightarrow x=\\pm4$. When $x=4$, then $6y=(4)^3+2\\Rightarrow 6y=64+2\\Rightarrow y=\\frac{66}{6}=11$. When $x=-4$, then $6y=(-4)^3+2\\Rightarrow 6y=-64+2\\Rightarrow y=\\frac{-62}{6}=-\\frac{31}{3}$. Hence, the required points on the curve are $(4,11)$ and $(-4,-\\frac{31}{3})$.",
+  "has_figure": false
+ },
+ {
+  "number": 124,
+  "stem": "The function $f(x)=xe^{x(1-x)}, x\\in R$, is:",
+  "options": [
+   "increasing in $(-\\frac{1}{2},1)$",
+   "decreasing in $(\\frac{1}{2},2)$",
+   "increasing in $(-1,-\\frac{1}{2})$",
+   "decreasing in $(-\\frac{1}{2},\\frac{1}{2})$"
+  ],
+  "answer": "A",
+  "solution": "$f(x)=xe^{x(1-x)}$; $f'(x)=-e^{x(1-x)}(2x+1)(x-1)=0$. $x=1,-\\frac{1}{2}$. Sign chart: $(-\\infty,-\\frac{1}{2})$ is $-$, $(-\\frac{1}{2},1)$ is $+$, and $(1,\\infty)$ is $-$. $\\therefore f(x)$ is increasing in $(-\\frac{1}{2},1)$",
+  "has_figure": true
+ },
+ {
+  "number": 125,
+  "stem": "The area bounded by the curves $x^2+y^2=25$, $4y=|4-x^2|$, and $x=0$, above the $x$-axis is",
+  "options": [
+   "$2+\\frac{25}{2}\\sin^{-1}\\frac{4}{5}$",
+   "$2+\\frac{25}{4}\\sin^{-1}\\frac{4}{5}$",
+   "$2+\\frac{25}{2}\\sin^{-1}\\frac{1}{5}$",
+   "None of these"
+  ],
+  "answer": "A",
+  "solution": "The required area $=\\int_0^4\\sqrt{25-x^2}\\,dx-\\int_0^2\\frac{4-x^2}{4}\\,dx-\\int_2^4\\frac{x^2-4}{4}\\,dx$ $=\\left[\\frac{x}{2}\\sqrt{25-x^2}+\\frac{25}{2}\\sin^{-1}\\frac{x}{5}\\right]_0^4-\\frac{1}{4}\\left[4x-\\frac{x^3}{3}\\right]_0^2-\\frac{1}{4}\\left[\\frac{x^3}{3}-4x\\right]_2^4$ $=2+\\frac{25}{2}\\sin^{-1}\\frac{4}{5}$",
+  "has_figure": true
+ },
+ {
+  "number": 126,
+  "stem": "If a and b are arbitrary constants, then the differential equation corresponding to the family of curves given by: $y=ax^2-2abx+ab^2$ is",
+  "options": [
+   "$2x\\frac{d^2y}{dx^2}=\\left(\\frac{dy}{dx}\\right)^2$",
+   "$2y\\frac{d^2y}{dx^2}=\\left(\\frac{dy}{dx}\\right)^2$",
+   "$2x\\left(\\frac{dy}{dx}\\right)^2=\\frac{d^2y}{dx^2}$",
+   "$2y\\left(\\frac{dy}{dx}\\right)^2=\\frac{d^2y}{dx^2}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 127,
+  "stem": "The general solution of the differential equation $x^3\\,dx-xy^2\\,dy+y^3\\,dx=0$ is",
+  "options": [
+   "$y^3=3x^4+cx$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

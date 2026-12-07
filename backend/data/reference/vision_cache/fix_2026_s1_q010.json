@@ -1,0 +1,12 @@
+{
+ "stem": "When $M_1$ gram of ice at $-10^\\circ\\mathrm{C}$ (specific heat $=0.5\\ \\mathrm{calg}^{-1}{}^\\circ\\mathrm{C}^{-1}$) is added to $M_2$ gram of water at $50^\\circ\\mathrm{C}$, finally no ice is left and the water is at $0^\\circ\\mathrm{C}$. The value of latent heat of ice, in $\\mathrm{calg}^{-1}$ is",
+ "options": [
+  "$\\frac{5M_1}{M_2}-50$",
+  "$\\frac{50M_2}{M_1}$",
+  "$\\frac{50M_2}{M_1}-5$",
+  "$\\frac{5M_2}{M_1}-5$"
+ ],
+ "solution": "Heat lost = Heat gain $\\Rightarrow M_2\\times 1\\times 50=M_1\\times 0.5\\times 10+M_1.L_f$ $\\Rightarrow L_f=\\frac{50M_2-5M_1}{M_1}=\\frac{50M_2}{M_1}-5$",
+ "figure_description": null,
+ "complete": true
+}

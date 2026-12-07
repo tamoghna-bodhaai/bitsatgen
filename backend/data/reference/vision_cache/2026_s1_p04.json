@@ -1,0 +1,80 @@
+[
+ {
+  "number": 17,
+  "stem": "The Young's double slit experiment is performed with blue and with green light of wavelengths $4360\\ \\mathring{A}$ and $5460\\ \\mathring{A}$ respectively. If $x$ is the distance of 4th maxima from the central one, then",
+  "options": [
+   "$x\\ (blue)=x\\ (green)$",
+   "$x\\ (blue)>x\\ (green)$",
+   "$\\frac{x(blue)}{x(green)}\\approx 0.79$",
+   "$\\frac{x(blue)}{x(green)}=1.25$"
+  ],
+  "answer": "C",
+  "solution": "Distance of $n$th maxima, $x=n\\cdot\\frac{D}{d}\\propto\\lambda$. As $\\lambda_b<\\lambda_g$, therefore $x_{blue}<x_{green}$.",
+  "has_figure": false
+ },
+ {
+  "number": 18,
+  "stem": "The cathode of a photoelectric cell is changed such that the work function changes from $W_1$ to $W_2$ ($W_2>W_1$). If the current before and after are $I_1$ and $I_2$, all other conditions remaining unchanged, then (assuming $h\\nu>W_2$)",
+  "options": [
+   "$I_1=I_2$",
+   "$I_1<I_2$",
+   "$I_1>I_2$",
+   "$I_1<I_2<2I_2$"
+  ],
+  "answer": "A",
+  "solution": "The work function has no effect on current so long as $h\\nu>W_0$. The photoelectric current is proportional to the intensity of light. There is no change in the intensity of light, therefore $I_1=I_2$.",
+  "has_figure": false
+ },
+ {
+  "number": 19,
+  "stem": "While approaching a planet circling a distant star, an astronaut determines the radius of a planet is half of that of the earth. After landing on its surface, he finds its acceleration due to gravity is twice as that of the earth. The ratio of the mass of planet and that of the earth.",
+  "options": [
+   "$1:2$",
+   "$2:3$",
+   "$3:4$",
+   "$4:5$"
+  ],
+  "answer": "A",
+  "solution": "$\\frac{g_p}{g_e}=2,\\ \\frac{R_p}{R_e}=\\frac{1}{2}$ So, $M_p/M_e=1:2$",
+  "has_figure": false
+ },
+ {
+  "number": 20,
+  "stem": "A ball rolls without slipping. The radius of gyration of the ball about an axis passing through its centre of mass is $K$. If radius of the ball be $R$, then the fraction of total energy associated with its rotational energy will be",
+  "options": [
+   "$\\frac{K^2}{R^2}$",
+   "$\\frac{K^2}{K^2+R^2}$",
+   "$\\frac{R^2}{K^2+R^2}$",
+   "$\\frac{K^2+R^2}{R^2}$"
+  ],
+  "answer": "B",
+  "solution": "$\\frac{R.K.E}{T.K.E}=\\frac{\\frac{1}{2}I\\omega^2}{\\frac{1}{2}Mv^2\\left(1+\\frac{k^2}{R^2}\\right)}$ $=\\frac{\\frac{1}{2}MK^2\\omega^2}{\\frac{1}{2}MR^2\\omega^2\\left(1+\\frac{k^2}{R^2}\\right)}$ $=\\frac{K^2}{R^2\\left(1+\\frac{K^2}{R^2}\\right)}$ $=\\frac{K^2}{R^2+K^2}$",
+  "has_figure": false
+ },
+ {
+  "number": 21,
+  "stem": "A current through a wire depends on time as $i=\\alpha_0t+\\beta t^2$ where $\\alpha_0=20\\ \\mathrm{A/s}$ and $\\beta=8\\ \\mathrm{As^{-2}}$. Find the charge crossed through a section of the wire in $15\\ \\mathrm{s}$.",
+  "options": [
+   "$2250\\ \\mathrm{C}$",
+   "$11250\\ \\mathrm{C}$",
+   "$2100\\ \\mathrm{C}$",
+   "$260\\ \\mathrm{C}$"
+  ],
+  "answer": "B",
+  "solution": "Given, $i=\\alpha_0t+\\beta t^2$\\n\\nPut $\\alpha_0=20$ and $\\beta=8$,\\n\\nwe get $i=20t+8t^2$\\n\\nCurrent, $i=\\frac{dq}{dt}\\Rightarrow\\int dq=\\int i\\,dt$\\n\\n$\\Rightarrow q=\\int_0^{15}(20t+8t^2)\\,dt$\\n\\n$\\Rightarrow q=\\left(\\frac{20t^2}{2}+\\frac{8t^3}{3}\\right)_0^{15}$\\n\\n$=20\\times\\left(\\frac{15^2-0^2}{2}\\right)+\\frac{8}{3}(15^3-0^3)$\\n\\n$\\Rightarrow q=10\\times(15)^2+\\frac{8(15)^3}{3}$\\n\\n$\\Rightarrow q=2250+9000=11250\\mathrm{C}$",
+  "has_figure": false
+ },
+ {
+  "number": 22,
+  "stem": "The maximum load a wire can withstand without breaking, when its length is reduced to half of its original length, will:",
+  "options": [
+   "be double",
+   "be half",
+   "be four times",
+   "remain same"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "If $z_1=x+iy$, $z_2=a+ib$ and $x^2+y^2=a^2+b^2$, then [...] $Z_2=$",
+ "options": [
+  "$|z_1|\\operatorname{cis}(\\tan^{-1}(\\frac{b}{a}))$",
+  "$|\\overline{z_2}|z_1$",
+  "$z_1\\operatorname{cis}(\\tan^{-1}(\\frac{y}{x}))$",
+  "$z_1$"
+ ],
+ "solution": "Given, $z_1=x+iy$, $z_2=a+ib$ and $x^2+y^2=a^2+b^2$ $|z_1|=\\sqrt{x^2+y^2}=\\sqrt{a^2+b^2}=|z_2|$ Argument of $z_2$: $\\theta=\\tan^{-1}(\\frac{b}{a})$ Polar form of $z_2$: $z_2=|z_2|\\operatorname{cis}(\\theta)=|z_1|\\operatorname{cis}(\\tan^{-1}(\\frac{b}{a}))$",
+ "figure_description": null,
+ "complete": false
+}

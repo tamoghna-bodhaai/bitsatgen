@@ -1,0 +1,12 @@
+{
+ "stem": "All possible 3 digit numbers are formed using the digits $0, 2, 3, 5, 7, 9$ without repeating any digit. Then the number of numbers among them which are divisible by 15 is",
+ "options": [
+  "11",
+  "14",
+  "16",
+  "36"
+ ],
+ "solution": "A number is divisible by $15$ if it is divisible by both $3$ and $5$, so last digit is $0$ or $5$ and some in divisible by $3$. Possible ways, $(2,7,0)\\to 2! = 2$ ways $(3,9,0)\\to 2! = 2$ ways $(5,7,0)\\to 2! = 2$ ways $(9,0,5)\\to 1$ ways $(3,7,5)\\to 2! = 2$ ways $(7,9,5)\\to 2! = 2$ ways Total $= 11$ ways.",
+ "figure_description": null,
+ "complete": true
+}

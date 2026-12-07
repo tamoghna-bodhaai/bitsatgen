@@ -1,0 +1,12 @@
+{
+ "stem": "Some liquid is filled in a cylindrical vessel of radius $R$. Let $F_1$ be the force applied by the liquid on the bottom of the cylinder. Now the same liquid is poured into a vessel of uniform square cross-section of side $R$. Let $F_2$ be the force applied by the liquid on the bottom of this new vessel. (Neglect atmosphere pressure) Then",
+ "options": [
+  "$F_1=\\pi F_2$",
+  "$F_1=\\frac{F_2}{\\pi}$",
+  "$F_1=\\sqrt{\\pi}F_2$",
+  "$F_1=F_2$"
+ ],
+ "solution": "$(d)\\quad \\pi R^2h_1=\\pi R^2h_2$ $\\therefore\\ \\pi h_1=h_2$ $\\frac{F_1}{F_2}=\\frac{\\rho gh_1\\times\\pi R^2}{\\rho gh_2\\times R^2}$ $=\\frac{\\pi h_1}{h_2}=1$ [Diagram of liquid in two vessels, with heights $h_1$ and $h_2$]",
+ "figure_description": null,
+ "complete": true
+}

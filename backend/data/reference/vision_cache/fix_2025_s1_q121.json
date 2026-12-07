@@ -1,0 +1,12 @@
+{
+ "stem": "The number of four digit numbers with distinct digits is :",
+ "options": [
+  "$9\\times{}^9C_3$",
+  "$9\\times{}^9P_3$",
+  "${}^{10}C_3$",
+  "${}^{10}P_3$"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

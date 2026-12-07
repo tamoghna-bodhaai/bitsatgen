@@ -1,0 +1,12 @@
+{
+ "stem": "A student measures the terminal potential difference (of a cell (of emf $E$ and internal resistance $r$) as a function of the current ($I$) flowing through it. The slope and intercept, of the graph between $V$ and $I$, then, respectively, equal:",
+ "options": [
+  "$-r$ and $E$",
+  "$r$ and $-E$",
+  "$-E$ and $r$",
+  "$E$ and [...]"
+ ],
+ "solution": "The terminal potential difference of a cell is given by $V+Ir=E$ $V=V_A-V_B$ or $V=E-Ir$ $\\Rightarrow\\ \\frac{dV}{dI}=-r$, Also for, $i=0$ then $V=E$ $\\therefore\\ slope=-r,\\ intercept=E$",
+ "figure_description": null,
+ "complete": false
+}

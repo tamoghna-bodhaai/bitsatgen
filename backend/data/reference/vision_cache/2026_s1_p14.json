@@ -1,0 +1,67 @@
+[
+ {
+  "number": 78,
+  "stem": "In a given code SISTER is coded as 535301. UNCLE as 84670 and BOY as 129. How is RUSTIC written in that code?",
+  "options": [
+   "633185",
+   "185336",
+   "363815",
+   "581363"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 79,
+  "stem": "Pointing to a woman, Nirmal said, \"She is the daughter of my wife's grandfather's only child\". How is the woman related to Nirmal ?",
+  "options": [
+   "Wife",
+   "Sister-in-law",
+   "Sister",
+   "Data inadequate"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 80,
+  "stem": "E is the daughter of P who is the husband of the only daughter-in-law of K ? How is E related to K?",
+  "options": [
+   "Daughter",
+   "Granddaughter",
+   "Grandmother",
+   "Mother"
+  ],
+  "answer": "B",
+  "solution": "Grandfather (K) → Daughter in law; Father (P) — (X) wife; Daughter (E). Here X is daughter in law of K and wife of P. Hence, E is the granddaughter of K.",
+  "has_figure": true
+ },
+ {
+  "number": 81,
+  "stem": "In each question below, given two statements followed by four conclusions numbered I to IV. Consider the statements to be true even if they seem at variance with commonly known facts. Determine which conclusions logically follow from the given statements.\nStatement:\nAll roads are bricks.\nSome bricks are ropes.\nAll ropes are doors.\nConclusions:\n• Some roads are doors.\n• Some doors are bricks.\n• Some roads are not doors.\n• All doors are ropes.",
+  "options": [
+   "Only I and II follow.",
+   "Only I, II and III follow.",
+   "Either I or III and II follow.",
+   "Either I or III and IV follow."
+  ],
+  "answer": "C",
+  "solution": "[Diagram labels: Roads, Bricks, Ropes, Doors]\nConclusions -\n• Some roads are doors (O)\n• Some doors are bricks (P)\n• Some roads are not doors (O)\n• All doors are ropes (O)\n\nSome roads are doors ⇒ either I or III.",
+  "has_figure": true
+ },
+ {
+  "number": 82,
+  "stem": "Statement:\nAll aeroplanes are trains.\nSome trains are chairs.\nConclusions:\n(I) Some aeroplanes are chairs.\n(II) Some chairs are aeroplanes.\n(III) Some chairs are trains.\n(IV) Some trains are aeroplanes.",
+  "options": [
+   "None follows",
+   "Only I and II follow",
+   "Only II and III follow",
+   "Only III and IV follow"
+  ],
+  "answer": "D",
+  "solution": "[Diagram labels: Aeroplane, Train, Chair]\nConclusion:-\n\n(I) Some aeroplane are chairs. O\n\n(II) Some chairs are aeroplane. \"O\n\n(III) Some chairs are trains P\n\n(IV) Some trains are aeroplanes. P",
+  "has_figure": true
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "A long solenoid carrying a current produces a magnetic field $B$ along its axis. If the current is doubled and the number of turns per cm is halved, the new value of magnetic field will be equal to",
+ "options": [
+  "$B$",
+  "$2\\ B$",
+  "$4\\ B$",
+  "$\\frac{B}{2}$"
+ ],
+ "solution": "$B_1 = \\mu_0 nI$\\n$B_2 = \\mu_0 (\\frac{n}{2})(2I)$\\n$\\Rightarrow B_1 = B_2$",
+ "figure_description": null,
+ "complete": true
+}

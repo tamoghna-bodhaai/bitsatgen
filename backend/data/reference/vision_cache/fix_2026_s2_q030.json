@@ -1,0 +1,12 @@
+{
+ "stem": "Consider a Young's double slit experiment as shown in figure. What should be the slit separation $d$ in terms of wavelength $\\lambda$ such that the first minima occurs directly in front of the slit ($S_1$)?",
+ "options": [
+  "$\\frac{\\lambda}{2(5-\\sqrt{2})}$",
+  "$\\frac{\\lambda}{(5-\\sqrt{2})}$",
+  "$\\frac{\\lambda}{(\\sqrt{5}-2)}$",
+  "$\\frac{\\lambda}{2(\\sqrt{5}-2)}$"
+ ],
+ "solution": "$\\sqrt{5}d-2d=\\frac{\\lambda}{2}$",
+ "figure_description": "Two vertical slits, S₁ above S₂, are on a vertical line to the left of a vertical screen. The slit separation S₁S₂ is labelled d. The horizontal distance from the slit line to the screen is labelled 2d. Point P on the screen is at the same height as S₁ and is labelled “1st minima.” A source is shown between the two slits.",
+ "complete": true
+}

@@ -1,0 +1,99 @@
+[
+ {
+  "number": 85,
+  "stem": "Select the figure that will replace the question mark (?) in the following figure series.",
+  "options": [
+   "filled star, outlined diamond, outlined square, outlined circle",
+   "outlined circle, outlined square, outlined diamond, filled star",
+   "filled star, outlined square, outlined diamond, outlined circle",
+   "outlined square, filled star, outlined circle, outlined diamond"
+  ],
+  "answer": "C",
+  "solution": "In every next figure, each symbol is shifted to its next top position along the same diagonal and the symbol at the top position moves to the bottom position in every next figure.",
+  "has_figure": true
+ },
+ {
+  "number": 86,
+  "stem": "1, 2, 3, 4, 5 and 6 have written on surface of dice. Four forms of dice shown below. In this dice which digit will be on the surface opposite to the digit 3?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "1"
+  ],
+  "answer": "C",
+  "solution": "From figure (ii) and (iii)\n\n1 will be opposite of 4\n\n2 will be opposite of 5\n\n3 will be opposite of 6 missing number",
+  "has_figure": true
+ },
+ {
+  "number": 87,
+  "stem": "If it is possible to form a word with the first, fourth, seventh and eleventh letters in the word 'SUPERFLUOUS', write the first letter of that word.",
+  "options": [
+   "O",
+   "E",
+   "S",
+   "L"
+  ],
+  "answer": "D",
+  "solution": "$S\\underline{U}P\\underline{E}R\\underline{F}L\\underline{U}OU\\underline{S}$",
+  "has_figure": false
+ },
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$1^{st}\\quad 4^{th}\\quad 7^{th}\\quad 11^{th}$\n\nSo, possible word with S, E, L, S is LE SS",
+  "has_figure": false
+ },
+ {
+  "number": 88,
+  "stem": "Find the odd one out: Ostrich, Crow, Pigeon, Sparrow",
+  "options": [
+   "Ostrich",
+   "Pigeon",
+   "Crow",
+   "Sparrow"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 89,
+  "stem": "AKP : 1121256 : LNO : ?",
+  "options": [
+   "196125144",
+   "144196225",
+   "144225196",
+   "41521"
+  ],
+  "answer": "B",
+  "solution": "A  K  P  :  1121256\n\n$1^2\\quad 11^2\\quad 16^2$\n\nSimilarly,\n\nL N O : 144196225\n\n$12^2\\quad 14^2\\quad 15^2$",
+  "has_figure": true
+ },
+ {
+  "number": 90,
+  "stem": "Which one set of letters when sequentially placed at gaps in the given letter series would complete it? fgg_ gff_____ f _____ gfg_____ fgfo",
+  "options": [
+   "fggf",
+   "ccfc",
+   "fgfg",
+   "ffgg"
+  ],
+  "answer": "A",
+  "solution": "The sequence is:\n\nf ggxf / gff /fgf / gxf fg/f",
+  "has_figure": false
+ },
+ {
+  "number": 91,
+  "stem": "Let $\\alpha,\\beta$ be the roots of the equation $x^2-\\sqrt{2}x+\\sqrt{6} =$ [...], and $\\frac{1}{\\alpha^2}+1$, $\\frac{1}{\\beta^2}+1$ be the roots of the equation $x^2+ax+b=0$. Then the roots of the equation $x^2-(a+b-2)x+(a+b+2)=0$ are:",
+  "options": [
+   "non-real complex numbers",
+   "real and both negative"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

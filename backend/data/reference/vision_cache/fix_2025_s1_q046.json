@@ -1,0 +1,12 @@
+{
+ "stem": "The absolute configuration of is:",
+ "options": [
+  "$(2S,3S)$",
+  "$(2R,3R)$",
+  "$(2R,3S)$",
+  "$(2S,3R)$"
+ ],
+ "solution": "At (2), [...]. ‘S’ configuration. At (3), [...]. ‘R’ configuration.",
+ "figure_description": "A vertical Fischer projection with CO₂H at the top and CH₃ at the bottom. At the upper intersection, H is on the left and OH on the right. At the lower intersection, H is on the left and Cl on the right.",
+ "complete": false
+}

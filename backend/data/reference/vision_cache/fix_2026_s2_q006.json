@@ -1,0 +1,12 @@
+{
+ "stem": "In the double slit experiment, the monochromatic source shifted to a position $S'$ at an angle $\\phi$ above $SQ$. The position of central bright fringe will be",
+ "options": [
+  "at $O'$",
+  "at $O$",
+  "at $O''$",
+  "at $P$"
+ ],
+ "solution": "When the source of light shifts by angle $\\phi$ then central fringe appears at angle $-\\phi$ as source $S'$, the mid point $Q$, and the central fringe are in a straight line.",
+ "figure_description": "A vertical source line is at the left, with $S'$ above $S$. A vertical line through the two slits is to the right of the source; the upper slit is labelled $S_1$, the lower slit $S_2$, and their midpoint is $Q$. A horizontal line runs from $S$ through $Q$ to the screen on the right, where the intersection is labelled $O$. On the screen, $O'$ is above $O$, while $O''$ and $P$ are below it, with $P$ near the bottom. Solid and dashed rays connect the source/slits to points on the screen; an angle $\\phi$ is marked between the horizontal direction and the direction from $S'$ toward $Q$.",
+ "complete": true
+}

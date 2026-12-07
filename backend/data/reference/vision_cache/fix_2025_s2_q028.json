@@ -1,0 +1,12 @@
+{
+ "stem": "In a Young's double slit experiment, a student observes [...] fringes in a certain segment of screen when a monochromatic light of $600\\,\\mathrm{nm}$ wavelength is used. If the wavelength of light is changed to $400\\,\\mathrm{nm}$, then the number of fringes he would observe in the same region of the screen is:",
+ "options": [
+  "$8$",
+  "$9$",
+  "$12$",
+  "$6$"
+ ],
+ "solution": "N. of fringe(n) $=\\frac{length\\ of\\ segment(x)}{fringe\\ width(\\beta)}$ $\\Rightarrow n=\\frac{x}{\\beta}$ $\\Rightarrow x=n\\beta=cons.$ $\\Rightarrow n_1\\beta_1=n_2\\beta_2$ $\\Rightarrow n_2=12$",
+ "figure_description": null,
+ "complete": false
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "In nucleophilic substitution reaction, order of halogens : incoming (attacking) nucleophile is: $\\mathrm{I^- > Br^- > Cl^-}$ The order of halogens as departing nucleophile should be:",
+ "options": [
+  "$\\mathrm{Br^- > I^- > Cl^-}$",
+  "$\\mathrm{I^- > Br^- > Cl^-}$",
+  "$\\mathrm{Cl^- > Br^- > I^-}$",
+  "$\\mathrm{Cl^- > I^- > Br^-}$"
+ ],
+ "solution": "Since the leaving group breaks away as a base, it is easier to displace weaker bases as compared to stronger bases. Thus less basic the substituent, the more easily it is displaced. Since the basic strength of the given groups is in order. $\\mathrm{I^- < Br^- < Cl^-}$ Thus the order of halogen leaving groups is $\\mathrm{I^- > Br^- > Cl^-}$",
+ "figure_description": null,
+ "complete": true
+}

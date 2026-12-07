@@ -1,0 +1,12 @@
+{
+ "stem": "Assertion : Threshold frequency is the maximum frequency required for the ejection of electron from the metal surface. Reason : Threshold frequency is characteristic of a metal.",
+ "options": [
+  "If both Assertion and Reason are correct and the Reason is a correct explanation of the Assertion.",
+  "If both Assertion and Reason are correct but Reason is not a correct explanation of the Assertion.",
+  "If the Assertion is correct but Reason is incorrect.",
+  "If the Assertion is incorrect but Reason is correct."
+ ],
+ "solution": "The threshold frequency is the minimum frequency required for the ejection of electron from the metal surface.",
+ "figure_description": null,
+ "complete": true
+}

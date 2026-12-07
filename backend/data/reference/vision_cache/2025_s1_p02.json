@@ -1,0 +1,132 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$Cx_1^2$",
+   "$\u0000frac{1}{2}Cx_1^2$",
+   "$Cx_1$",
+   "Zero"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 8,
+  "stem": "Two lighter nuclei combine to form a comparatively heavier nucleus by the relation given below:\n${}_{1}^{2}X + {}_{1}^{2}X = {}_{2}^{4}Y$\nThe binding energies per nucleon ${}_{1}^{2}X$ and ${}_{2}^{4}Y$ are 1.1 MeV and 7.6 MeV respectively. The energy released in this process is",
+  "options": [
+   "26 MeV",
+   "56 MeV",
+   "78 MeV",
+   "108 MeV"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 9,
+  "stem": "If E, L, M and G denote the quantities as energy, angular momentum, mass and constant of gravitation respectively, then the dimensions of P in the formula $P = EL^2M^{-5}G^{-2}$ are:-",
+  "options": [
+   "$[M^0 L^1 T^0]$",
+   "$[M^{-1} L^{-1} T^2]$",
+   "$[M^1 L^1 T^{-2}]$",
+   "$[M^0 L^0 T^0]$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 10,
+  "stem": "An ideal spring with spring-constant $k$ is hung from the ceiling and a block of mass $M$ is attached to its lower end. The mass is released with the spring initially unstretched. Then the maximum extension in the spring is",
+  "options": [
+   "$\u0000frac{4Mg}{k}$",
+   "$\u0000frac{2Mg}{k}$",
+   "$\u0000frac{Mg}{k}$",
+   "$\u0000frac{Mg}{2k}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 11,
+  "stem": "A stone of mass $m$ tied to a string of length $\u001b$ is rotating along a circular path with constant speed $v$. The torque on the stone is",
+  "options": [
+   "$mv^2/$[...]",
+   "zero",
+   "$m\u001b v$",
+   "$mv^2/l$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 12,
+  "stem": "A monochromatic neon lamp with wavelength of 670.5 nm illuminates a photo-sensitive material which has a stopping voltage of 0.48 V. What will be the stopping voltage if the source light is changed with another source of wavelength of 474.6 nm?",
+  "options": [
+   "0.96 V",
+   "1.25 V",
+   "0.24 V",
+   "1.5 V"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 13,
+  "stem": "The displacement of a particle is represented by the equation $y = 3\\cos\\left(\\frac{\\pi}{4} - 2\\omega t\\right)$. The motion of the particle is",
+  "options": [
+   "simple harmonic with period $2\\pi/\\omega$",
+   "simple harmonic with period $\\pi/\\omega$",
+   "periodic but not simple harmonic",
+   "non-periodic"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 14,
+  "stem": "The ranges and heights for two projectiles projected with the same initial velocity at angles $42^\\circ$ and $48^\\circ$ with the horizontal are $R_1$, $R_2$ and $H_1$, $H_2$ respectively. Choose the correct option :",
+  "options": [
+   "$R_1 > R_2$ and $H_1 = H_2$",
+   "$R_1 = R_2$ and $H_1 < H_2$",
+   "$R_1 < R_2$ and $H_1 < H_2$",
+   "$R_1 = R_2$ and $H_1 = H_2$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 15,
+  "stem": "In Young's double slit experiment intensity at a point is of the maximum intensity. Angular position of this point is",
+  "options": [
+   "$\\sin^{-1}(\\lambda/d)$",
+   "$\\sin^{-1}(\\lambda/2d)$",
+   "$\\sin^{-1}(\\lambda/3d)$",
+   "$\\sin^{-1}(\\lambda/4d)$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 16,
+  "stem": "A short electric dipole has a dipole moment of $16 \\times 10^{-9}\\,\\mathrm{Cm}$. The electric potential due to the dipole at a point at a distance of 0.6 m from the centre of the dipole situated on a line making an angle of $60^\\circ$ with the dipol[...] axis is : $(\\frac{1}{4\\pi\\epsilon_0} = 9 \\times 10^9\\,\\mathrm{Nm^2/C^2})$",
+  "options": [
+   "200 V",
+   "400 V",
+   "zero",
+   "50 V"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ }
+]

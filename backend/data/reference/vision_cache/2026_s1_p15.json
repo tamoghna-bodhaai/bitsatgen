@@ -1,0 +1,88 @@
+[
+ {
+  "number": 83,
+  "stem": "In the following questions, arrange the given words in a meaningful sequence and then choose the most appropriate sequence from amongst the alternatives provided below each question:\nPolice, Crime, Judgement, Punishment, Justice",
+  "options": [
+   "1,2,3,4,5",
+   "3, 1, 2, 4, 5",
+   "3, 1, 4, 5, 2",
+   "5,4,3,2,1"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 84,
+  "stem": "Find the missing number from the given responses.",
+  "options": [
+   "12",
+   "10",
+   "9",
+   "8"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 85,
+  "stem": "From the given options, which figure can be formed by folding the figure in the question?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 86,
+  "stem": "",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 87,
+  "stem": "Question figure.",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 88,
+  "stem": "In each of the following questions, a piece of paper folded and cut as shown below in the question figure. From the given answer figures, indicate how it will appear when opened?",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "answer": "C",
+  "solution": ".",
+  "has_figure": true
+ },
+ {
+  "number": 89,
+  "stem": "In the following question, select the number which can b[...] placed at the sign of question mark (?) from the give[...] alternatives.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

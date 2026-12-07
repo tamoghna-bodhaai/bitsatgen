@@ -1,0 +1,12 @@
+{
+ "stem": "The end product of the following sequence of reactions: [line-angle structure of a terminal alcohol] $\\xrightarrow[\\mathrm{H_2O}]{\\mathrm{K_2Cr_2O_7,H_2SO_4}}$; $\\xrightarrow[\\mathrm{H^+(Cat)}]{\\mathrm{CH_3OH\\ (excess)}}$; $\\xrightarrow[\\mathrm{(ii)\\ H_3O^+}]{\\mathrm{(i)\\ 2CH_3MgBr}}$",
+ "options": [
+  "[line-angle structure of 2-methylpentan-2-ol]",
+  "[line-angle structure of 2-methoxy-2-methylpentane]",
+  "[structure of an alcohol]",
+  "[structure of an alkane]"
+ ],
+ "solution": "",
+ "figure_description": "The question figure shows a terminal alcohol drawn as a four-carbon zigzag chain with OH attached at one end. The reaction arrows show K2Cr2O7, H2SO4 above and H2O below the first arrow; CH3OH (excess) above and H+ (Cat) below the next; and (i) 2CH3MgBr above and (ii) H3O+ below the last. Options A and B are visible: A is a tertiary alcohol with a propyl group and two methyl groups on the carbinol carbon; B has the same carbon skeleton with OCH3 in place of OH. Options C and D are not visible in the supplied image.",
+ "complete": false
+}

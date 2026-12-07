@@ -1,0 +1,12 @@
+{
+ "stem": "A block of mass $M$ is pulled along a horizontal friction surface by a rope of mass $m$. If a force $P$ is applied at the free end of the rope, the force exerted by the rope on the block is",
+ "options": [
+  "$\\frac{Pm}{M+m}$",
+  "$\\frac{Pm}{M-m}$",
+  "$P$",
+  "$\\frac{PM}{M+m}$"
+ ],
+ "solution": "Taking the rope and the block as a system we get $P=(m+M)a$ $\\therefore\\ a=\\frac{P}{m+M}$ Taking the block as a system, we get $T=Ma$ $\\therefore\\ T=\\frac{MP}{m+M}$",
+ "figure_description": null,
+ "complete": true
+}

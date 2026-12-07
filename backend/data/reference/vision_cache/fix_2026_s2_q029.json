@@ -1,0 +1,12 @@
+{
+ "stem": "A block moving horizontally on a smooth surface with speed of $40\\ \\mathrm{m/s}$ splits into two parts with masses in the ratio of $1:2$. If the smaller part moves at $60\\ \\mathrm{m/s}$ in the same direction, then the fractional change in kinetic energy is:-",
+ "options": [
+  "$\\frac{1}{3}$",
+  "$\\frac{2}{3}$",
+  "$\\frac{1}{8}$",
+  "$\\frac{1}{4}$"
+ ],
+ "solution": "$3MV_0=2MV_2+MV_1$ $120=2V_2+60\\Rightarrow$ $V_2=30\\ \\mathrm{m/s}$ $\\frac{\\Delta\\mathrm{K.E.}}{\\mathrm{K.E.}}=\\frac{\\frac{1}{2}MV_1^2+\\frac{1}{2}MV_2^2-\\frac{1}{2}3MV_0^2}{\\frac{1}{2}3MV_0^2}=\\frac{V_1^2+2V_2^2-3V_0^2}{3V_0^2}=\\frac{3600+1800-4800}{4800}=\\frac{1}{8}$",
+ "figure_description": null,
+ "complete": true
+}

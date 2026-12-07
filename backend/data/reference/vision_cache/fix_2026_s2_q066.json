@@ -1,0 +1,12 @@
+{
+ "stem": "In the questions given below, find out the part of the sentence which contains an error.",
+ "options": [
+  "Neither the revised guidelines nor the supplementary instructions",
+  "was circulated among the regional offices",
+  "before the inspection team arrived",
+  "at the end of the month."
+ ],
+ "solution": "With the construction \"neither...nor,\" the verb generally agrees with the subject closer to it. Here, \"supplementary instructions\" is plural, so the verb should be \"were circulated,\" not \"was circulated.\" Therefore, the error is in (b).",
+ "figure_description": null,
+ "complete": true
+}

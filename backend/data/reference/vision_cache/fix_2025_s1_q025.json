@@ -1,0 +1,12 @@
+{
+ "stem": "A point charge $q_1=4q_0$ is placed at origin. Another point charge $q_2=-q_0$ is placed at $x=12\\,cm$. A proton of charge $q_0$ is placed on the x-axis such that the electrostatic force on the proton is zero. In this situation, the position of the proton from the origin is:",
+ "options": [
+  "$12\\,cm$",
+  "$24\\,cm$",
+  "$36\\,cm$",
+  "$48\\,cm$"
+ ],
+ "solution": "Let $x$ be the distance from charge $-q_0$ where electric field is zero. Using the Coulomb's law $\\frac{1}{4\\pi E_0}\\frac{q_0}{x^2}=\\frac{1}{4\\pi E_0}=\\frac{4q_0}{(x+12)^2}$ $\\Rightarrow x+12=2x$ $x=12$ Distance from origin $=x+12=24\\,cm$.",
+ "figure_description": null,
+ "complete": true
+}

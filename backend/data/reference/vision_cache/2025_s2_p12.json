@@ -1,0 +1,118 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "The nature of the electrode used.",
+   "Concentration of the electrolyte.",
+   "The nature of solvent used."
+  ],
+  "answer": "B",
+  "solution": "Conductivity of electrolytic cell is affected by concentration of electrolyte, nature of electrolyte and nature of solvent.",
+  "has_figure": false
+ },
+ {
+  "number": 60,
+  "stem": "Allyl phenyl ether can be prepared by heating:",
+  "options": [
+   "$\\mathrm{CH_2=CH-Br+C_6H_5-CH_2-ONa}$",
+   "$\\mathrm{C_6H_5Br+CH_2=CH-CH_2-ONa}$",
+   "$\\mathrm{C_6H_5-CH=CH-Br+CH_3-ONa}$",
+   "$\\mathrm{CH_2=CH-CH_2-Br+C_6H_5ONa}$"
+  ],
+  "answer": "D",
+  "solution": "$\\mathrm{C_6H_5ONa+CH_2=CH-CH_2-Br\\longrightarrow C_6H_5O-CH_2-CH=CH_2}$\nAllyl phenyl ether",
+  "has_figure": true
+ },
+ {
+  "number": 61,
+  "stem": "The CEO's decision to resign was seen as a ______ move, aimed at protecting the company's reputation during the scandal.",
+  "options": [
+   "Cowardly",
+   "Tactical",
+   "Abrupt",
+   "Emotional"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 62,
+  "stem": "Choose the most effective word from the given options to fill in the blank and to make the sentence meaningfully complete.\nIn an age dominated by social media, the line between authentic emotion and performative ______ has grown increasingly thin.",
+  "options": [
+   "isolation",
+   "sympathy",
+   "outrage",
+   "detachment"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 63,
+  "stem": "In the questions given below, find out the part of sentence which contains an error.\nScarcely had she stepped [...]",
+  "options": [
+   "out of the room when",
+   "she remembered she [...]",
+   "her phone on the table.",
+   "No error"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 64,
+  "stem": "She has been knowing the secret for several months.",
+  "options": [
+   "knows",
+   "knew",
+   "has known",
+   "No improvement"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 65,
+  "stem": "After losing the final match, the team had to face the [...]sic from their disappointed coach.",
+  "options": [
+   "Enjoy the praise",
+   "Accept the punishment or criticism",
+   "Dance to the tunes",
+   "Start a new performance"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 66,
+  "stem": "In the questions given below, find out the part of sentence which contains an error.\nHardly had the meeting begun\n[...]",
+  "options": [
+   "when the delegates",
+   "starts raising objecti[...]",
+   "to the proposed resolution.",
+   "No error"
+  ],
+  "answer": "B",
+  "solution": "This sentence uses an inversion (\"Hardly had...\"), so the rest must follow correct tense. The verb \"starts\" (present tense) is incorrect; it should be \"started\" (past tense) to maintain consistency.",
+  "has_figure": false
+ },
+ {
+  "number": 67,
+  "stem": "Choose the word which is nearest in meaning to the g[...]\nword. Gaudy",
+  "options": [
+   "Modest",
+   "Elegant",
+   "Dull",
+   "Flashy"
+  ],
+  "answer": "D",
+  "solution": "Gaudy means excessively bright, showy, or tastelessly flashy. The word \"flashy\" best captures that sense. The [...]",
+  "has_figure": false
+ }
+]

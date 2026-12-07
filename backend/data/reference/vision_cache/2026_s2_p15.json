@@ -1,0 +1,72 @@
+[
+ {
+  "number": null,
+  "stem": "Similarly\n$\\begin{array}{ccccc}J&A&S&T&O\\\\+5&+6&+7&+8&+9\\\\\\downarrow&\\downarrow&\\downarrow&\\downarrow&\\downarrow\\\\O&G&Z&X&Y\\end{array}$",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 78,
+  "stem": "Arrange the following words according to the dictionary order:\nextol\nexinct\nextra\nextort",
+  "options": [
+   "4, 3, 1, 2",
+   "1, 4, 2, 3",
+   "1, 2, 3, 4",
+   "2, 1, 4, 3"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 79,
+  "stem": "In the following question, select the missing number from the given series.\n$\\begin{array}{|c|c|c|}\\hline49&169&484\\\\\\hline81&144&625\\\\\\hline16&25&?\\\\\\hline\\end{array}$",
+  "options": [
+   "37",
+   "47",
+   "48",
+   "25"
+  ],
+  "answer": "B",
+  "solution": "(b) $\\sqrt{49}=7\\quad \\sqrt{169}=13\\quad \\sqrt{484}=22$\n$\\sqrt{81}=\\frac{+9}{16}\\quad \\sqrt{144}=\\frac{+12}{25}\\quad \\sqrt{625}=\\frac{+25}{47}$\nSo, Answer is 47.",
+  "has_figure": false
+ },
+ {
+  "number": 80,
+  "stem": "When the following figure is folded to form a cube, how many dots will lie opposite to the face bearing five dots?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "C",
+  "solution": "When this figure is folded to form a cube then the face bearing three dots will lie opposite the face bearing five dots.",
+  "has_figure": true
+ },
+ {
+  "number": 81,
+  "stem": "Question Figure:",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "A",
+  "solution": "(a)",
+  "has_figure": true
+ },
+ {
+  "number": 82,
+  "stem": "Problem figure is given and four answer figures, mark (a), (b), (c), (d) are given. Select the answer figure which can be formed from the cut-off pieces given in the Question figure.",
+  "options": [
+   "[figure]"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

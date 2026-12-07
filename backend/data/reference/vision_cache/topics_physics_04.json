@@ -1,0 +1,84 @@
+{
+ "labels": [
+  {
+   "i": 400,
+   "topic": "Thermal properties and calorimetry"
+  },
+  {
+   "i": 401,
+   "topic": "Electromagnetic induction and AC"
+  },
+  {
+   "i": 402,
+   "topic": "Current electricity"
+  },
+  {
+   "i": 403,
+   "topic": "Kinetic theory of gases"
+  },
+  {
+   "i": 404,
+   "topic": "Electrostatics"
+  },
+  {
+   "i": 405,
+   "topic": "Semiconductor electronics"
+  },
+  {
+   "i": 406,
+   "topic": "Moving charges and magnetism"
+  },
+  {
+   "i": 407,
+   "topic": "Ray optics"
+  },
+  {
+   "i": 408,
+   "topic": "Centre of mass and rotational motion"
+  },
+  {
+   "i": 409,
+   "topic": "Electrostatics"
+  },
+  {
+   "i": 410,
+   "topic": "Capacitance"
+  },
+  {
+   "i": 411,
+   "topic": "Thermal properties and calorimetry"
+  },
+  {
+   "i": 412,
+   "topic": "Thermal properties and calorimetry"
+  },
+  {
+   "i": 413,
+   "topic": "Moving charges and magnetism"
+  },
+  {
+   "i": 414,
+   "topic": "Mechanical properties of fluids"
+  },
+  {
+   "i": 415,
+   "topic": "Atoms and nuclei"
+  },
+  {
+   "i": 416,
+   "topic": "Thermodynamics"
+  },
+  {
+   "i": 417,
+   "topic": "Gravitation"
+  },
+  {
+   "i": 418,
+   "topic": "Work, energy, power and collisions"
+  },
+  {
+   "i": 419,
+   "topic": "Wave optics"
+  }
+ ]
+}

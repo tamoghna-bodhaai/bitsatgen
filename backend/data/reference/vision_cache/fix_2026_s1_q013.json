@@ -1,0 +1,12 @@
+{
+ "stem": "Two parallel plate capacitors X and Y have the same area of plates and same separation between plates. X has air and Y with dielectric constant $2$ between its plates. They are connected in series to a battery of $12\\,\\mathrm{V}$. The ratio of electrostatic energy stored in X and Y is",
+ "options": [
+  "$4:1$",
+  "$1:4$",
+  "$2:1$",
+  "$1:2$"
+ ],
+ "solution": "[Circuit diagram showing capacitors with air and $k=2$, connected to a $12\\,\\mathrm{V}$ battery] $A=\\text{Same }d=\\text{Same }Q=\\text{Same in series}$ $C_x=\\frac{\\varepsilon_0 A}{d},\\quad C_y=\\frac{2\\varepsilon_0 A}{d}$ $U_x=\\frac{Q^2}{2C_x},\\quad U_y=\\frac{Q^2}{2C_y}$ $\\therefore\\ \\frac{U_x}{U_y}=\\frac{C_y}{C_x}=\\frac{2C_x}{C_x}=\\frac{2}{1}$",
+ "figure_description": null,
+ "complete": true
+}

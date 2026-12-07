@@ -1,0 +1,104 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "[Option C: diagram of a horizontal line with a curved shape and an upward arrow]",
+   "[Option D: diagram of a horizontal line with a curved shape]"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 86,
+  "stem": "Find the next term in the following series: Z26, X24, V22, ____",
+  "options": [
+   "T20",
+   "W23",
+   "K15",
+   "J10"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 87,
+  "stem": "Which one set of letters when sequentially placed at the gaps in the given letter series shall complete it? _bbm_amb_m_a_bb",
+  "options": [
+   "mbabm",
+   "abmab",
+   "mabam",
+   "ambbm"
+  ],
+  "answer": "C",
+  "solution": "mbb/maa/mbb/maa/mbb",
+  "has_figure": false
+ },
+ {
+  "number": 88,
+  "stem": "In the following question, four words have been given, out of which three are alike in some manner and the fourth one is different. Choose out the odd one.",
+  "options": [
+   "scalpel : Surgeon",
+   "Chisel: Soldier",
+   "Awl : Cobbler",
+   "Knife : Thief"
+  ],
+  "answer": "B",
+  "solution": "In all other pairs, first is a tool used by the second.",
+  "has_figure": false
+ },
+ {
+  "number": 89,
+  "stem": "Select the odd word from the given alternatives.",
+  "options": [
+   "Legislator",
+   "Lawyer",
+   "Mayor",
+   "Governor"
+  ],
+  "answer": "B",
+  "solution": "Legislator and Mayor are elected representatives of people. Governor is appointed by the President. Lawyer is a person who pleads in the court.",
+  "has_figure": false
+ },
+ {
+  "number": 90,
+  "stem": "Introducing a boy Ankit said, \"He is the son of daughter of my grandfather's son\". How is that boy related to Ankit?",
+  "options": [
+   "Cousin",
+   "Brother",
+   "Father-in-law",
+   "Nephew"
+  ],
+  "answer": "D",
+  "solution": "Nephew",
+  "has_figure": false
+ },
+ {
+  "number": 91,
+  "stem": "If A and B are the domain and range of a real valued function $f(x)=\\frac{|x|}{\\sqrt{1-|x|}}$, then $A\\cup B=$",
+  "options": [
+   "$(1,\\infty)$",
+   "$[0,\\infty)$",
+   "$(-1,\\infty)$",
+   "$\\mathbb{R}$"
+  ],
+  "answer": "C",
+  "solution": "For domain:\n\n$1-|x|>0\\Rightarrow -1<x<1$\n\n$A=(-1,1)$\n\nFor range: $t=|x|,\\ 0\\le t<1$\n\nThen, $y=\\frac{t}{\\sqrt{1-t}}$\n\nFor $0\\le t<1$,\n\nAt $t=0,\\ y=0$\n\nAs $t\\to 1^{-},\\ y\\to\\infty$\n\nAlso, $y$ is increasing on $[0,1)$, hence $B=[0,\\infty)$\n\n$A\\cup B=(-1,\\infty)$",
+  "has_figure": false
+ },
+ {
+  "number": 92,
+  "stem": "If $\\alpha,\\beta\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$, $\\cos^4\\alpha=\\frac{1}{16}$, $\\sin^4\\beta=\\frac{1}{16}$ then $\\cos\\alpha+\\cos\\beta=$",
+  "options": [
+   "$\\sqrt{2}\\cos 15^\\circ$",
+   "$\\sqrt{2}\\sin 15^\\circ$",
+   "$-\\sqrt{2}\\cos 15^\\circ$",
+   "$-\\sqrt{2}\\sin 15^\\circ$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

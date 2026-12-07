@@ -1,0 +1,12 @@
+{
+ "stem": "Choose the most effective word from the given options fill in the blank and to make the sentence meaningfully complete. The proposed legislation was intended to ______ t[he] disparity between the privileges enjoyed by urban re[si]dents and those available to people in remote regions.",
+ "options": [
+  "exacerbate",
+  "perpetuate",
+  "mitigate",
+  "accentuate"
+ ],
+ "solution": "Mitigate means to reduce the severity, intensity, or harmful effect of something. The legislation is intended to reduce the disparity, so mitigate fits precisely. Exacerbate and accentuate would increase or emphasise the disparity, while perpetuate means to maintain it.",
+ "figure_description": null,
+ "complete": true
+}

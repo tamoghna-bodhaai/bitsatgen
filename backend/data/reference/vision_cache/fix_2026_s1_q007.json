@@ -1,0 +1,12 @@
+{
+ "stem": "A block kept on a rough inclined plane, as shown in the figure, remains at rest up to a maximum force $2\\,\\mathrm{N}$ down the inclined plane. The maximum external force up the inclined plane that does not move the block is $10\\,\\mathrm{N}$. The coefficient of static friction between the block and the plane is: [Take $g=10\\,\\mathrm{m/s^2}$]",
+ "options": [
+  "$\\frac{\\sqrt{3}}{2}$",
+  "$\\frac{\\sqrt{3}}{4}$",
+  "$\\frac{1}{2}$",
+  "$\\frac{2}{3}$"
+ ],
+ "solution": "(a) From figure, $2+mg\\sin 30^\\circ=\\mu mg\\cos 30^\\circ$ and $10=mg\\sin 30^\\circ+\\mu mg\\cos 30^\\circ=2\\mu mg\\cos 30^\\circ-2$ $\\Rightarrow 6=\\mu mg\\cos 30^\\circ$ and $4=mg\\cos 30^\\circ$ By dividing above two $\\Rightarrow \\frac{3}{2}=\\mu\\times\\sqrt{3}$ $\\therefore$ Coefficient of friction, $\\mu=\\frac{\\sqrt{3}}{2}$",
+ "figure_description": "A block rests on an inclined plane that rises to the right, making an angle of 30° with the horizontal. Along the plane, a 2 N force arrow points down the incline (left), and a 10 N force arrow points up the incline (right).",
+ "complete": true
+}

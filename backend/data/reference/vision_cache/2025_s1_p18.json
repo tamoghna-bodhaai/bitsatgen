@@ -1,0 +1,127 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 122,
+  "stem": "Which of the following is the solution set of $3x-7>5x-1$ for all $x\\in R$?",
+  "options": [
+   "$(-\\infty,-3)$",
+   "$(-\\infty,-3]$",
+   "$(-3,\\infty)$",
+   "$(-3,3)$"
+  ],
+  "answer": "A",
+  "solution": "We have, $3x-7>5x-1$ Transferring the term $5x$ to L.H.S. and the term $-7$ to R.H.S.:\\n\\n$3x-5x>-1+7\\Rightarrow -2x>6$\\n\\nDividing both sides by $-2$, and reversing the inequality sign:\\n\\n$x<-3$\\n\\nWith the help of number line, we can easily look for the numbers less than $-3$.\\n\\n∴ Solution set is $(-\\infty,-3)$, i.e. all the numbers lying between $-\\infty$ and $-3$ but $-\\infty$ and $-3$ are not included as $x<-3$.",
+  "has_figure": true
+ },
+ {
+  "number": 123,
+  "stem": "If $\\alpha,\\beta$ be the roots of the equation $2x^2-35x+2=0$, then the value of $(2\\alpha-35)^3\\cdot(2\\beta-35)^3$ is equal to",
+  "options": [
+   "$1$",
+   "$64$",
+   "$8$",
+   "None of these"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 124,
+  "stem": "If $\\alpha,\\beta$ are the roots of the equation $ax^2+bx+c=0$, then find the value of $\\frac{\\alpha}{a\\beta+b}+\\frac{\\beta}{a\\alpha+b}$.",
+  "options": [
+   "$\\frac{2}{a}$",
+   "$\\frac{2}{b}$",
+   "$\\frac{2}{c}$",
+   "$-\\frac{2}{a}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 125,
+  "stem": "The real part of the complex number $\\frac{(1+2i)^8\\cdot(1-2i)^2}{(3+2i)\\cdot(4-6i)}$ is equal to:",
+  "options": [
+   "$\\frac{500}{13}$",
+   "$\\frac{110}{13}$",
+   "$\\frac{55}{6}$",
+   "$\\frac{550}{13}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 126,
+  "stem": "If $\\tan\\theta=-\\frac{1}{\\sqrt{3}}$, then the general solution of the equation is",
+  "options": [
+   "$2n\\pi+\\frac{\\pi}{6},\\ n\\in I$",
+   "$n\\pi+\\frac{\\pi}{6},\\ n\\in I$",
+   "$2n\\pi-\\frac{\\pi}{6},\\ n\\in I$",
+   "$n\\pi-\\frac{\\pi}{6},\\ n\\in I$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 127,
+  "stem": "The value of $\\sin 765^\\circ$ is $\\frac{1}{\\sqrt{n}}$. Value of $n$ is",
+  "options": [
+   "$2$",
+   "$3$",
+   "$4$",
+   "$0$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 128,
+  "stem": "The relation $R$ defined on the set of natural numbers as [...]\n$\\{(a,b):a$ differs from $b$ by $3\\%$ is given",
+  "options": [
+   "$\\{(1,4),(2,5),(3,6),\\ldots\\}$",
+   "$\\{(4,1),(5,2),(6,3),\\ldots\\}$",
+   "$\\{(1,3),(2,6),(3,9),\\ldots\\}$",
+   "None of these"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 129,
+  "stem": "If $A=\\{a,\\{b\\}\\}$, then $P(A)$ equals.",
+  "options": [
+   "$\\{\\emptyset,\\{a\\},\\{\\{b\\}\\},\\{a,\\{b\\}\\}\\}$",
+   "$\\{\\emptyset,\\{a\\}\\}$",
+   "$\\{\\{a\\},\\{b\\},\\emptyset\\}$",
+   "None of these"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 130,
+  "stem": "The area enclosed between the graph of $y=x^3$ and the lines $x=0$, $y=1$, $y=8$ is",
+  "options": [
+   "$\\frac{45}{4}$",
+   "$14$",
+   "$7$",
+   "None"
+  ],
+  "answer": "A",
+  "solution": "Given curve is $y=x^3$ or $x=y^{1/3}$",
+  "has_figure": false
+ }
+]

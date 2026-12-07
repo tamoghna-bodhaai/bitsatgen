@@ -1,0 +1,12 @@
+{
+ "stem": "Following figure shows two processes $A$ and $B$ for a gas. If $\\Delta Q_A$ and $\\Delta Q_B$ are the amount of heat absorbed by the system in two cases, $\\Delta U_A$ and $\\Delta U_B$ are changes in internal energies, respectively, then:",
+ "options": [
+  "$\\Delta Q_A=\\Delta Q_B;\\ \\Delta U_A=\\Delta U_B$",
+  "$\\Delta Q_A>\\Delta Q_B;\\ \\Delta U_A=\\Delta U_B$",
+  "$\\Delta Q_A>\\Delta Q_B;\\ \\Delta U_A>\\Delta U_B$",
+  "$\\Delta Q_A<\\Delta Q_B;\\ \\Delta U_A<\\Delta U_B$"
+ ],
+ "solution": "Initial and final states for both the processes are same. Work done during process A is greater than in process B. By First Law of thermodynamics $\\Delta Q=\\Delta U+W$ $\\Rightarrow\\Delta Q_A>\\Delta Q_B$",
+ "figure_description": "A pressure–volume (P–V) diagram with P on the vertical axis, pointing upward, and V on the horizontal axis, pointing right; no numerical values or units are shown. Two curves run from the same initial point i at the lower left to the same final point f at the upper right. Process A is the upper curve, and process B is the lower curve. Arrows on both curves indicate travel from i to f.",
+ "complete": true
+}

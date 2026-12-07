@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "C",
+  "solution": "$n(S)=\\frac{7!}{3!},\\quad n(E)=5!$\\n\\nSo, $P(E)=\\frac{5!}{7!/3!}=\\frac{1}{7}$",
+  "has_figure": false
+ },
+ {
+  "number": "119",
+  "stem": "The mean and SD of 63 children on an arithmetic test are respectively $27.6$ and $7.1$. To them are added a new group of 26 who had less training and whose mean is $19.2$ and SD $6.2$. The values of the combined group differ from the original as to (i) the mean and (ii) the SD is",
+  "options": [
+   "$25.1, 7.8$",
+   "$2.3, 0.8$",
+   "$1.5, 0.9$",
+   "None of these"
+  ],
+  "answer": "A",
+  "solution": "(a) Mean and SD $\\sigma$ of the combined group are\\n\\n$m=\\frac{63\\times27.6+26\\times19.2}{63+26}=25.1$\\n\\nThus, AM is decreased by $27.6-25.1=2.5$.\\n\\n$\\sigma^2=\\frac{63\\times(7.1)^2+26\\times(6.2)^2}{89}+\\frac{63(25.1-27.6)^2+26(25.1-19.2)^2}{89}\\Rightarrow\\sigma=7.8$\\n\\n$(approx.)$",
+  "has_figure": false
+ },
+ {
+  "number": "120",
+  "stem": "If $\\tan^{-1}(x+1)+\\cot^{-1}(x-1)=\\sin^{-1}\\frac{4}{5}+\\cos^{-1}\\frac{3}{5}$, then $x$ has the value:",
+  "options": [
+   "$4\\sqrt{\\frac{3}{7}}$",
+   "$4\\sqrt{\\frac{7}{3}}$",
+   "$14\\sqrt{3}$",
+   "$6\\sqrt{7}$"
+  ],
+  "answer": "A",
+  "solution": "Given $\\tan^{-1}(x+1)+\\cot^{-1}(x-1)$\\n\\n$=\\sin^{-1}\\left(\\frac{4}{5}\\right)+\\cos^{-1}\\left(\\frac{3}{5}\\right)$\\n\\n$\\Rightarrow\\tan^{-1}(x+1)+\\tan^{-1}\\left(\\frac{1}{x-1}\\right)$\\n\\n$=\\tan^{-1}\\frac{4}{3}+\\tan^{-1}\\frac{4}{3}=2\\tan^{-1}\\frac{4}{3}$\\n\\n$\\Rightarrow\\tan^{-1}\\left[\\frac{x+1+\\frac{1}{x-1}}{1-(x+1)\\left(\\frac{1}{x-1}\\right)}\\right]=\\tan^{-1}\\left[\\frac{2\\times\\frac{4}{3}}{1-\\frac{16}{9}}\\right]$\\n\\n$using\\ 2\\tan^{-1}x=\\tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)$\\n\\n$\\Rightarrow\\tan^{-1}\\left(-\\frac{x^2}{2}\\right)=\\tan^{-1}\\left(-\\frac{24}{7}\\right)$\\n\\n$\\Rightarrow\\frac{x^2}{2}=\\frac{24}{7}\\Rightarrow x^2=\\frac{48}{7}\\Rightarrow x=4\\sqrt{\\frac{3}{7}}$",
+  "has_figure": false
+ },
+ {
+  "number": "121",
+  "stem": "If $A=\\begin{bmatrix}1&0&3\\\\2&1&1\\\\0&0&2\\end{bmatrix}$, then the value of $|\\operatorname{adj}(\\operatorname{adj} A)|$",
+  "options": [
+   "$14$",
+   "$16$",
+   "$15$",
+   "$12$"
+  ],
+  "answer": "B",
+  "solution": "$|A|=\\begin{vmatrix}1&0&3\\\\2&1&1\\\\0&0&2\\end{vmatrix}=2$\\n\\n$\\therefore |\\operatorname{adj}(\\operatorname{adj} A)|=|A|^{(n-1)^2}=|A|^{2^2}=2^4=16$\\n\\n$[\\therefore\\ \\text{Here }n=3]$",
+  "has_figure": false
+ },
+ {
+  "number": "122",
+  "stem": "The height of the cylinder of maximum volume that be inscribed in a sphere of radius $a$ is",
+  "options": [
+   "$\\frac{a}{\\sqrt{3}}$",
+   "$\\frac{2a}{\\sqrt{3}}$",
+   "$\\frac{3}{2}a$",
+   "None"
+  ],
+  "answer": "B",
+  "solution": "If $a$ is the radius of sphere and $h$ the height of cylinder, then from adjacent figure,\\n\\n$r^2+(h^2/4)=a^2\\ or\\ h^2=4(a^2-r^2)$\\n\\nNow,",
+  "has_figure": true
+ }
+]

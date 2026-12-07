@@ -1,0 +1,67 @@
+[
+ {
+  "number": 30,
+  "stem": "An electromagnetic wave passes through space and its equation is given by $E = E_0\\sin(\\omega t - kx)$ where $E$ is electric field. Energy density of electromagnetic wave in space is",
+  "options": [
+   "$\\frac{1}{2}\\varepsilon_0 E_0^2$",
+   "$\\frac{1}{4}\\varepsilon_0 E_0^2$",
+   "$\\varepsilon_0 E_0^2$",
+   "$2\\varepsilon_0 E_0^2$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 31,
+  "stem": "The pair from the following pairs having unii compounds with net non-zero dipole moment is",
+  "options": [
+   "Benzene, anisidine",
+   "1,4-Dichlorobenzene, 1,3-Dichlorobenzene",
+   "$\\mathrm{CH_2Cl_2}$, $\\mathrm{CHCl_3}$",
+   "cis-butene, trans-butene"
+  ],
+  "answer": "C",
+  "solution": "(a) Benzene → non polar Anisidine → polar\n\n(b) → Non polar, → polar\n\n(c) $\\mathrm{CH_2Cl_2}$, $\\mu_{\\mathrm{net}} \\ne 0$, polar; $\\mathrm{CHCl_3}$, $\\mu_{\\mathrm{net}} \\ne 0$, polar\n\n(d) → polar\n\n→ non polar",
+  "has_figure": false
+ },
+ {
+  "number": 32,
+  "stem": "The correct order of electron gain enthalpy of N, O, Cl, Al is",
+  "options": [
+   "$\\mathrm{Cl < N < O < Al}$",
+   "$\\mathrm{Al < N < O < Cl}$",
+   "$\\mathrm{O < N < Al < Cl}$",
+   "$\\mathrm{N < O < Cl < Al}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 33,
+  "stem": "Match Column-I with Column-II.\n\nColumn-I (Quantum number) | Column-II (Information provided)\n(A) Principal | (p) orbital quantum number\n(B) Azimuthal | (q) orbital quantum number\n(C) Magnetic | (r) quantum number\n(D) Spin quantum | (s) number",
+  "options": [
+   "A - (q), B - (s), C - (p), D - (r)",
+   "A - (s), B - (q), C - (p), D - (r)",
+   "A - (q), B - (p), C - (s), D - (r)",
+   "A-(q), B-(s), C-(r), D-(p)"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 34,
+  "stem": "What will be the difference between electromagnetic radiation shown in A and B respectively?\n\n(i) Velocity (ii) Wavelength (iii) Frequency (iv) Energy",
+  "options": [
+   "(ii) only",
+   "(ii) and (iv)",
+   "(ii), (iii) and (iv)",
+   "(iv) only"
+  ],
+  "answer": "C",
+  "solution": "(c) e/m waves shown in figure A has higher wavelength in comparison to e/m waves shown in figure B. Thus these waves also differ in frequency and energy. $v = \\frac{c}{\\lambda}$\n\n$\\Rightarrow\\quad E_1 = \\frac{hc}{\\lambda_1}$",
+  "has_figure": true
+ }
+]

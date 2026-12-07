@@ -1,0 +1,101 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 74,
+  "stem": "Select the correct option that indicates the arrangement of the given words in the order in which they appear in an English dictionary.\n1. Industry,\n2. Indent,\n3. Indoor,\n4. Indolent,\n5. Index",
+  "options": [
+   "1, 2, 3, 5, 4",
+   "2, 4, 5, 3, 1",
+   "2, 5, 4, 3, 1",
+   "2, 1, 3, 5, 4"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 75,
+  "stem": "Four figures (a), (b), (c), (d) are given; these figures are similar in some way and one figure is different. Select the figure which is different.",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 76,
+  "stem": "A piece of paper is folded and punched as shown below in the question figures. From the given answer figures, indicate how it will appear when opened.",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 77,
+  "stem": "Which of the answer figures is formed from the shap[...] given the problem figure?",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 78,
+  "stem": "Identify the correct answer figure that completes the pattern in the question figure.",
+  "options": [
+   "[figure]",
+   "[figure]",
+   "[figure]",
+   "[figure]"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 79,
+  "stem": "Four forms of a dice are shown below. In this dice which word will be on the surface opposite to the word $D$?",
+  "options": [
+   "$D$",
+   "$A$",
+   "$B$",
+   "$C$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 80,
+  "stem": "In the following question, select the number which can be placed at the sign of question mark in the giv[...] alternatives.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

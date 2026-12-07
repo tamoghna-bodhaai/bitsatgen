@@ -1,0 +1,85 @@
+[
+ {
+  "number": null,
+  "stem": "(iv) $[\\mathrm{Co(en)_2Cl_2}]^+ \\Rightarrow \\mathrm{M(AA)_2 b_2}$\n$a, b, = \\mathrm{NH_3}, \\mathrm{Cl^-}\\ \\mathrm{AA} = \\mathrm{en}$",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 54,
+  "stem": "$2$-hexene $\\xrightarrow[\\text{(ii) }\\mathrm{H_2O}]{\\text{(i) }\\mathrm{O_3}}$ Products\nThe two products formed in above reaction are -",
+  "options": [
+   "Butanoic acid and acetic acid",
+   "Butanal and acetic acid",
+   "Butanal and acetaldehyde",
+   "Butanoic acid and acetaldehyde"
+  ],
+  "answer": "A",
+  "solution": "$\\xrightarrow[\\text{(ii) }\\mathrm{H_2O}]{\\text{(i) }\\mathrm{O_3}}\\ \\mathrm{CH_3COOH + CH_3CH_2CH_2COOH}$\nAcetic acid  Butanoic acid\nIt is oxidative ozonolysis.",
+  "has_figure": true
+ },
+ {
+  "number": 55,
+  "stem": "Which of the following electronegativity order is incorrect?",
+  "options": [
+   "$\\mathrm{Al < Mg < B < N}$",
+   "$\\mathrm{Al < Si < C < N}$",
+   "$\\mathrm{Mg < Be < B < N}$",
+   "$\\mathrm{S < Cl < O < F}$"
+  ],
+  "answer": "A",
+  "solution": "$(E.N.) =$ Li Be B C N O F\n        1 1.5 2 2.5 3 3.5 4.0\nOn pauling scale\n$(E.N.) =$    Na  Mg Al Si P S Cl\n        0.9  1.2 1.5 1.8 2.1 2.5 3.0\nCorrect order $\\mathrm{Mg < Al < B < N}$",
+  "has_figure": false
+ },
+ {
+  "number": 56,
+  "stem": "What will be the decreasing order of basic strength of the following conjugate bases?\n$\\mathrm{^-OH, RO^-, CH_3COO^-, Cl^-}$",
+  "options": [
+   "$\\mathrm{Cl^- > OH^- > RO^- > CH_3COO^-}$",
+   "$\\mathrm{RO^- > OH^- > CH_3COO^- > Cl^-}$",
+   "$\\mathrm{OH^- > RO^- > CH_3COO^- > Cl^-}$",
+   "$\\mathrm{Cl^- > RO^- > OH^- > CH_3COO^-}$"
+  ],
+  "answer": "B",
+  "solution": "Strong acid have weak conjugate base. Acidic strength :\n$\\mathrm{H-Cl > CH_3COOH > H_2O > R-OH}$\n\nConjugate base strength :\n$\\mathrm{Cl^- < CH_3COO^- < OH^- < RO^-}$",
+  "has_figure": false
+ },
+ {
+  "number": 57,
+  "stem": "The increasing order of the acidity of the $\\alpha$-hydrogen of the following compounds is :",
+  "options": [
+   "$(C) < (A) < (B) < (D)$",
+   "$(B) < (C) < (A) < (D)$",
+   "$(A) < (C) < (D) < (B)$",
+   "$(D) < (C) < (A) < (B)$"
+  ],
+  "answer": "D",
+  "solution": "More cross conjugation\nCross conjugation\nleast stable anion\nmost stable Anion\n(Least Acidic)\n(more Acidic)\n$\\mathrm{D < C < A < B}$",
+  "has_figure": true
+ },
+ {
+  "number": 58,
+  "stem": "Element not showing variable oxidation state is:",
+  "options": [
+   "Bromine",
+   "Iodine",
+   "Chlorine",
+   "Fluorine"
+  ],
+  "answer": "D",
+  "solution": "Fluorine does not show variable oxidation state.",
+  "has_figure": false
+ },
+ {
+  "number": 59,
+  "stem": "Identify the factor from the following that does not affect electrolytic conductance of a solution.",
+  "options": [
+   "The nature of the electrolyte added."
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

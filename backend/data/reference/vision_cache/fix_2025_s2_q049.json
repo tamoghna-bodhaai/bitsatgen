@@ -1,0 +1,12 @@
+{
+ "stem": "A sugar 'X' dehydrates very slowly under acidic condition to give furfural which on further reaction with resorcinol gives the coloured product after sometime. Sugar 'X' is",
+ "options": [
+  "Aldopentose",
+  "Aldotetrose",
+  "Oxalic acid",
+  "Ketotetrose"
+ ],
+ "solution": "Aldopentose $\\xrightarrow{H^+}$ Furfural. Furfural reacts with resorcinol to give Cherry red product (seliwanoff's test).",
+ "figure_description": null,
+ "complete": true
+}

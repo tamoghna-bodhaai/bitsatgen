@@ -1,0 +1,12 @@
+{
+ "stem": "Which of the following type of isomerism is shown given complex compound?",
+ "options": [
+  "Facial",
+  "Meridional",
+  "Cis",
+  "Both b and c"
+ ],
+ "solution": "Given compound shows meridional isomerism.",
+ "figure_description": "An octahedral complex with Co at the centre. Two NH₃ ligands occupy the axial top and bottom positions. In the equatorial plane, H₃N is at upper left, NO₂ at upper right, O₂N at lower left, and NO₂ at lower right. The octahedral edges are partly shown dashed and partly solid.",
+ "complete": true
+}

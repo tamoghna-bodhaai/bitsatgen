@@ -1,0 +1,70 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$\\frac{2y^3-9y^2+12y-3}{y^4}=\\frac{2}{y}-\\frac{9}{y^2}+\\frac{12}{y^3}-\\frac{3}{y^4}$\n$=\\frac{2}{(x^2+2)}-\\frac{9}{(x^2+2)^2}+\\frac{12}{(x^2+2)^3}-\\frac{3}{(x^2+2)^4}$\nComparing it with co-efficient of R.H.S.\n$Ax+P=2\\Rightarrow A=0, P=2$\n$Bx+Q=-9\\Rightarrow B=0, Q=-9$\n$Cx+R=12\\Rightarrow C=0, R=12$\n$Dx+T=-3\\Rightarrow D=0, T=-3$\nSo, $3P+2Q+R+4T=3(2)+2(-9)+12+4(-3)=-12$",
+  "has_figure": false
+ },
+ {
+  "number": 101,
+  "stem": "$\\int_0^2 |2x^2-9x+9|\\,dx=$",
+  "options": [
+   "$\\frac{27}{4}$",
+   "$\\frac{171}{4}$",
+   "$\\frac{16}{3}$",
+   "$\\frac{71}{12}$"
+  ],
+  "answer": "D",
+  "solution": "$I=\\int_0^2 |2x^2-9x+9|\\,dx$\n$I=\\int_0^2 |(2x-3)(x-3)|\\,dx$\nSince, $2x^2-9x+9$ changes its sign at $x=1.5$\nSo,\n$I=\\int_0^{1.5}(2x^2-9x+9)\\,dx-\\int_{1.5}^{2}(2x^2-9x+9)\\,dx$\n$=\\left[\\frac{2}{3}x^3-\\frac{9x^2}{2}+9x\\right]_0^{1.5}-\\left[\\frac{2}{3}x^3-\\frac{9x^2}{2}+9\\right]_{1.5}^{2}$\n$=\\left[\\frac{45}{8}-0\\right]-\\left[\\frac{16}{3}-\\frac{45}{8}\\right]=\\frac{71}{12}$",
+  "has_figure": false
+ },
+ {
+  "number": 102,
+  "stem": "The function $f:\\mathbb{R}\\to\\mathbb{R}$ defined by $f(x)=x|x+2|$ is",
+  "options": [
+   "one one but not onto",
+   "onto but not one one",
+   "both one one and onto",
+   "neither one one nor onto"
+  ],
+  "answer": "B",
+  "solution": "$f(x)=0$\n$\\Rightarrow x|x+2|=0$",
+  "has_figure": false
+ },
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$\\Rightarrow x=0,-2.$\nHence $f$ is not one one.\n$f(x)$ is continuous function.\n$\\lim_{x\\to\\infty}f(x)=\\infty$\n$\\lim_{x\\to-\\infty}f(x)=-\\infty$\nRange = Codomain as $f$ takes all real values.\nHence $f$ is onto.\n$f$ is onto but not one one.",
+  "has_figure": false
+ },
+ {
+  "number": 103,
+  "stem": "The coefficient of $x^5$ in the expansion of $(x+\\sqrt{x^2-x})^6+(x-\\sqrt{x^2-x})^6$ is",
+  "options": [
+   "96",
+   "48",
+   "-48",
+   "-96"
+  ],
+  "answer": "D",
+  "solution": "$(x+\\sqrt{x^2-x})^6+(x-\\sqrt{x^2-x})^6$\n$=2\\left[x^6+{}^6C_2x^4(x^2-x)+{}^6C_4x^2(x^2-x)^2+{}^6C_6(x^2-x)^3\\right]$\n$=2[x^6+15x^6-15x^5+15x^6-30x^5+15x^4+x^6-x^3-\\dots]$\n$=2[-15-30-3]=-96$",
+  "has_figure": false
+ },
+ {
+  "number": 104,
+  "stem": "If A$(1,2)$, B$(2,1)$, C$(1,-2)$ and a variable point P, taken in that order, form a quadrilateral of area 9 square units, then the locus of P is",
+  "options": [
+   "$4x^2-8x-45=0$",
+   "$4x^2+y^2-4xy-12x-6y+9=0$",
+   "$y^2+6y+9=0$",
+   "$4x^2-16x-65=0$"
+  ],
+  "answer": "D",
+  "solution": "Given, A$(1,2)$, B$(2,1)$, C$(1,-2)$, P$(x,y)$\n$Area=$\n$\\frac{1}{2}|(x_1y_2-y_1x_2)+(x_2y_3-y_2x_3)+(x_3y_4-y_3x_4)+(x_4y_1-y_4x_1)|$\n$Area=\\frac{1}{2}|(1-4)+(-4-1)+(y+2x)+(2x-y)|$\n$\\Rightarrow 9=\\frac{1}{2}|4x-8|$\n$\\Rightarrow |2x-4|=9\\Rightarrow (2x-4)^2=81\\;[...]",
+  "has_figure": false
+ }
+]

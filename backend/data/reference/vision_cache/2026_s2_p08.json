@@ -1,0 +1,100 @@
+[
+ {
+  "number": null,
+  "stem": "$3d$, $4s$, $4p$, $4d'$. Hyb. : $sp^3d^2$. Colour : Pale green $\\mu = 4.9$ B.M.; octahedral $\\mathrm{Fe}^{2+}$ in $[\\mathrm{Fe} (\\mathrm{CN}_6)]^{4-}$; $3d$, $4s$, $4p$. Hyb. : $d^2sp^3$. Colour: Yellow; $\\mu = 0$; octahedral",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": "40",
+  "stem": "Given that : $E^\\circ_{\\mathrm{Ag}^+/\\mathrm{Ag}} = 0.80\\ \\mathrm{V}$ and $[\\mathrm{Ag}^+] = 10^{-3}M; E^\\circ_{\\mathrm{Hg}_2^{2+}/\\mathrm{Hg}} = 0.785\\ \\mathrm{V}$ and $[\\mathrm{Hg}_2^{2+}] = 10^{-1}M$ which is true for the cell reaction $2\\mathrm{Hg}(l) + 2\\mathrm{Ag}^+(aq) \\rightarrow 2\\mathrm{Ag}(s) + \\mathrm{Hg}_2^{2+}(aq)$?",
+  "options": [
+   "The forward reaction is spontaneous",
+   "The backward reaction is spontaneous",
+   "$E_{cell} = 0.163\\ V$",
+   "$E_{cell} = 1.585\\ V$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "41",
+  "stem": "$1.0\\ \\mathrm{M}$ aqueous solution of $\\mathrm{CrCl}_3 \\cdot 6\\mathrm{H_2O}$ freezes at $-5.58^\\circ\\mathrm{C}$. Assuming complete ionization of the hydrated complex, which of the following isomers conforms to the observation ($K_f$ for water = $1.86\\ \\mathrm{K\\ kg\\ mol^{-1}}$)?",
+  "options": [
+   "$[\\mathrm{Cr} (\\mathrm{H_2O})_3\\ \\mathrm{Cl}_3] \\cdot 3\\mathrm{H_2O}$",
+   "$[\\mathrm{Cr} (\\mathrm{H_2O})_4\\ \\mathrm{Cl}_2]\\mathrm{Cl} \\cdot 2\\mathrm{H_2O}$",
+   "$[\\mathrm{Cr} (\\mathrm{H_2O})_5\\mathrm{Cl}]\\mathrm{Cl}_2 \\cdot \\mathrm{H_2O}$",
+   "$[\\mathrm{Cr} (\\mathrm{H_2O})_6]\\mathrm{Cl}_3$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "42",
+  "stem": "Match the following reactions in Column-I with the corresponding names in Column-II.",
+  "options": [
+   "$\\mathrm{C_2H_6} \\xrightarrow[\\mathrm{C_2H_5Cl}]{\\mathrm{Cl_2/UV\\ light}}$ — (p) Finkelstein reaction",
+   "$\\mathrm{C_6H_5NH_2} \\xrightarrow[\\mathrm{NaNO_2+HCl/Cu_2Cl_2}]{273\\text{–}278\\ \\mathrm{K}} \\xrightarrow[\\mathrm{NaNO_2+HCl/Cu_2Cl_2}]{273\\text{–}278\\ \\mathrm{K}} \\mathrm{C_6H_5Cl}$ — (q) Free radical substitution",
+   "$\\mathrm{CH_3Cl + NaI/4^\\circ} \\quad \\mathrm{CH_3I + NaCl}$ — (r) Swarts reaction",
+   "$\\mathrm{CH_3-Br + AgF_3/4^\\circ} \\quad \\mathrm{CH_3F + AgBr}$ — (s) Sandmeyer’s reaction",
+   "A-(q), B-(s), C-(p), D-(r)",
+   "A-(q), B-(r), C-(p), D-(s)",
+   "A-(r), B-(p), C-(s), D-(q)",
+   "A-(s), B-(r), C-(p), D-(q)"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "43",
+  "stem": "Which one of the following lanthanide ions does not exhibit paramagnetism?",
+  "options": [
+   "$\\mathrm{Lu}^{3+}$",
+   "$\\mathrm{Ce}^{3+}$",
+   "$\\mathrm{Eu}^{3+}$",
+   "$\\mathrm{Yb}^{3+}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "44",
+  "stem": "Magnetic moment of $\\mathrm{Gd}^{3+}$ ion ($Z = 64$) is",
+  "options": [
+   "3.62 BM",
+   "9.72 BM",
+   "7.9 BM",
+   "10.60 B"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "45",
+  "stem": "What is the decreasing order of strength of the bases $\\mathrm{OH^-}$, $\\mathrm{NH_2^-}$, $\\mathrm{HC \\equiv C^-}$ and $\\mathrm{CH_3CH_2^-}$?",
+  "options": [
+   "$\\mathrm{CH_3CH_2^- > NH_2^- > HC \\equiv C^- > OH^-}$",
+   "$\\mathrm{HC \\equiv C^- > CH_3CH_2^- > NH_2^- > OH^-}$",
+   "$\\mathrm{OH^- > NH_2^- > HC \\equiv C^- > CH_3CH_2^-}$",
+   "$\\mathrm{NH_2^- > HC \\equiv C^- > OH^- > CH_3CH_2^-}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "46",
+  "stem": "Match the following techniques with their applications: Column-I (Technique) Column-II (Application)",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

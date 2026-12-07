@@ -1,0 +1,12 @@
+{
+ "stem": "I. Public spaces influence the way people experience city. P. Such spaces can encourage interaction among people [...] who might otherwise remain socially separate. Q. Their significance, however, extends beyond their physical appearance or recreational function. R. Parks, plazas, libraries, and pedestrian areas often serve as meeting points for diverse groups. S. They can also contribute to a sense of belonging by giving residents places that they collectively recognise as part of their community. VI. Consequently, the design of public spaces can shape not only movement through a city but also the social relationships within it.",
+ "options": [
+  "PQRS",
+  "QRSP",
+  "RPSQ",
+  "RQPS"
+ ],
+ "solution": "The correct sequence is R-Q-P-S. R provides examples of public spaces and their social function. Q shifts the discussion beyond their physical appearance. P explains their role in encouraging social interaction, while S develops this idea by describing how such spaces create a sense of belonging.",
+ "figure_description": null,
+ "complete": false
+}

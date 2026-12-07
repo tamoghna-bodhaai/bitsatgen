@@ -1,0 +1,70 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$=(\\lambda-1)\\hat{i}+6\\hat{j}+(2-\\lambda)\\hat{k}-\\hat{i}-4\\hat{j}-(4-\\lambda)\\hat{k}$\n$=(\\lambda-2)\\hat{i}+2\\hat{j}-2\\hat{k}$. Also, $\\angle ABC=90^\\circ$\n\nSo, $\\overrightarrow{AB}\\&\\overrightarrow{BC}$ are perpendicular\n\n$\\Rightarrow \\overrightarrow{AB}-\\overrightarrow{BC}=0$\n\n$\\Rightarrow 1(\\lambda-2)+4(2)+(4-\\lambda)(-2)=0$\n\n$\\Rightarrow \\lambda-2+8-8+2\\lambda=0$\n\n$\\Rightarrow 3\\lambda=2 \\Rightarrow \\lambda=\\frac{2}{3}$",
+  "has_figure": false
+ },
+ {
+  "number": 122,
+  "stem": "$\\begin{vmatrix}-a^2&ab&ac\\\\ab&-b^2&bc\\\\ac&bc&-c^2\\end{vmatrix}=$",
+  "options": [
+   "$a^2b^2c^2$",
+   "$2a^2b^2c^2$",
+   "$3a^2b^2c^2$",
+   "$4a^2b^2c^2$"
+  ],
+  "answer": "D",
+  "solution": "Given determinant\n\n$\\begin{vmatrix}-a^2&ab&ac\\\\ab&-b^2&bc\\\\ac&bc&-c^2\\end{vmatrix}=abc\\begin{vmatrix}-a&b&c\\\\a&-b&c\\\\a&b&-c\\end{vmatrix}$\n\n$=(abc)(abc)\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}$\n\n$=(abc)^2[-1(1-1)-1(-1-1)+1(1+1)]$\n\n$=(abc)^2[0+2+2]=4a^2b^2c^2$",
+  "has_figure": false
+ },
+ {
+  "number": 123,
+  "stem": "If $A=\\begin{bmatrix}2&-3&1\\\\-3&1&-2\\\\1&-2&3\\end{bmatrix}$, then $\\operatorname{Adj}(A)=$",
+  "options": [
+   "$\\begin{bmatrix}1&-7&5\\\\-7&5&-1\\\\5&-1&7\\end{bmatrix}$",
+   "$\\begin{bmatrix}1&7&-5\\\\7&5&1\\\\-5&1&7\\end{bmatrix}$",
+   "$\\begin{bmatrix}-1&7&5\\\\7&5&1\\\\5&1&-7\\end{bmatrix}$",
+   "$\\begin{bmatrix}-1&7&-5\\\\7&-5&1\\\\-5&1&-7\\end{bmatrix}$"
+  ],
+  "answer": "C",
+  "solution": "$\\operatorname{Adj}(A)=$\n\n$\\begin{vmatrix}\\phantom{+}&1&-2\\\\-2&3&\\phantom{+}\\end{vmatrix} - \\begin{vmatrix}-3&-2\\\\1&3\\end{vmatrix} + \\begin{vmatrix}-3&1\\\\1&-2\\end{vmatrix}$\n\n$-\\begin{vmatrix}-3&1\\\\-2&3\\end{vmatrix}+\\begin{vmatrix}2&1\\\\1&3\\end{vmatrix}-\\begin{vmatrix}2&-3\\\\1&-2\\end{vmatrix}$\n\n$+\\begin{vmatrix}-3&1\\\\1&-2\\end{vmatrix}-\\begin{vmatrix}-3&-2\\\\-3&-2\\end{vmatrix}+\\begin{vmatrix}2&-3\\\\-3&1\\end{vmatrix}$\n\n$=\\begin{bmatrix}-1&7&5\\\\7&5&1\\\\5&1&-7\\end{bmatrix}$",
+  "has_figure": false
+ },
+ {
+  "number": 124,
+  "stem": "If a metallic circular plate of radius $50$ cm is heated so that its radius increases at the rate of $1$ mm per hour, then the rate at which the area of the plate increases (in $\\mathrm{cm}^2$/ hour) is",
+  "options": [
+   "$5\\pi$",
+   "$10\\pi$",
+   "$100\\pi$",
+   "$50\\pi$"
+  ],
+  "answer": "B",
+  "solution": "Let $A=\\pi r^2$ be the area of the metallic circular plate of $r=50$ cm.\n\nAlso, given $\\frac{dr}{dt}=1$ mm $=\\frac{1}{10}$ cm\n\n$\\therefore A=\\pi r^2 \\Rightarrow \\frac{dA}{dt}=2\\pi r\\frac{dr}{dt}=2\\pi\\cdot50\\cdot\\frac{1}{10}=10\\pi$\n\nHence, area of plate increases by $10\\pi$ cm$^2$/ hour.",
+  "has_figure": false
+ },
+ {
+  "number": 125,
+  "stem": "If $f(x)=x^3+bx^2+cx+d$ and $0<b^2<c$, then in $(-\\infty,\\infty)$,",
+  "options": [
+   "$f(x)$ is a strictly increasing function",
+   "$f(x)$ has local maxima",
+   "$f(x)$ is a strictly decreasing function",
+   "$f(x)$ is bounded"
+  ],
+  "answer": "A",
+  "solution": "$f(x)=x^3+bx^2+cx+d,\\ 0<b^2<c$\n\n$\\therefore\\quad f'(x)=3x^2+2bx+c$\n\nDiscriminant $=4b^2-12c=4(b^2-3c)<0$\n\n$\\therefore f'(x)>0\\ \\forall x\\in R$\n\nThus, $f(x)$ is strictly increasing $\\forall x\\in R$",
+  "has_figure": false
+ },
+ {
+  "number": 126,
+  "stem": "The area bounded by curves $(x-1)^2+y^2=1$ and $x^2+y^2=1$ is",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "Which of the following are aromatic?",
+ "options": [
+  "B and D only",
+  "A and C only",
+  "A and B only",
+  "C and D only"
+ ],
+ "solution": "For a compound to be aromatic it should be planar and follow Huckel's rule of $(4n+2)\\pi$ electrons. A. → Non aromatic B. → Aromatic C. → Non aromatic D. → Aromatic",
+ "figure_description": "The structures labeled A–D are not visible in the provided page image.",
+ "complete": false
+}

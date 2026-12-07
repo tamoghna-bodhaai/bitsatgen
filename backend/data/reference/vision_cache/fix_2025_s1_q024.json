@@ -1,0 +1,12 @@
+{
+ "stem": "A given ray of light suffers minimum deviation in equilateral prism $P$. Additional prisms $Q$ and $R$ of identical shape and of same material as that of $P$ are now combined as shown in figure. The ray will now suffer",
+ "options": [
+  "greater deviation",
+  "no deviation",
+  "same deviation as before",
+  "total internal reflection"
+ ],
+ "solution": "When the ray suffers minimum deviation, it becomes parallel to the base of prism $P$. As prisms $Q$ and $R$ are of same material and have identical shape, therefore, the ray continues to be parallel to base of $Q$ and $R$. Hence final deviation of the ray remains the same as before.",
+ "figure_description": "Three equilateral prisms are arranged side by side: upright prism P on the left, inverted prism Q in the middle, and upright prism R on the right. Their bases lie along the same horizontal line; Q has a horizontal top edge, and its sloping sides meet the adjacent prisms at their sloping sides. An incident ray approaches from the left, travelling up and to the right toward the left sloping face of P. The diagram shows no numerical values or units.",
+ "complete": true
+}

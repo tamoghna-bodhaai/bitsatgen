@@ -1,0 +1,12 @@
+{
+ "stem": "In the questions given below, find out the part of sentence which contains an error. Hardly had the meeting begun",
+ "options": [
+  "when the delegates",
+  "starts raising objections",
+  "to the proposed resolution.",
+  "No error"
+ ],
+ "solution": "This sentence uses an inversion (\"Hardly had...\"), so the rest must follow correct tense. The verb \"starts\" (present tense) is incorrect; it should be \"started\" (past tense) to maintain consistency.",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "The complex that shows Facial - Meridional isomerism",
+ "options": [
+  "$[\\mathrm{Co(NH_3)_3Cl_3}]$",
+  "$[\\mathrm{Co(NH_3)_4Cl_2}]^+$",
+  "$[\\mathrm{Co(en)_3}]^{3+}$",
+  "$[\\mathrm{Co(en)_2Cl_2}]^+$"
+ ],
+ "solution": "$\\mathrm{Ma_3\\ b_3}$ type complexes show Facial - Meridional isomerism (i) $[\\mathrm{Co(NH_3)_3Cl_3}] \\Rightarrow \\mathrm{Ma_3\\ b_3}$ (ii) $[\\mathrm{Co(NH_3)_4Cl_2}]^+ \\Rightarrow \\mathrm{Ma_4\\ b_2}$ (iii) $[\\mathrm{Co(en)_3}]^{3+} \\Rightarrow \\mathrm{M(AA)_3}$ [...]",
+ "figure_description": null,
+ "complete": false
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "If $A$ and $B$ are two independent events and $P(C)=0$ then A, B, C are :",
+ "options": [
+  "independent",
+  "dependent",
+  "not pairwise independent",
+  "none of the above"
+ ],
+ "solution": "Since, A and B are independent events. $\\therefore P(A\\cap B)=P(A)P(B)$ Further since, $A\\cap C$, $B\\cap C$, $A\\cap B\\cap C$ are subsets of C, we have, $P(A\\cap C)\\leq P(C)=0$ $P(B\\cap C)\\leq P(C)=0$ $and\\ P(A\\cap B\\cap C)\\leq P(C)=0$ $\\Rightarrow P(A\\cap C)=0=P(A)P(C)$ $P(B\\cap C)=0=P(B)P(C)$ $P(A\\cap B\\cap C)=0=P(A)P(B)P(C)$ Clearly A, B, C are pairwise independent as well as mutually independent. Thus, A, B, C are independent events.",
+ "figure_description": null,
+ "complete": true
+}

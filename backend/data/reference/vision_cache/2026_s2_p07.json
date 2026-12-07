@@ -1,0 +1,78 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "[structure of an alcohol]",
+   "[structure of an alkane]"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 35,
+  "stem": "The correct statement regarding nucleophilic substitution reaction in a chiral alkyl halide is :",
+  "options": [
+   "Retention occurs in $S_N1$ reaction and inversion occurs in $S_N2$ reaction.",
+   "Racemisation occurs in $S_N1$ reaction and retention occurs in $S_N2$ reaction.",
+   "Racemisation occurs in both $S_N1$ and $S_N2$ reactions.",
+   "Racemisation occurs in $S_N1$ reaction and inversion occurs in $S_N2$ reaction."
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 36,
+  "stem": "A substance $\\mathrm{C_4H_{10}O}$ yields on oxidation a compound, $\\mathrm{C_4H_8O}$ which gives an oxime and a positive iodoform test. The original substance on treatment with conc. $\\mathrm{H_2SO_4}$ gives $\\mathrm{C_4H_8}$. The structure of the compound is",
+  "options": [
+   "$\\mathrm{CH_3CH_2CH_2CH_2OH}$",
+   "$\\mathrm{CH_3CHOHCH_2CH_3}$",
+   "$\\mathrm{(CH_3)_3COH}$",
+   "$\\mathrm{CH_3CH_2-O-CH_2CH_3}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 37,
+  "stem": "$D-(+)-Glyceraldehyde\\xrightarrow{\\text{(i) HCN}\\atop\\text{(ii) H}_2\\text{O/H}^+\\atop\\text{(iii) HNO}_3}$ The products formed in the above reaction are:",
+  "options": [
+   "Two optically active products",
+   "One optically active and one meso product",
+   "One optically inactive and one meso product",
+   "Two optically inactive products"
+  ],
+  "answer": "B",
+  "solution": "$D(+)$ Glyceraldehyde: Fischer projection with CHO at the top, CH$_2$OH at the bottom, H on the left and OH on the right. With (i) HCN and (ii) H$^+$, two products are shown: CHO at the top, CH$_2$OH at the bottom, with OH on the right at both stereocentres; and CN at the top, CH$_2$OH at the bottom, with OH on the left at the upper stereocentre and right at the lower stereocentre. On treatment with H$_3$O$^+$, these give two COOH–CH(OH)–CH(OH)–CH$_2$OH structures, with the OH groups respectively both on the right, and left at the upper stereocentre and right at the lower stereocentre. Treatment with HNO$_3$ gives, respectively, HOOC–CH(OH)–CH(OH)–COOH with both OH groups on the right, labelled “Optically inactive (meso)”, and HOOC–CH(OH)–CH(OH)–COOH with OH on the left at the upper stereocentre and right at the lower stereocentre, labelled “Optically active”.",
+  "has_figure": true
+ },
+ {
+  "number": 38,
+  "stem": "Consider the following sequence of reactions : Compound [A] $\\xrightarrow{\\text{Reduction}}$ [B] $\\xrightarrow{\\mathrm{HNO_2}}$ $\\mathrm{CH_3CH_2OH}$ The compound [A] is",
+  "options": [
+   "$\\mathrm{CH_3CH_2CN}$",
+   "$\\mathrm{CH_3NO_2}$",
+   "$\\mathrm{CH_3NC}$",
+   "$\\mathrm{CH_3CN}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 39,
+  "stem": "$[\\mathrm{Fe(H_2O)_6}]^{2+}$ and $[\\mathrm{Fe(CN)_6}]^{4-}$ differ in :",
+  "options": [
+   "geometry, magnetic moment",
+   "geometry, hybridization",
+   "magnetic moment, colour",
+   "hybridization, number of d-electrons"
+  ],
+  "answer": "C",
+  "solution": "Fe$^{2+}$ in $[\\mathrm{Fe(H_2O)_6}]^{2+}$;",
+  "has_figure": false
+ }
+]

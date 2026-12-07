@@ -1,0 +1,94 @@
+[
+ {
+  "number": null,
+  "stem": "(I) All high ways being streets is a possibility (P)\n(II) Some streets are not highways (O)",
+  "options": [
+   "ADMIT",
+   "NEST",
+   "MANIA",
+   "ROAD"
+  ],
+  "answer": "B",
+  "solution": "There is no 'E' letter in the given word.",
+  "has_figure": false
+ },
+ {
+  "number": "72",
+  "stem": "In each question bellow are given statements followed by two conclusions numbered I and II. You have take the two given statements to be true even if they seem to be at variance with commonly known facts. Read the conclusions logically follows from the given statements disregarding commonly known facts. Give answer:\nStatement:\nSome wars are battle.\nAll fights are wars.\nConclusion:\nI. All fights being battle is a possibility.\nII. No fight is a battle.",
+  "options": [
+   "Conclusion I follows",
+   "Conclusion II follows",
+   "Either Conclusion I or II follows",
+   "Neither Conclusion I nor II follows",
+   "Both Conclusions I and II follow"
+  ],
+  "answer": "A",
+  "solution": "Conclusion:-\n(I) All fights being battle is a possibility. (P)\n(II) No fight is a battle. (O)",
+  "has_figure": true
+ },
+ {
+  "number": "73",
+  "stem": "BDGK : ACFJ :: ? : DFIM",
+  "options": [
+   "FKGH",
+   "EGJN",
+   "EGIK",
+   "FGHI"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": "74",
+  "stem": "From the given alternatives select the word which cannot be formed using the letters of the given word ADMINISTRATOR.",
+  "options": [
+   "ADMIT",
+   "NEST",
+   "MANIA",
+   "ROAD"
+  ],
+  "answer": "B",
+  "solution": "There is no 'E' letter in the given word.",
+  "has_figure": false
+ },
+ {
+  "number": "75",
+  "stem": "In a certain code language 'La Ke Ta' means 'go and swim', 'Ne La Se' means 'you swim here' and 'Pe Ke Ne Ta' means 'he and you go'. Which of the following is the code for 'here' in that code language?",
+  "options": [
+   "Cannot be determined",
+   "La",
+   "Ne",
+   "None of these"
+  ],
+  "answer": "D",
+  "solution": "Hence, the code for ‘here’ is ‘Se’",
+  "has_figure": true
+ },
+ {
+  "number": "76",
+  "stem": "P is father of J. S is mother of N who is brother of J. B son of S. C is sister of B. How J is related to C?",
+  "options": [
+   "Data inadequate",
+   "Cousin",
+   "Brother",
+   "Sister"
+  ],
+  "answer": "A",
+  "solution": "The gender of J is unknown, therefore J may be brother or sister of C.",
+  "has_figure": true
+ },
+ {
+  "number": "77",
+  "stem": "YONEX : DUUMG :: JASPO : ?",
+  "options": [
+   "OGZXY",
+   "OXXZF",
+   "OZTYY",
+   "OZXX[...]"
+  ],
+  "answer": "A",
+  "solution": "As, Y O N E X\n+5 +6 +7 +8 +9\nD U U M G",
+  "has_figure": true
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "The increasing order of the acidity of the $\\alpha$-hydrogen of the following compounds is :",
+ "options": [
+  "$(C) < (A) < (B) < (D)$",
+  "$(B) < (C) < (A) < (D)$",
+  "$(A) < (C) < (D) < (B)$",
+  "$(D) < (C) < (A) < (B)$"
+ ],
+ "solution": "More cross conjugation Cross conjugation least stable anion most stable Anion (Least Acidic) (more Acidic) $\\mathrm{D < C < A < B}$",
+ "figure_description": "Four labelled skeletal structures are shown side by side. (A) is acetone, CH₃–C(=O)–CH₃. (B) is Ph–C(=O)–CH₂–C(=O)–Ph, with a phenyl group (Ph) attached to each terminal carbonyl carbon. (C) is CH₃–C(=O)–O–Me, with a methyl group on the carbonyl carbon and an OMe group on the ester oxygen. (D) is CH₃–C(=O)–NMe₂, with a methyl group on the carbonyl carbon and an NMe₂ group on the amide nitrogen.",
+ "complete": true
+}

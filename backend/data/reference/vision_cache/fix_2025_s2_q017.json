@@ -1,0 +1,12 @@
+{
+ "stem": "The height $y$ and the distance $x$ along the horizontal plane of a projectile on a certain planet [with no surrounding atmosphere] are given by $y=[5t-8t^2]$ metre and $x=[12t]$ metre where $t$ is the time in second. The velocity with which the projectile is projected, is:",
+ "options": [
+  "$5\\,\\mathrm{m/s}$",
+  "$12\\,\\mathrm{m/s}$",
+  "$13\\,\\mathrm{m/s}$",
+  "not obtainable from data"
+ ],
+ "solution": "$v_x=\\frac{dx}{dt}=\\frac{d(12t)}{dt}=12$ and $v_y=\\frac{dy}{dt}=\\frac{d(5t-8t^2)}{dt}=5-16t.$ $\\therefore\\ v_{t=0}=\\sqrt{v_x^2+v_y^2}=\\sqrt{12^2+5^2}=13\\,\\mathrm{m/s}$",
+ "figure_description": null,
+ "complete": true
+}

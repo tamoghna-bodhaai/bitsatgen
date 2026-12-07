@@ -1,0 +1,12 @@
+{
+ "stem": "Under the influence of the Coulomb field of charge $+Q$, charge $-q$ is moving around it in an elliptical orbit. Find out the correct statement(s).",
+ "options": [
+  "The angular momentum of the charge -q is constant",
+  "The linear momentum of the charge -q is constant",
+  "The angular velocity of the charge $-q$ is constant",
+  "The linear speed of the charge $-q$ is constant"
+ ],
+ "solution": "Conceptual",
+ "figure_description": null,
+ "complete": true
+}

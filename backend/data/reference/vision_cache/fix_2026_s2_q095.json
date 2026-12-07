@@ -1,0 +1,12 @@
+{
+ "stem": "Let a point $P$ in the Argand plane represent the complex number $z$. If $\\operatorname{Arg}(\\frac{2z-i}{z-2})=\\frac{\\pi}{4}$, then the locus of $P$ is",
+ "options": [
+  "$4x^2-2xy+2y^2+6x-5y+2=0$",
+  "$2x^2+2y^2-3x+3y-2=0$",
+  "$x^2+2y^2-3x+2y-2=0$",
+  "$2x^2+xy+2y^2-3x-y-2=0$"
+ ],
+ "solution": "$\\frac{2z-i}{z-2}=\\frac{2x^2+2y^2-4x-y}{(x-2)^2+y^2}+i\\left[\\frac{-x-4y+2}{(x-2)^2+y^2}\\right]$ Given $\\operatorname{Arg}(\\frac{2z-i}{z-2})=\\frac{\\pi}{4}$ $\\tan(\\frac{\\pi}{4})=1=\\frac{Imaginary\\ part}{Real\\ part}$ $\\Rightarrow Imaginary\\ part=Real\\ part$ $\\Rightarrow -x-4y+2=2x^2+2y^2-4x-y$ $\\Rightarrow 2x^2+2y^2-3x+3y-2=0$",
+ "figure_description": null,
+ "complete": true
+}

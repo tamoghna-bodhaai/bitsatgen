@@ -1,0 +1,62 @@
+[
+ {
+  "number": 57,
+  "stem": "10 mL of 2 M NaOH solution is added to 20 mL of 1 M HCl solution kept in a beaker. Now, 10 mL of this mixture is poured into a volumetric flask of 100 mL containing 2 moles of HCl and made the volume up to the mark with distilled water. The solution in this flask is :",
+  "options": [
+   "$0.2\\ \\mathrm{M}$ NaCl solution",
+   "$20\\ \\mathrm{M}$ HCl solution",
+   "$10\\ \\mathrm{M}$ HCl solution",
+   "Neutral solution"
+  ],
+  "answer": "B",
+  "solution": "When 10ml, 2MNaOH solution is added to 20 ml of 1 M HCl solution :\n\n$\\mathrm{NaOH + HCl \\rightarrow NaCl + H_2O}$\n\nInitial : $MV = 2 \\times 0.1$  $MV = 1 \\times 0.2$\n\n$= 0.2$ mole  $= 0.2$ mole\n\nFinal 00 ∴ Resulting solution becomes neutral. Now when 10 mol of above solution is poured into a flask containing 2 mole HCl and made solution 100 ml will distilled water.\nMolarity of HCl $= \\frac{2}{100} \\times 1000 = 20$",
+  "has_figure": false
+ },
+ {
+  "number": 58,
+  "stem": "Heat treatment of muscular pain involves radiation of wavelength about $900\\ \\mathrm{nm}$. Which spectral line of H atom is suitable for this?\n(Given: Rydberg constant $R_H = 10^5\\ \\mathrm{cm^{-1}}$, $h = 6.6 \\times 10^{-34}\\ \\mathrm{J\\ s}$, $c = 3 \\times 10^8\\ \\mathrm{m/s}$)",
+  "options": [
+   "Paschen series, $\\infty \\rightarrow 3$",
+   "Lyman series, $\\infty \\rightarrow 1$",
+   "Balmer series, $\\infty \\rightarrow 2$",
+   "Paschen series, $5 \\rightarrow 3$"
+  ],
+  "answer": "A",
+  "solution": "$\\lambda = 900\\ \\mathrm{nm}$\n\n$= 900 \\times 10^{-7}\\ \\mathrm{cm} = 9 \\times 10^{-5}\\ \\mathrm{cm}$\n\n$R_H = 10^5\\ \\mathrm{cm^{-1}}$; For H-atom $(Z = 1)$ According to Rydberg eq.\n\n$\\frac{1}{\\lambda} = R_H Z^2 \\times \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$\n\n$\\Rightarrow \\frac{1}{\\lambda \\times R_H} = \\frac{1}{n_1^2} - \\frac{1}{n_2^2}$\n\n$\\Rightarrow \\frac{1}{9 \\times 10^{-5}\\ \\mathrm{cm} \\times 10^5\\ \\mathrm{cm^{-1}}} = \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$\n\n$\\Rightarrow \\frac{1}{n_1^2} - \\frac{1}{n_2^2} = \\frac{1}{9}$\n\nIt is possible when $n_1 = 3,\\ n_2 = \\infty$\n\nPossible series : $\\infty \\rightarrow 3$",
+  "has_figure": false
+ },
+ {
+  "number": 59,
+  "stem": "For the reduction of silver ions with copper metals, the standard cell potential was found to be $+0.46\\ \\mathrm{V}$ at $25^\\circ\\mathrm{C}$. The value of standard Gibbs energy, $\\Delta G^\\circ$, will be ($F = 96500\\ \\mathrm{Cmol^{-1}}$)",
+  "options": [
+   "$-98.0\\ \\mathrm{kJ}$",
+   "$-89.0\\ \\mathrm{kJ}$",
+   "$-89.0\\ \\mathrm{J}$",
+   "$-44.5\\ \\mathrm{kJ}$"
+  ],
+  "answer": "B",
+  "solution": "$\\mathrm{Cu + 2Ag^+ \\rightarrow Cu^{2+} + 2Ag},\\ n = 2$\n\n$G = -nFE$\n\nWhere $G =$ standard Gibbs energy\n\n$E = +0.46\\ \\mathrm{V}$\n\n$G = -0.46 \\times 96500 \\times 2 = -89\\mathrm{KJ}$",
+  "has_figure": false
+ },
+ {
+  "number": 60,
+  "stem": "If a reaction involves only solids and liquids which of the following is true ?",
+  "options": [
+   "$\\Delta H < \\Delta E$",
+   "$\\Delta H = \\Delta E$",
+   "$\\Delta H > \\Delta E$",
+   "$\\Delta H = \\Delta E + RT\\Delta n$"
+  ],
+  "answer": "B",
+  "solution": "$\\Delta H = \\Delta E + P\\Delta V$, for solid and liquid,\n\n$\\Delta V = 0$ or $\\Delta H = \\Delta E + \\Delta nRT$, for solids and liquids\n$\\Delta n = 0$.",
+  "has_figure": false
+ },
+ {
+  "number": 61,
+  "stem": "I. Public spaces influence the way people experience city.\nP. Such spaces can encourage interaction among people [...] who might otherwise remain socially separate.\nQ. Their significance, however, extends beyond the [...] physical appearance or recreational function.\nR. Parks, plazas, libraries, and pedestrian areas often [...] serve as meeting points for diverse groups.\nS. They can also contribute to a sense of belonging [...] giving residents places that they collectively recognise part of their community.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

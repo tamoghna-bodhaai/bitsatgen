@@ -1,0 +1,12 @@
+{
+ "stem": "Let $\\alpha,\\beta$ be the roots of the equation $x^2-\\sqrt{2}x+\\sqrt{6} = 0$, and $\\frac{1}{\\alpha^2}+1$, $\\frac{1}{\\beta^2}+1$ be the roots of the equation $x^2+ax+b=0$. Then the roots of the equation $x^2-(a+b-2)x+(a+b+2)=0$ are:",
+ "options": [
+  "non-real complex numbers",
+  "real and both negative",
+  "real and both positive",
+  "real and exactly one of them is positive"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,12 @@
+{
+ "stem": "A plumb line is suspended from a ceiling of a car moving with horizontal acceleration $a$. What will be the angle of inclination with vertical?",
+ "options": [
+  "$\\tan^{-1}(a/g)$",
+  "$\\tan^{-1}(g/a)$",
+  "$\\cos^{-1}(a/g)$",
+  "$\\cos^{-1}(g/a)$"
+ ],
+ "solution": "When car moves towards right with acceleration $a$ then due to pseudo force the plumb line will tilt in backward direction making an angle $\\theta$ with vertical From the figure $\\tan\\theta=\\frac{a}{g}$ $\\therefore\\ \\theta=\\tan^{-1}\\left(\\frac{a}{g}\\right)$",
+ "figure_description": "A plumb line hangs from a horizontally hatched ceiling. The ceiling (and car) accelerates to the right, indicated by an arrow labeled a. The line tilts down and to the left from its suspension point. An angle θ is marked between the line and a vertical dashed line. At the lower end of the line, an arrow labeled a points left and an arrow labeled g points downward.",
+ "complete": true
+}

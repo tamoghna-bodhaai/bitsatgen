@@ -1,0 +1,12 @@
+{
+ "stem": "Compound 'B' is",
+ "options": [
+  "Structure shown",
+  "Structure shown",
+  "Structure shown",
+  "Structure shown"
+ ],
+ "solution": "$\\mathrm{NaNO_2+HCl\\rightarrow HNO_2+NaCl}$ Nitroso group will attack at para position due to steric considerations.",
+ "figure_description": "The reaction scheme shows an aromatic ring with a methyl group at the top vertex, an isopropyl group at the bottom vertex, and an OH group at the lower-right vertex. Treatment with NaNO₂/HCl gives intermediate A, followed by NH₄SH/H₂O to give B (Major). The four pictured options are aromatic rings with a circle indicating aromaticity: (A) methyl at the top and isopropyl at the bottom, with no other substituents; (B) methyl at the top, isopropyl at the bottom, OH at the lower-right vertex, and NH₂ at the upper-left vertex; (C) methyl at the top, isopropyl at the bottom, and SH at the lower-right vertex; (D) methyl at the top, isopropyl at the bottom, OH at the lower-right vertex, and HS at the upper-left vertex.",
+ "complete": true
+}

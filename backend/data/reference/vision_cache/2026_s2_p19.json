@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "A number is divisible by $15$ if it is divisible by both $3$ and $5$, so last digit is $0$ or $5$ and some in divisible by $3$.\n\nPossible ways,\n\n$(2,7,0)\\to 2! = 2$ ways\n\n$(3,9,0)\\to 2! = 2$ ways\n\n$(5,7,0)\\to 2! = 2$ ways\n\n$(9,0,5)\\to 1$ ways\n\n$(3,7,5)\\to 2! = 2$ ways\n\n$(7,9,5)\\to 2! = 2$ ways\n\nTotal $= 11$ ways.",
+  "has_figure": false
+ },
+ {
+  "number": "97",
+  "stem": "If $a$ and $b$ are the greatest values of ${}^{2n}C_r$ and ${}^{(2n-1)}C_r$ respectively, then",
+  "options": [
+   "$a=2b$",
+   "$b=2a$",
+   "$a=b$",
+   "$a^2=2b^2$"
+  ],
+  "answer": "A",
+  "solution": "Maximum value occurs at the middle term.\n\n$\\therefore 2n$ is even, so, greatest value of ${}^{2n}C_r$ is ${}^{2n}C_n=a$\n\n$\\therefore 2n-1$ is odd, so greatest value of ${}^{2n-1}C_r$ is $b={}^{2n-1}C_{n-1}=\\dfrac{(2n-1)!}{(n-1)!n!}\\Rightarrow \\dfrac{2n(2n-1)!}{2n(n-1)!n!}=b$\n\n$\\Rightarrow \\dfrac{(2n)!}{2n!n!}=b\\Rightarrow \\dfrac{a}{2}=b\\Rightarrow a=2b$",
+  "has_figure": false
+ },
+ {
+  "number": "98",
+  "stem": "Bag A contains $4$ white, $3$ red and $2$ black balls and bag B contains $2$ white, $4$ red and $3$ black balls. If a bag is chosen at random and two balls are drawn at random from that bag, then the probability of drawing a white ball and a black ball is",
+  "options": [
+   "$\\frac{7}{18}$",
+   "$\\frac{2}{9}$",
+   "$\\frac{7}{36}$",
+   "$\\frac{1}{6}$"
+  ],
+  "answer": "C",
+  "solution": "$P(\\text{Bag A})=\\frac{1}{2}\\quad ...(i)$\n\n$P(\\text{Bag B})=\\frac{1}{2}\\quad ...(ii)$\n\nProbability of drawing $1$ white and $1$ black ball from Bag A.\n\n$P(W\\&B\\mid\\text{Bag A})=\\dfrac{{}^{4}C_1\\times{}^{2}C_1}{{}^{9}C_2}=\\dfrac{8}{36}=\\dfrac{2}{9}\\quad ...(iii)$\n\nProbability of drawing $1$ white and $1$ black ball from Bag B.\n\n$P(W\\&B\\mid\\text{Bag B})=\\dfrac{{}^{2}C_1\\times{}^{3}C_1}{{}^{9}C_2}=\\dfrac{6}{36}=\\dfrac{1}{6}\\quad ...(iv)$\n\n$P(Total)=eq.(i)\\times eq.(ii)+(eq.(iii)\\times eq.(iv))$\n\n$=\\left(\\frac{1}{2}\\times\\frac{2}{9}\\right)+\\left(\\frac{1}{2}\\times\\frac{1}{6}\\right)=\\frac{7}{36}$",
+  "has_figure": false
+ },
+ {
+  "number": "99",
+  "stem": "$\\int\\frac{1}{\\sin x\\cos 2x}\\,dx=$",
+  "options": [
+   "$\\frac{1}{2}\\log\\left|\\frac{\\cos x+1}{\\cos x-1}\\right|-\\frac{1}{\\sqrt{2}}\\log\\left|\\frac{\\sqrt{2}\\cos x+1}{\\sqrt{2}\\cos x-1}\\right|+c$",
+   "$\\frac{1}{2}\\log\\left|\\frac{\\cos x+1}{\\cos x-1}\\right|+\\frac{1}{\\sqrt{2}}\\log\\left|\\frac{\\sqrt{2}\\cos x+1}{\\sqrt{2}\\cos x-1}\\right|+c$",
+   "$\\frac{1}{2}\\log\\left|\\frac{\\cos x-1}{\\cos x+1}\\right|-\\frac{1}{\\sqrt{2}}\\log\\left|\\frac{\\sqrt{2}\\cos x-1}{\\sqrt{2}\\cos x+1}\\right|+c$",
+   "$\\frac{1}{2}\\log\\left|\\frac{\\cos x-1}{\\cos x+1}\\right|+\\frac{1}{\\sqrt{2}}\\log\\left|\\frac{\\sqrt{2}\\cos x-1}{\\sqrt{2}\\cos x+1}\\right|+c$"
+  ],
+  "answer": "C",
+  "solution": "$I=\\int\\frac{\\sin x\\,dx}{\\sin^2x(2\\cos^2x-1)}$\n\n$\\cos x=t\\Rightarrow dt=-\\sin x\\,dx$\n\n$I=\\int\\frac{dt}{(t^2-1)(2t^2-1)}$\n\n$=\\int\\left(\\frac{1}{t^2-1}-\\frac{2}{2t^2-1}\\right)dt$\n\n$=\\frac{1}{2}\\ln\\left(\\frac{t-1}{t+1}\\right)-\\frac{1}{\\sqrt{2}}\\ln\\left(\\frac{\\sqrt{2}t-1}{\\sqrt{2}t+1}\\right)+C$\n\n$I=\\frac{1}{2}\\ln\\left(\\frac{\\cos x-1}{\\cos x+1}\\right)-\\frac{1}{\\sqrt{2}}\\ln\\left(\\frac{\\sqrt{2}\\cos x-1}{\\sqrt{2}\\cos x+1}\\right)+C$",
+  "has_figure": false
+ },
+ {
+  "number": "100",
+  "stem": "If $\\frac{2x^6+3x^4+1}{(x^2+2)^4}=\\frac{Ax+P}{x^2+2}+\\frac{Bx+Q}{(x^2+2)^2}+\\frac{Cx+R}{(x^2+2)^3}+\\frac{Dx+T}{(x^2+2)^4}$, then $3P+2Q+R+4T=$",
+  "options": [
+   "$-12$",
+   "$30$",
+   "$-3$",
+   "$24$"
+  ],
+  "answer": "A",
+  "solution": "Let $y=x^2+2\\Rightarrow x^2=y-2$\n\nPut $x^2=y-2$ into the numerator.\n\nNumerator $=2(y-2)^3+3(y-2)^2+1$\n\n$=2y^3-3y^2+12y-3$\n\nTaking L.H.S. of the given equation",
+  "has_figure": false
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "D",
+  "solution": "Given circle is $4x^2+4y^2-12x+8y+k=0$\n\n$\\Rightarrow x^2+y^2-3x+2y+\\left(\\frac{k}{4}\\right)=0$\n\nCentre $\\left(\\frac{3}{2},-1\\right)$; $r=\\sqrt{\\frac{13-k}{2}}$. Here, $r\\geq 0$, then $\\sqrt{\\frac{13-k}{2}}\\geq 0$.\nSo, $k\\leq 13$ …$(i)$.\n\n(i) Point $\\left(1,-\\frac{1}{3}\\right)$ lies on or inside circle $C$\n\n$\\Rightarrow S_1\\leq 0\\Rightarrow k\\leq\\frac{92}{9}$ …$(ii)$\n\n(ii) $C$ lies in $4^{th}$ quadrant\n\n$r<1$\n\n$\\Rightarrow\\frac{\\sqrt{13-k}}{2}<1\\Rightarrow k<9$ …$(iii)$\n\nHence $(i)\\cap(ii)\\cap(iii)\\Rightarrow k\\in\\left(9,\\frac{92}{9}\\right]$",
+  "has_figure": true
+ },
+ {
+  "number": 114,
+  "stem": "The angle between the pair of straight lines $y^2\\sin^2\\theta-xy\\sin^2\\theta+x^2(\\cos^2\\theta-1)=0$ is",
+  "options": [
+   "$\\frac{\\pi}{3}$",
+   "$\\frac{\\pi}{4}$",
+   "$\\frac{2\\pi}{3}$",
+   "$\\frac{\\pi}{2}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 115,
+  "stem": "If $(-4,5)$ is one vertex and $7x-y+8=0$ is one diagonal of a square, then the equation of the second diagonal is:",
+  "options": [
+   "$x+3y=21$",
+   "$2x-3y=7$",
+   "$x+7y=31$",
+   "$2x+3y=21$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 116,
+  "stem": "Let $\\alpha_1,\\alpha_2$ $(\\alpha_1<\\alpha_2)$ be the values of $\\alpha$ for the points $(\\alpha,-3)$, $(2,0)$ and $(1,\\alpha)$ to be collinear. Then the equation of the line, passing through $(\\alpha_1,\\alpha_2)$ and making an angle of $\\frac{\\pi}{3}$ with the positive direction of the $x$-axis, is:",
+  "options": [
+   "$x-\\sqrt{3}y-3\\sqrt{3}+1=0$",
+   "$\\sqrt{3}x-y+\\sqrt{3}+3=0$",
+   "$x-\\sqrt{3}y+3\\sqrt{3}+1=0$",
+   "$\\sqrt{3}x-y+\\sqrt{3}-3=0$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 117,
+  "stem": "The value of $x$ in $(0,\\pi)$ which satisfy the equation $8^{1+|\\cos x|+\\cos^2|x|+\\cos^3|x|+\\ldots+\\infty}=4^3$ is",
+  "options": [
+   "$\\left\\{\\frac{\\pi}{2},\\frac{3\\pi}{2}\\right\\}$",
+   "$\\left\\{\\frac{\\pi}{4},\\frac{3\\pi}{4}\\right\\}$",
+   "$\\left\\{\\frac{\\pi}{3},\\frac{2\\pi}{3}\\right\\}$",
+   "$\\left\\{\\frac{\\pi}{6},\\frac{5\\pi}{6}\\right\\}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 118,
+  "stem": "The sum of $n$ terms of two arithmetic series are in the ratio $2n+3:6n+5$, then the ratio of their $13$th terms is",
+  "options": [
+   "$53:155$",
+   "$27:87$",
+   "$29:83$",
+   "$31:89$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 119,
+  "stem": "If $\\left(2+\\frac{x}{3}\\right)^{55}$ is expanded in the ascending powers of $x$ and the coefficients of powers of $x$ in two consecutive terms of the expansion are equal, then these terms are:",
+  "options": [
+   "$7^{th}$ and $8^{th}$",
+   "$8^{th}$ and $9^{th}$",
+   "$28^{th}$ and $29^{th}$",
+   "$27^{th}$ and $28^{th}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 120,
+  "stem": "On a railway route there are $20$ stations. What is the number of different tickets required in order that it ma[...] be possible to travel from every station to every other station?",
+  "options": [
+   "$40$",
+   "$380$",
+   "$400$",
+   "$420$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 121,
+  "stem": "The number of four digit numbers with distinct digits i[...] :",
+  "options": [
+   "$9\\times{}^9C_3$",
+   "$9\\times{}^9P_3$",
+   "${}^{10}C_3$",
+   "${}^{10}P_3$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

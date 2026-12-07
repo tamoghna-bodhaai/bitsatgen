@@ -1,0 +1,96 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 47,
+  "stem": "In nitrogen family, the H-M-H bond angle in the hydrides gradually becomes closer to $90^\\circ$ on going from N to Sb. This shows that gradually",
+  "options": [
+   "the basic strength of the hydrides increases.",
+   "almost pure p-orbitals are used for M-H bonding.",
+   "the bond energies of M-H bonds increases.",
+   "the bond pairs of electrons become nearer to the central atom."
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 48,
+  "stem": "Which group contains coloured ions out of following $\\mathrm{Cu^{2+}\\ Ti^{4+}\\ Co^{2+}\\ Fe^{2+}}$",
+  "options": [
+   "1, 2, 3, 4",
+   "1, 3, 4",
+   "2, 3",
+   "1, 2"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 49,
+  "stem": "Identify correct statements from below:\nI. The chromate ion is square planar.\nII. Dichromates are generally prepared from chromates.\nIII. The green manganate ion is diamagnetic.\nIV. Dark green coloured $\\mathrm{K_2MnO_4}$ disproportionates in a neutral or acidic medium to give permanganate.\nV. With increasing oxidation number of transition metal, ionic character of the oxides decreases.\nChoose the correct answer from the option given below:",
+  "options": [
+   "II, III, IV only",
+   "I, IV, V only",
+   "I, II, III only",
+   "II, IV, V only"
+  ],
+  "answer": "D",
+  "solution": "(I) $\\mathrm{CrO_4^{2-}}$ is tetrahedral\n\n(II) $\\mathrm{2Na_2CrO_4 + 2H^+ \\rightarrow Na_2Cr_2O_7 + 2Na^+ + H_2O}$\n\n(III) Green manganate is paramagnetic with 1 unpaired electron.\n\n(IV) $\\mathrm{3MnO_4^{2-} + 4H^+ \\rightarrow 2MnO_4^- + MnO_2 + 2H_2O}$\n\n$\\mathrm{3MnO_4^{2-} + 2H_2O \\rightarrow 2MnO_4^- + MnO_2 + 4OH^-}$\n\n(V) As the oxidation state increases ionic character decreases.",
+  "has_figure": false
+ },
+ {
+  "number": 50,
+  "stem": "The increasing order of field strength of ligands is",
+  "options": [
+   "$\\mathrm{NH_3 < H_2O < Cl^- < CO < CN^-}$",
+   "$\\mathrm{Cl^- < H_2O < NH_3 < CN^- < CO}$",
+   "$\\mathrm{Cl^- < CO < CN^- < H_2O < NH_3}$",
+   "$\\mathrm{CN^- < CO < NH_3 < Cl^- < H_2O}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 51,
+  "stem": "Match List-I with List-II:\nList-I (Complex) | List-II (Hybridization)\n(A) $\\mathrm{Ni(CO)_4}$ | (p) $sp^3$\n(B) $\\mathrm{[Ni(CN)_4]^{2-}}$ | (q) $sp^3d^2$\n(C) $\\mathrm{[Co(CN)_6]^{3-}}$ | (r) $d^2sp^3$\n(D) $\\mathrm{[CoF_6]^{3-}}$ | (s) $dsp^2$\nChoose the correct answer from the options given below",
+  "options": [
+   "A – (s), B – (p), C – (r), D – (q)",
+   "A – (p), B – (s), C – (r), D – (q)",
+   "A – (p), B – (s), C – (q), D – (r)",
+   "A – (s), B – (p), C – (q), D – (r)"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 52,
+  "stem": "Identify Z in $\\mathrm{CH_3CH_2CH_2Br \\xrightarrow{aq.NaOH} X \\xrightarrow{Al_2O_3} Y \\xrightarrow{Cl_2} Z}$",
+  "options": [
+   "Mixture of $\\mathrm{CH_3CHClCH_2Cl}$ and $\\mathrm{CH_3CHOHCH_2(}$ [...]",
+   "$\\mathrm{CH_3CHOHCH_2Cl}$",
+   "$\\mathrm{CH_3CHClCH_2OH}$",
+   "$\\mathrm{CH_3CHClCH_2Cl}$"
+  ],
+  "answer": "B",
+  "solution": "$\\mathrm{CH_3CH_2CH_2Br \\xrightarrow{aq.NaOH} CH_3CH_2CH_2OH \\xrightarrow[heat]{Al_2O_3} CH_3CH=CH_2 \\xrightarrow{Cl_2/H_2O} CH_3\\cdot CHOH\\cdot CH_2Cl}$",
+  "has_figure": false
+ },
+ {
+  "number": 53,
+  "stem": "In the following series of reactions identify the major products A & B respectively.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

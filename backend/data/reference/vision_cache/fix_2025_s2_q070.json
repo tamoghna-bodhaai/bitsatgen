@@ -1,0 +1,12 @@
+{
+ "stem": "DIRECTIONS: In the question given below, the 1st and the last sentences/parts of the passage are numbered I and 6. The rest of the passage/sentence is split into four parts and named P, Q, R, and S. These four parts are not given in their proper order. Read the passage/sentence and find out which of the four combinations is correct. Then find the correct answer. 1. Creativity is not a talent reserved for a chosen few, but a skill that can be nurtured with practice and patience. P. This often means allowing oneself to explore new ideas without the fear of judgment or failure. Q. Like any skill, it flourishes in environments that encourage curiosity, risk-taking, and persistence. R. Over time, these habits strengthen cognitive flexibility and deepen original thinking. S. Engaging regularly in creative pursuits, even in small ways, builds confidence and resilience. 6. Therefore, cultivating creativity is as much about a mindset as it is about method. Which of the following is the correct order?",
+ "options": [
+  "QPSR",
+  "PQSR",
+  "QSRP",
+  "PSQR"
+ ],
+ "solution": "The paragraph starts with Q, which introduces the idea that creativity grows in encouraging environments. P follows by highlighting the need to overcome fear. S shows how small actions build creative confidence, and R concludes by explaining the long-term benefits. Together, they build a logical, developmental flow from environment to habit to result.",
+ "figure_description": null,
+ "complete": true
+}

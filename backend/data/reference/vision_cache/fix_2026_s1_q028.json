@@ -1,0 +1,12 @@
+{
+ "stem": "The current $i$ in the network is:",
+ "options": [
+  "$0.2\\ \\mathrm{A}$",
+  "$0.6\\ \\mathrm{A}$",
+  "$0.3\\ \\mathrm{A}$",
+  "$0\\ \\mathrm{A}$"
+ ],
+ "solution": "",
+ "figure_description": "A diamond-shaped network is connected between its left and right vertices. The upper-left branch contains a diode D and a 5 Ω resistor; the upper-right branch has a 10 Ω resistor. The lower-left branch has a 10 Ω resistor; the lower-right branch contains a diode D and a 20 Ω resistor. A 5 Ω resistor connects the top and bottom vertices. The outer circuit includes a 5 Ω resistor in series with a 9 V cell along the bottom; the cell’s longer plate is on the left. An arrow marked i points upward in the left-hand wire.",
+ "complete": true
+}

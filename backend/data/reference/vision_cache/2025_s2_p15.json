@@ -1,0 +1,93 @@
+[
+ {
+  "number": null,
+  "stem": "Some grapes are black.\nConclusion\n(I) Some mangoes being black is a possibility\n(II) There is a possibility that some mangoes are not black\nChoose the correct option:",
+  "options": [
+   "If only conclusion I follows.",
+   "If only conclusion II follows.",
+   "If either conclusion I or conclusion II follows.",
+   "If neither conclusion I nor conclusion II follows."
+  ],
+  "answer": "C",
+  "solution": "Conclusion:-\n\n(I) Some mangoes being black is a possibility ✓\n\n(II) There is a possibility that some mangoes are not black✓",
+  "has_figure": true
+ },
+ {
+  "number": 79,
+  "stem": "11 rale is coded as 2293, EAR1H is coded as 32681, how is PEARL coded in that code?",
+  "options": [
+   "53269",
+   "53629",
+   "53829",
+   "53289"
+  ],
+  "answer": "A",
+  "solution": "P A L E and E A R T H\n↓ ↓ ↓ ↓   ↓ ↓ ↓ ↓ ↓\n5 2 9 3   3 2 6 8 1\n\nSo,\n\nP E A R L\n↓ ↓ ↓ ↓ ↓\n5 3 2 6 9",
+  "has_figure": false
+ },
+ {
+  "number": 80,
+  "stem": "Select the missing number from the given responses.",
+  "options": [
+   "20",
+   "5",
+   "4",
+   "21"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 81,
+  "stem": "$\\sqrt{\\mathrm{AFI}} = \\mathrm{M} : \\sqrt{\\mathrm{ADD}} = \\mathrm{L} :: \\sqrt{\\mathrm{ABA}} = ?$",
+  "options": [
+   "I",
+   "N",
+   "O",
+   "K"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 82,
+  "stem": "Select the correct option that indicates the arrangement of the following words in a logical and meaningful order\n1. Drive vehicle     2. Unlock vehicle\n3. Start vehicle     4. Reach destination\n5. Parking of vehicle",
+  "options": [
+   "2, 3, 4, 1, 5",
+   "2, 3, 1, 4, 5",
+   "1, 5, 4, 3, 2",
+   "2, 4, 1, 3, 5"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 83,
+  "stem": "Choose the correct alternative from the given ones that will complete the series. Double, Triple, Quadruple, ?",
+  "options": [
+   "Quintuple",
+   "Nonuple",
+   "Sextuple",
+   "Octuple"
+  ],
+  "answer": "A",
+  "solution": "The next term is quintuple because quintuple means five times.\n\nQuintuple tells multiples five times.",
+  "has_figure": false
+ },
+ {
+  "number": 84,
+  "stem": "Deepika tells Shraddha \"Your mother's father's son is husband of my sister.\" How is Deepika related to Shraddha?",
+  "options": [
+   "Sister-in-law",
+   "Cousin",
+   "Aunt",
+   "Data inadequate"
+  ],
+  "answer": "C",
+  "solution": "Shraddha's mother's father's son is Shraddha's maternal uncle. Shraddha's maternal uncle is husband of Deepika's sister. Deepika is 'aunt' of Shraddha.",
+  "has_figure": false
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "(a) From figure, $2+mg\\sin 30^\\circ=\\mu mg\\cos 30^\\circ$ and $10=mg\\sin 30^\\circ+\\mu mg\\cos 30^\\circ=2\\mu mg\\cos 30^\\circ-2$ \n$\\Rightarrow 6=\\mu mg\\cos 30^\\circ$ and $4=mg\\cos 30^\\circ$ By dividing above two $\\Rightarrow \\frac{3}{2}=\\mu\\times\\sqrt{3}$ \n$\\therefore$ Coefficient of friction, $\\mu=\\frac{\\sqrt{3}}{2}$",
+  "has_figure": true
+ },
+ {
+  "number": 8,
+  "stem": "A Carnot engine operating between temperatures $T_1$ and $T_2$ has efficiency $0.2$. When $T_2$ is reduced by $50\\ \\mathrm{K}$, its efficiency increases to $0.4$. Then $T_1$ and $T_2$ are respectively",
+  "options": [
+   "$200\\ \\mathrm{K},\\ 150\\ \\mathrm{K}$",
+   "$250\\ \\mathrm{K},\\ 200\\ \\mathrm{K}$",
+   "$300\\ \\mathrm{K},\\ 250\\ \\mathrm{K}$",
+   "$300\\ \\mathrm{K},\\ 200\\ \\mathrm{K}$"
+  ],
+  "answer": "B",
+  "solution": "When efficiency of Carnot engine, $\\eta=0.2$ Efficiency of a Carnot engine,\n$\\eta=1-\\frac{T_2}{T_1}$ or, $0.2=1-\\frac{T_2}{T_1}$\nor $\\frac{T_2}{T_1}=0.8$....\n\nWhen $T_2$ is reduced by $50\\ \\mathrm{K}$, its efficiency becomes $0.4$\n$\\therefore\\quad 0.4=1-\\frac{T_2-50}{T_1}$ or $\\frac{T_2-50}{T_1}=0.6$\n\nDividing eqn. (i) by (ii)\n$\\frac{T_2}{T_2-50}=\\frac{0.8}{0.6}=\\frac{4}{3}$\n$\\Rightarrow 3T_2=4T_2-200$ or $T_2=200\\ \\mathrm{K}$\n\nFrom eqn. (ii), $T_1=\\frac{T_2-50}{0.6}=\\frac{200-50}{0.6}=250\\ \\mathrm{K}$",
+  "has_figure": false
+ },
+ {
+  "number": 9,
+  "stem": "A particle $P$ is moving in a circle of radius ' $a$ ' with a uniform speed $v$. $C$ is the centre of the circle and $AB$ is a diameter. When passing through $B$ the angular velocity of $P$ about $A$ and $C$ are in the ratio",
+  "options": [
+   "$1:1$",
+   "$1:2$",
+   "$2:1$",
+   "$4:1$"
+  ],
+  "answer": "B",
+  "solution": ".",
+  "has_figure": false
+ },
+ {
+  "number": 10,
+  "stem": "When $M_1$ gram of ice at $-10^\\circ\\mathrm{C}$ (specific heat $=0.5\\ \\mathrm{calg}^{-1}{}^\\circ\\mathrm{C}^{-1}$) is added to $M_2$ gram of water at $50^\\circ[...]\nfinally no ice is left and the water is at $0^\\circ\\mathrm{C}$. The value of [...]\nlatent heat of ice, in $\\mathrm{calg}^{-1}$ is",
+  "options": [
+   "$\\frac{5M_1}{M_2}-50$",
+   "$\\frac{50M_2}{M_1}$",
+   "$\\frac{50M_2}{M_1}-5$",
+   "$\\frac{5M_2}{M_1}-5$"
+  ],
+  "answer": "C",
+  "solution": "Heat lost = Heat gain\n$\\Rightarrow M_2\\times 1\\times 50=M_1\\times 0.5\\times 10+M_1.L_f$\n$\\Rightarrow L_f=\\frac{50M_2-5M_1}{M_1}=\\frac{50M_2}{M_1}-5$",
+  "has_figure": false
+ },
+ {
+  "number": 11,
+  "stem": "Variation of current passing through a conductor as th[...] voltage applied across its ends is varied as shown in th[...] adjoining diagram. If the resistance ($R$) is determined [...]\nthe points $A$, $B$, $C$ and $D$, we will find that",
+  "options": [
+   "$R_C=R_D$",
+   "$R_B>R_A$",
+   "$R_C>R_B$",
+   "None of these"
+  ],
+  "answer": "D",
+  "solution": "From the curve it is clear that slopes at points $A$, $B$, $C$, $D$ have following order $A>B>C>D$.\n\nAnd also resistance at any point equals to slope of the $V$ osi curve.\n\nSo order of resistance at three points will be\n\n$R_A>R_B>R_C>R_D$.",
+  "has_figure": true
+ },
+ {
+  "number": 12,
+  "stem": "For a prism kept in air it is found that for an angle of inc[...]dence $60^\\circ$, the angle of prism $A$, angle of deviation $\\delta$ an[...] angle of emergence 'e' become equal. Then the refractiv[...] index of the material of prism is",
+  "options": [
+   "$1.73$",
+   "$1.15$",
+   "$1.5$",
+   "$1.33$"
+  ],
+  "answer": "A",
+  "solution": "Given $i=60^\\circ$",
+  "has_figure": false
+ }
+]

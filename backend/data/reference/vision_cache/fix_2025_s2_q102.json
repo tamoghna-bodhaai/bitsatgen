@@ -1,0 +1,12 @@
+{
+ "stem": "The area bounded by curves $(x-1)^2+y^2=1$ and $x^2+y^2=1$ is",
+ "options": [
+  "$(\\frac{2\\pi}{3}-\\frac{\\sqrt{3}}{2})$",
+  "$\\frac{2\\pi}{3}$",
+  "$\\frac{\\sqrt{3}}{2}$",
+  "$\\frac{2\\pi}{3}+\\frac{\\sqrt{3}}{2}$"
+ ],
+ "solution": "Given circles are $x^2+y^2=1$ ...(i) and $(x-1)^2+y^2=1$ ...(ii) Centre of (i) is $O(0,0)$ and radius = 1 Both these circles are symmetrical about x-axis. Solving (i) and (ii), we get, $-2x+1=0\\Rightarrow x=\\frac{1}{2}$ then $y^2=1-(\\frac{1}{2})^2=\\frac{3}{4}\\Rightarrow y=\\frac{\\sqrt{3}}{2}$ $\\Rightarrow$ The points of intersection are $P(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$ and $Q(\\frac{1}{2},-\\frac{\\sqrt{3}}{2})$ It is clear from the figure that the shaded portion in region whose area is required. $\\Rightarrow$ Required area = area $OQAPO=2\\times$ area of the region $OLAP=2\\times$(area of the region $OLPO+$ area of $LAPL$) $=2[\\int_0^{1/2}\\sqrt{1-(x-1)^2}\\,dx+\\int_{1/2}^1\\sqrt{1-x^2}\\,dx]$ $=2[\\frac{(x-1)\\sqrt{1-(x-1)^2}}{2}+\\frac{1}{2}\\sin^{-1}(x-1)]_0^{1/2}$ $+2[\\frac{x\\sqrt{1-x^2}}{2}+\\fr",
+ "figure_description": "Two overlapping unit circles are drawn, symmetric about the horizontal x-axis. The left circle, labeled $x^2+y^2=1$, is centered at $O(0,0)$. The right circle, labeled $(x-1)^2+y^2=1$, is centered at $A(1,0)$ and has rightmost x-intercept $(2,0)$. The circles intersect at $P(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$ above the x-axis and $Q(\\frac{1}{2},-\\frac{\\sqrt{3}}{2})$ below it. The x- and y-axes are shown with arrows and labeled $X,X'$ and $Y,Y'$. The lens-shaped overlap between the circles, bounded by arcs from P to Q, is shaded.",
+ "complete": true
+}

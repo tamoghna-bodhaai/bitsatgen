@@ -1,0 +1,12 @@
+{
+ "stem": "When sec-butylcyclohexane reacts with bromine in the presence of sunlight, the major product is:",
+ "options": [
+  "Structure: cyclohexane attached to a carbon bearing Br, a methyl group, and an ethyl group.",
+  "Structure: cyclohexane with adjacent sec-butyl and Br substituents.",
+  "Structure: cyclohexane attached to a carbon bearing a methyl group and a carbon bearing Br and a methyl group.",
+  "Structure: cyclohexane attached to a carbon bearing Br, a methyl group, and an ethyl group."
+ ],
+ "solution": "Formation of more stable free radical intermediate",
+ "figure_description": "Four skeletal structures are shown. In (A), a cyclohexane ring is bonded to a carbon bearing Br and a sec-butyl group (the neighboring carbon bears a methyl branch and continues as an ethyl chain). In (B), the cyclohexane ring has adjacent substituents: a sec-butyl group and Br. In (C), the ring is attached to a carbon bearing a methyl group, which is connected to a second carbon bearing Br and a methyl group. In (D), the ring is bonded directly to a carbon bearing Br, a methyl group, and an ethyl group.",
+ "complete": true
+}

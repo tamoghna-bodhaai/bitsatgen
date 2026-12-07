@@ -1,0 +1,12 @@
+{
+ "stem": "A perfectly diamagnetic sphere has a small spherical cavity at its centre, which is filled with a paramagnetic substance. The whole system is placed in a uniform magnetic field $\\vec{B}$. Then the field inside the paramagnetic substance is:",
+ "options": [
+  "much larger than $|\\vec{B}|$ and parallel to $\\vec{B}$",
+  "much larger than $|\\vec{B}|$ but opposite to $\\vec{B}$",
+  "$\\vec{B}$",
+  "Zero"
+ ],
+ "solution": "A perfect diamagnetic substance will completely expel the magnetic field. Therefore, there will be no magnetic field inside the cavity of sphere. Hence the paramagnetic substance kept inside the cavity will experience no force.",
+ "figure_description": "A circular outline representing the sphere, with a small solid black dot at its centre labelled P. No dimensions or other figure labels are shown.",
+ "complete": true
+}

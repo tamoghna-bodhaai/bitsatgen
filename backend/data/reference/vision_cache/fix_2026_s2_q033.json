@@ -1,0 +1,12 @@
+{
+ "stem": "An ether (A), $\\mathrm{C_5H_{12}O}$, when heated with excess of hot concentrated HI produced two alkyl halides which when treated with NaOH yielded compounds (B) and (C). Oxidation of (B) and (C) gave a propanone and an ethanoic acid respectively. The IUPAC name of the ether (A) is:",
+ "options": [
+  "2-ethoxypropane",
+  "ethoxypropane",
+  "methoxybutane",
+  "2-methoxybutane"
+ ],
+ "solution": "$\\mathrm{CH_3CH_2OCH(CH_3)_2\\xrightarrow{Conc.\\ HI}CH_3CH_2I+(CH_3)_2CHI}$ $\\mathrm{CH_3CH_2I\\xrightarrow{NaOH}CH_3CH_2OH\\xrightarrow{[O]}CH_3COOH}$ $\\mathrm{(CH_3)_2CHI\\xrightarrow{NaOH}(CH_3)_2CHOH\\xrightarrow{[O]}(CH_3)_2CO}$ Hence the IUPAC name of compound is 2-ethoxypropane.",
+ "figure_description": null,
+ "complete": true
+}

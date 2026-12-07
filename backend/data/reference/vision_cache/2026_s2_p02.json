@@ -1,0 +1,67 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "",
+   "",
+   "",
+   "$\\frac{1}{2\\pi f(2\\pi fL+R)}$"
+  ],
+  "answer": "D",
+  "solution": "From figure,\n$\\tan 45^\\circ=\\frac{\\frac{1}{\\omega C}-\\omega L}{R}$\n$\\Rightarrow\\frac{1}{\\omega C}-\\omega L=R$\n$\\Rightarrow\\frac{1}{\\omega C}=R+\\omega L$\n$C=\\frac{1}{\\omega(R+\\omega L)}=\\frac{1}{2\\pi f(R+2\\pi fL)}$",
+  "has_figure": true
+ },
+ {
+  "number": 9,
+  "stem": "Two identical coils each of self-inductance $L$, are connected in series and placed so close to each other that all the flux from one coil links with the other. The total self-inductance of the system is:",
+  "options": [
+   "$L$",
+   "$2L$",
+   "$3L$",
+   "$4L$"
+  ],
+  "answer": "D",
+  "solution": "$M=k\\sqrt{L_1L_2}=L$\n$\\phi=LI+LI+2MI=4LI=L_{eq}I$\n$L_{eq}=4L$",
+  "has_figure": true
+ },
+ {
+  "number": 10,
+  "stem": "Hail storms are observed to strike the surface of the frozen lake at $30^\\circ$ with the vertical and rebound at $60^\\circ$ with the vertical. Assume contact to be smooth, the coefficient of restitution is:",
+  "options": [
+   "$e=\\frac{1}{\\sqrt{3}}$",
+   "$e=\\frac{1}{3}$",
+   "$e=\\sqrt{3}$",
+   "$e=3$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 11,
+  "stem": "The following solid objects made of the same material are maintained at a temperature of $300\\ \\mathrm{K}$ in an environment whose temperature is $400\\ \\mathrm{K}$: a cube of edge $r$, a sphere of radius $r$, and a hemisphere of radius $r$. The object in which the heat exchange is the greatest?",
+  "options": [
+   "Cube",
+   "Sphere",
+   "Hemisphere",
+   "Equal in all"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 12,
+  "stem": "As shown in the figure, a battery of emf $\\epsilon$ is connected an inductor $L$ and resistance $R$ in series. The switch closed at $t=0$. The total charge that flows from the battery between $t=0$ and $t=t_c$ ($t_c$ is the time constant of the circuit) is:",
+  "options": [
+   "$\\frac{\\epsilon R}{eL^2}$",
+   "$\\frac{\\epsilon L}{R^2}\\left(1-\\frac{1}{e}\\right)$",
+   "$\\frac{\\epsilon L}{R^2}$",
+   "$\\frac{\\epsilon R}{eL^2}$"
+  ],
+  "answer": "A",
+  "solution": "For series connection of a resistor and inductor, time variation of current is\n$I=I_0\\left(1-e^{-t/t_c}\\right)$\nHere, $t_c=\\frac{L}{R}$",
+  "has_figure": true
+ }
+]

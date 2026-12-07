@@ -1,0 +1,12 @@
+{
+ "stem": "A metre scale is balanced on a knife edge at its centre. When two coins, each of mass $10\\,\\mathrm{g}$ are put one on the top of the other at the $10.0\\,\\mathrm{cm}$ mark the scale is found to be balanced at $40.0\\,\\mathrm{cm}$ mark. The mass of the metre scale is found to be $x\\times10^{-2}\\,\\mathrm{kg}$. The value of $x$ is",
+ "options": [
+  "$6$",
+  "$12$",
+  "$18$",
+  "$24$"
+ ],
+ "solution": "Let mass of scale be '$m$'. Then, About '$P'\\ \\hat{\\tau}_{net}=0$ $\\Rightarrow 2\\times10^{-2}\\,\\mathrm{g}\\times30-mg\\times10=0$ $\\Rightarrow 6\\times10^{-1}-10m=0\\Rightarrow0.6=10m$ $\\Rightarrow m=\\frac{0.6}{10}\\Rightarrow m=0.06\\,\\mathrm{kg}$",
+ "figure_description": "A horizontal metre scale is shown with a knife-edge support at point P, at the 40 cm mark. A stack of two coins is at the 10 cm mark, with a downward arrow labelled $10\\times10^{-3}\\,\\mathrm{g}=10^{-2}\\,\\mathrm{g}$. The scale’s weight, labelled $mg$, acts downward at its centre, to the right of P. A horizontal dimension arrow marks 40 cm from the scale’s left end to P; a 10 cm marking indicates the distance from the left end to the coins.",
+ "complete": true
+}

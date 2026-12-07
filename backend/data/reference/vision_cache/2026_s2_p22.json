@@ -1,0 +1,49 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "We have, $A' = \\{2, 4, 6, 8, 10\\}$\n\nHence, $(A')' = \\{x : x \\in U \\text{ and } x \\notin A'\\} = \\{1, 3, 5, 7, 9\\} = A$\n\nIt is clear from the definition of the complement that for any subset of the universal set $U$, we have $(A')' = A$",
+  "has_figure": false
+ },
+ {
+  "number": 110,
+  "stem": "The locus of the midpoints of the chords of the circle $x^2 + y^2 - 2x - 2y + 1 = 0$ which are parallel to the line $x + y + 2 = 0$ is",
+  "options": [
+   "$x - y = 2$",
+   "$2x - 3y = 4$",
+   "$3x + 4y = 2$",
+   "$x - y = 0$"
+  ],
+  "answer": "D",
+  "solution": "Given, equation of the circle is:\n\n$x^2 + y^2 - 2x - 2y + 1 = 0$\n\nCenter $= C = \\left(\\frac{-(-2)}{2}, \\frac{-(-2)}{2}\\right) = (1, 1)$\n\nSince, the chords are parallel to the line\n\n$x + y + 2 = 0$\n\nThus, the slope of chords $= m_1 = -1$\n\nSo, the perpendicular diameter passing through the chord has slope:\n\n$m_1m_2 = -1 \\Rightarrow m_2 = 1$\n\nThus, the equation of line passing through $(1, 1)$ with slope $m_2 = 1$ is:\n\n$y - 1 = 1(x - 1) \\Rightarrow x - y = 0$",
+  "has_figure": false
+ },
+ {
+  "number": 111,
+  "stem": "$P \\equiv y^2 + 2y - x + 6 = 0$ a parabola. $S = 0$ is another parabola such that the axes of $S = 0$ and $P = 0$ are same and the distance between their foci is $\\frac{5}{4}$. If the foci of these parabolas are on either side of the vertex of $S = 0$ and the vertex of $S = 0$ is on directrix of $P = 0$, then the length of latus rectum of $S = 0$ is",
+  "options": [
+   "$1$",
+   "$3$",
+   "$\\frac{18}{4}$",
+   "$4$"
+  ],
+  "answer": "B",
+  "solution": "$y^2 + 2y - x + 6 = 0$\n\n$\\Rightarrow (y + 1)^2 = x - 5$\n\nVertex of P: $(5, -1)$\n\n$4a = 1, \\quad a = \\frac{1}{4}$\n\nFocus of P: $F_1 = \\left(5 + \\frac{1}{4}, -1\\right) = \\left(\\frac{21}{4}, -1\\right)$\n\nDirectrix of P: $x = 5 - \\frac{1}{4} = \\frac{19}{4}$\n\nThe vertex of S lies on the directrix of P.\n\nSo, $V_2 = \\left(\\frac{19}{4}, -1\\right)$\n\nSince both parabolas have the same axis, the axis is $y = -1$\n\nNow, the distance between the two foci is $\\frac{5}{4}$\n\nAlso the foci lie on opposite sides of the vertex of S.\n\nFocus of P is at $\\frac{21}{4}$\n\nLet focus of S be at $(x, -1)$.\n\nSince, $V_2 = \\frac{19}{4} \\Rightarrow \\frac{21}{4} - x = \\frac{5}{4} \\Rightarrow x = 4$\n\nThus, $F_2 = (4, -1)$\n\nDistance between the vertex and focus of S:\n\n$a = \\frac{19}{4} - 4 = \\frac{3}{4}$\n\nLength of latus rectum $= 4a = 4 \\times \\frac{3}{4} = 3$",
+  "has_figure": false
+ },
+ {
+  "number": 112,
+  "stem": "If the length of minor axis of an ellipse is $\\frac{1}{3}$ times the sum of the distances of any point on the ellipse from its foci, then eccentricity of the ellipse is",
+  "options": [
+   "$\\frac{1}{\\sqrt{2}}$",
+   "$\\frac{2\\sqrt{2}}{3}$",
+   "$\\frac{\\sqrt{2}}{\\sqrt{3}}$",
+   "$\\frac{2\\sqrt{2}}{5}$"
+  ],
+  "answer": "B",
+  "solution": "Length of minor axis of ellipse $= 2b$\n\nAlso, the sum of the distances of any point from the foci is equal to the length of the major axis $= 2a$\n\nSo, $2b = \\frac{1}{3}(2a) \\Rightarrow \\frac{b}{a} = \\frac{1}{3}$",
+  "has_figure": false
+ }
+]

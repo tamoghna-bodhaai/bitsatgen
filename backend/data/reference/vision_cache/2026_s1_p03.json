@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$A=\\delta=e$\n$\\delta=i+e-A\\Rightarrow\\delta=i\\quad(\\because e=A)$\nHere angle of deviation is minimum. $(\\because i=e)$\n$\\therefore\\ \\mu=\\frac{\\sin\\left(\\frac{60^\\circ+60^\\circ}{2}\\right)}{\\sin\\frac{60^\\circ}{2}}=1.73$",
+  "has_figure": false
+ },
+ {
+  "number": 13,
+  "stem": "Two parallel plate capacitors X and Y have the same area of plates and same separation between plates. X has air and Y with dielectric constant $2$ between its plates. They are connected in series to a battery of $12\\,\\mathrm{V}$. The ratio of electrostatic energy stored in X and Y is",
+  "options": [
+   "$4:1$",
+   "$1:4$",
+   "$2:1$",
+   "$1:2$"
+  ],
+  "answer": "C",
+  "solution": "[Circuit diagram showing capacitors with air and $k=2$, connected to a $12\\,\\mathrm{V}$ battery]\n$A=\\text{Same }d=\\text{Same }Q=\\text{Same in series}$\n$C_x=\\frac{\\varepsilon_0 A}{d},\\quad C_y=\\frac{2\\varepsilon_0 A}{d}$\n$U_x=\\frac{Q^2}{2C_x},\\quad U_y=\\frac{Q^2}{2C_y}$\n$\\therefore\\ \\frac{U_x}{U_y}=\\frac{C_y}{C_x}=\\frac{2C_x}{C_x}=\\frac{2}{1}$",
+  "has_figure": true
+ },
+ {
+  "number": 14,
+  "stem": "Two vibrating strings of the same material but lengths $L$ and $2L$ have radii $2r$ and $r$ respectively. They are stretched under the same tension. Both the strings vibrate in their fundamental modes, the one of length $L$ with frequency $f_1$ and the other with frequency $f_2$. The ratio $\\frac{f_1}{f_2}$ is given by :-",
+  "options": [
+   "$2$",
+   "$4$",
+   "$8$",
+   "$1$"
+  ],
+  "answer": "D",
+  "solution": "$\\frac{f_1}{f_2}=\\frac{v_1}{v_2}\\times\\frac{L_2}{L_1}=\\sqrt{\\frac{T_1}{\\mu_1}\\frac{\\mu_2}{T_2}}\\times\\frac{L_2}{L_1}$\nMaterial is same\n$\\Rightarrow m_1=\\rho\\,\\text{volume}=\\rho\\times A_1L_1=\\rho\\pi r_1^2L_1$\n$\\frac{f_1}{f_2}=\\sqrt{\\frac{m_2}{L_2}\\frac{L_1^2}{m_1}\\frac{L_2^2}{L_1^2}}=\\sqrt{\\frac{m_2L_2}{m_1L_1}}=\\sqrt{\\frac{r_2^2L_2}{r_1^2L_1}\\times\\frac{L_2^2}{L_1^2}}$\n$=\\frac{r_2L_2}{r_1L_1}=\\frac{r(2L)}{(2r)(L)}=1$",
+  "has_figure": false
+ },
+ {
+  "number": 15,
+  "stem": "Some liquid is filled in a cylindrical vessel of radius $R$. Let $F_1$ be the force applied by the liquid on the bottom c[...] the cylinder. Now the same liquid is poured into a vessel of uniform square cross-section of side $R$. Let $F_2$ be the force applied by the liquid on the bottom of this new ves[...]sel. (Neglect atmosphere pressure) Then",
+  "options": [
+   "$F_1=\\pi F_2$",
+   "$F_1=\\frac{F_2}{\\pi}$",
+   "$F_1=\\sqrt{\\pi}F_2$",
+   "$F_1=F_2$"
+  ],
+  "answer": "D",
+  "solution": "$(d)\\quad \\pi R^2h_1=\\pi R^2h_2$\n$\\therefore\\ \\pi h_1=h_2$\n$\\frac{F_1}{F_2}=\\frac{\\rho gh_1\\times\\pi R^2}{\\rho gh_2\\times R^2}$\n$=\\frac{\\pi h_1}{h_2}=1$\n[Diagram of liquid in two vessels, with heights $h_1$ and $h_2$]",
+  "has_figure": false
+ },
+ {
+  "number": 16,
+  "stem": "The displacement-time graphs for two sound waves A and B are shown in the figure, then the ratio of their intensities $I_A/I_B$ is equal to :-",
+  "options": [
+   "$1:4$",
+   "$1:16$",
+   "$1:2$",
+   "$1:1$"
+  ],
+  "answer": "D",
+  "solution": "Intensity $\\propto a^2\\omega^2$. Here $\\frac{a_A}{a_B}=\\frac{2}{1}$ and $\\frac{\\omega_A}{\\omega_B}=\\frac{1}{2}$\n$\\Rightarrow\\ \\frac{I_A}{I_B}=\\left(\\frac{2}{1}\\right)^2\\times\\left(\\frac{1}{2}\\right)^2=\\frac{1}{1}$",
+  "has_figure": true
+ }
+]

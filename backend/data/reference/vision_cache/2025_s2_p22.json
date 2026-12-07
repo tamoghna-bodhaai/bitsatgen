@@ -1,0 +1,70 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$V=\\pi r^2h=\\pi\\left(a^2-\\frac{1}{4}h^2\\right)h=\\pi\\left(a^2h-\\frac{1}{4}h^3\\right)$\n\n$\\Rightarrow\\frac{dV}{dh}=\\pi\\left(a^2-\\frac{3}{4}h^2\\right)=0$ (for maximum or minimum).\n\nThis gives $h=(2/\\sqrt{3})a$ for which\n\n$d^2V/dh^2=-6h/4<0$.\n\nHence, $V$ is maximum when $h=2a/\\sqrt{3}$.",
+  "has_figure": false
+ },
+ {
+  "number": 123,
+  "stem": "If $\\vec{a}=\\hat{i}+2\\hat{j}+3\\hat{k}$, $\\vec{b}=2\\hat{i}+3\\hat{j}+\\hat{k}$, $\\vec{c}=3\\hat{i}+\\hat{j}+2\\hat{k}$ and $\\alpha\\vec{a}+\\beta\\vec{b}+\\gamma\\vec{c}=-3(\\hat{i}-\\hat{k})$, then the ordered triplet $(\\alpha,\\beta,\\gamma)$ is",
+  "options": [
+   "$(2,-1,-1)$",
+   "$(-2,1,1)$",
+   "$(-2,-1,1)$",
+   "$(2,1,-1)$"
+  ],
+  "answer": "A",
+  "solution": "Equating the components in\n\n$\\alpha(\\hat{i}+2\\hat{j}+3\\hat{k})+\\beta(2\\hat{i}+3\\hat{j}+\\hat{k})+\\gamma(3\\hat{i}+\\hat{j}+2\\hat{k})=-3(\\hat{i}-\\hat{k})$, we have\n\n$\\alpha+2\\beta+3\\gamma=-3$ (i)\n\n$2\\alpha+3\\beta+\\gamma=0$ (ii)\n\n$3\\alpha+\\beta+2\\gamma=3$ (iii)\n\nSolving the equations (i), (ii), & (iii), we get\n\n$\\alpha=2,\\beta=-1,\\gamma=-1$.",
+  "has_figure": false
+ },
+ {
+  "number": 124,
+  "stem": "The plane $x+3y+13=0$ passes through the line of intersection of the planes $2x-8y+4z=p$ and $3x-5y+4z+10=0$. If the plane is perpendicular to the plane $3x-y-2z-4=0$, then the value of $p$ is equal to",
+  "options": [
+   "$2$",
+   "$5$",
+   "$9$",
+   "$3$"
+  ],
+  "answer": "D",
+  "solution": "The required plane is\n\n$(2+3\\lambda)x+(-8-5\\lambda)y+(4+4\\lambda)z+p-10\\lambda=0$\n\nCompare the coefficients with the plan We get, $4+4\\lambda=0\\Rightarrow\\lambda=-1$\n\n$x+3y+0z+13=0$\n\nThen we get $p=3$.",
+  "has_figure": false
+ },
+ {
+  "number": 125,
+  "stem": "If $A$ and $B$ are two independent events and $P(C)=[...]$ then A, B, C are :",
+  "options": [
+   "independent",
+   "dependent",
+   "not pairwise independent",
+   "none of the above"
+  ],
+  "answer": "A",
+  "solution": "Since, A and B are independent events.\n\n$\\therefore P(A\\cap B)=P(A)P(B)$\n\nFurther since, $A\\cap C$,\n\n$B\\cap C$, $A\\cap B\\cap C$ are subsets of C, we have, $P(A\\cap C)\\leq P(C)=0$\n\n$P(B\\cap C)\\leq P(C)=0$\n\n$and\\ P(A\\cap B\\cap C)\\leq P(C)=0$\n\n$\\Rightarrow P(A\\cap C)=0=P(A)P(C)$\n\n$P(B\\cap C)=0=P(B)P(C)$\n\n$P(A\\cap B\\cap C)=0=P(A)P(B)P(C)$\n\nClearly A, B, C are pairwise independent as well as mutually independent. Thus, A, B, C are independent events.",
+  "has_figure": false
+ },
+ {
+  "number": 126,
+  "stem": "A circle touches both the $y$-axis and the line $x+y=0$. Then the locus of its center is",
+  "options": [
+   "$y=\\sqrt{2}x$",
+   "$x=\\sqrt{2}y$",
+   "$y^2-x^2=2xy$",
+   "$x^2-y^2=2xy$"
+  ],
+  "answer": "D",
+  "solution": "Let $(h,k)$ is centre of circle\n\n$\\left|\\frac{h-k}{\\sqrt{2}}\\right|=|h|,\\ k^2-h^2+2hk=0$",
+  "has_figure": true
+ },
+ {
+  "number": 127,
+  "stem": "Let A and B be two events such that $P(B\\mid A)=\\frac{2}{5}$,",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

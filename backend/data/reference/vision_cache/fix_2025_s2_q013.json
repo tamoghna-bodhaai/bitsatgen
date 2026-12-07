@@ -1,0 +1,12 @@
+{
+ "stem": "The length of a rubber cord is $l_1$ meter when tension is $4\\ \\mathrm{N}$ and $l_2$ meter when tension is $6\\ \\mathrm{N}$ respectively. The length when tension is $9\\ \\mathrm{N}$ is",
+ "options": [
+  "$(6l_2-1.5l_1)\\ \\mathrm{m}$",
+  "$(3l_2-2l_1)\\ \\mathrm{m}$",
+  "$(2.5l_1-3.5l_2)\\ \\mathrm{m}$",
+  "$(2.5l_2-1.5l_1)\\ \\mathrm{m}$"
+ ],
+ "solution": "Let $L$ be the original length of the rubber cord and $K$ be the force constant of rubber cord. Final length = initial length + elongation $L'=L+\\frac{F}{K}$ For tension $4\\,\\mathrm{N}$ $\\ell_1=L+\\frac{4}{K}$ For tension $6\\,\\mathrm{N}$ $\\ell_2=L+\\frac{6}{K}$ Solving (i) and (ii) we get $L=3\\ell_1-2\\ell_2$ and $K=\\frac{2}{\\ell_2-\\ell_1}$ when tension is $9\\,\\mathrm{N}$, then $length=L+\\frac{9}{K}=2.5\\ell_2-1.5\\ell_1$",
+ "figure_description": null,
+ "complete": true
+}

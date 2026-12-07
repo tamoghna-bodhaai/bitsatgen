@@ -1,0 +1,12 @@
+{
+ "stem": "In three dimensional space the path of a point whose distance from the $x$-axis is 3 times its distance from the $yz$-plane is:",
+ "options": [
+  "$y^2+z^2=9x^2$",
+  "$x^2+y^2=3z^2$",
+  "$x^2+z^2=3y^2$",
+  "$y^2-z^2=9x^2$"
+ ],
+ "solution": "Let P $(x_1,y_1,z_1)$ be the point. Then distance of P from x-axis $=\\sqrt{y_1^2+z_1^2}$ Given plane is $x=0$ (yz-plane) Distance of P $(x_1,y_1,z_1)$ from yz-plane is $\\frac{x_1}{\\sqrt{1}}$ From the given condition, distance of P from x-axis = 3 × distance of P from yz-plane $\\sqrt{y_1^2+z_1^2}=3x_1$ Squaring, $y_1^2+z_1^2=9x_1^2$ Thus, path of P $(x_1,y_1,z_1)$ is got by putting x, y, z in place of $x_1,y_1,z_1$ as $y^2+z^2=9x^2$",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,95 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "43",
+   "49",
+   "59",
+   "71"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 81,
+  "stem": "Statements:\nSome paints are brushes.\nNo brush is a canvas.\nConclusions:\nI. No paint is a canvas.\nII. All brushes can be paints is a possibility.",
+  "options": [
+   "Only conclusion I follows (Keval nishkarsh I sahi hai)",
+   "Only conclusion II follows (Keval nishkarsh II sahi hai)",
+   "Either conclusion I or II follows (Ya to nishkarsh I ya II sahi hai)",
+   "Neither conclusion I nor II follows (Na to nishkarsh I aur na hi II sahi hai)",
+   "Both conclusions I and II follow (Dono nishkarsh I aur II sahi hain)"
+  ],
+  "answer": "D",
+  "solution": "Venn diagram labels: Paint, Brush, Canvas.",
+  "has_figure": true
+ },
+ {
+  "number": 82,
+  "stem": "Statements:\nSome jars are bowls.\nSome spoons are jars.\nConclusions:\nI. No bowl is a spoon.\nII. Some jars are definitely not bowls.",
+  "options": [
+   "Only conclusion I follows (Keval nishkarsh I sahi hai)",
+   "Only conclusion II follows (Keval nishkarsh II sahi hai)",
+   "Either conclusion I or II follows (Ya to nishkarsh I ya II sahi hai)",
+   "Neither conclusion I nor II follows (Na to nishkarsh I aur na hi II sahi hai)",
+   "Both conclusions I and II follow (Dono nishkarsh I aur II sahi hain)"
+  ],
+  "answer": "B",
+  "solution": "Venn diagram labels: Spoon, Jar, Bowl.",
+  "has_figure": true
+ },
+ {
+  "number": 83,
+  "stem": "Select the missing number from the given responses.\n\\(\\begin{array}{c|c|c} & 8 & \\\\ \\hline 6 & 54 & 7 \\\\ \\hline & 4 & \\end{array}\\quad\\begin{array}{c|c|c} & 12 & \\\\ \\hline 8 & 51 & 4 \\\\ \\hline & 7 & \\end{array}\\quad\\begin{array}{c|c|c} & 14 & \\\\ \\hline 9 & ? & 5 \\\\ \\hline & 9 & \\end{array}\\)",
+  "options": [
+   "53",
+   "71",
+   "76",
+   "68"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 84,
+  "stem": "From the given alternative words, select the word which cannot be formed using the letters of the given word:\nGiven : IMPASSIONABLE",
+  "options": [
+   "IMPASSABLE",
+   "IMPOSSIBLE",
+   "IMPASSIVE",
+   "IM PASSION"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 85,
+  "stem": "Three of the following four words are alike in a certain way and one is different. Find the odd one out.",
+  "options": [
+   "Hexagon",
+   "Ellipse",
+   "Parallelogram",
+   "Rhombus"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 86,
+  "stem": "\\(xxyzyy : ccbabb :: xyyzyz :\\)",
+  "options": [
+   "abbacc",
+   "bbacca",
+   "abbcca",
+   "cbbaab"
+  ],
+  "answer": "D",
+  "solution": "\\(x\\to c,\\ x\\to c,\\ y\\to b,\\ z\\to a,\\ y\\to b,\\ y\\to b\\)\nPairs of opposite letters\nTherefore,",
+  "has_figure": false
+ }
+]

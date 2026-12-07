@@ -1,0 +1,12 @@
+{
+ "stem": "The relation $R$ defined on the set of natural numbers as $R = $\\{(a,b):a$ differs from $b$ by $3\\%$ is given",
+ "options": [
+  "$\\{(1,4),(2,5),(3,6),\\ldots\\}$",
+  "$\\{(4,1),(5,2),(6,3),\\ldots\\}$",
+  "$\\{(1,3),(2,6),(3,9),\\ldots\\}$",
+  "None of these"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": true
+}

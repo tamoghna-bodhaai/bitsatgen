@@ -1,0 +1,12 @@
+{
+ "stem": "The area of the region (in sq. units), in the first quadrant bounded by the parabola $y=9x^2$ and the lines $x=0$, $y=1$ and $y=4$, is",
+ "options": [
+  "$7/9$",
+  "$14/3$",
+  "$14/9$",
+  "$7/3$"
+ ],
+ "solution": "Area $=\\int_1^4\\frac{\\sqrt{y}}{3}\\,dy=\\frac{14}{9}$",
+ "figure_description": "The coordinate axes meet at the origin O, with the x-axis horizontal and the y-axis vertical. An upward-opening parabola $y=9x^2$ starts at O and curves to the right. Two horizontal lines, labeled $y=1$ and $y=4$, extend rightward from the y-axis to the parabola. The region between those lines, the y-axis, and the parabola is shaded.",
+ "complete": true
+}

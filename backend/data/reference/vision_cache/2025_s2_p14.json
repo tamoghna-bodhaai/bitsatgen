@@ -1,0 +1,88 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "triangle with shaded top and bottom points; letter A",
+   "triangle with shaded left and upper-right points; letter Z",
+   "triangle with shaded upper-left and lower-right points; letter I",
+   "triangle with shaded top and bottom points; letter V"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 73,
+  "stem": "Choose the figure that completes the pattern in the question figure.",
+  "options": [
+   "figure showing a vertical capsule with small curved marks at top and bottom, and an angular shape in the center",
+   "figure showing a vertical capsule with small curved marks at top and bottom, and an angular shape in the center",
+   "figure showing a vertical capsule with circular marks at top and bottom, and an angular shape in the center",
+   "figure showing a vertical capsule with circular marks at top and bottom, and an angular shape in the center"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 74,
+  "stem": "Figure:",
+  "options": [
+   "rectangular figure with a horizontal divider and diagonals",
+   "rectangular figure with a vertical divider, diagonal and horizontal segment",
+   "rectangular figure with vertical dividers and a diagonal",
+   "rectangular figure with vertical dividers and a diagonal"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 75,
+  "stem": "Identify the figure which will complete the pattern in the question figure.",
+  "options": [
+   "interlaced curved-line pattern in a square",
+   "interlaced curved-line pattern in a square",
+   "interlaced curved-line pattern in a square",
+   "interlaced curved-line pattern in a square"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 76,
+  "stem": "Find the missing number in the following table: $\\begin{array}{ccc}7&3&10\\\\3&4&7\\\\2&7&?\\\\42&84&140\\end{array}$",
+  "options": [
+   "2",
+   "17",
+   "9",
+   "34"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 77,
+  "stem": "Statement:\nSome dreams are nights\nSome nights are days\nConclusion:\n(I) All days are either nights or dreams\n(II) Some days are nights\n(A) If only conclusion I follows.\n(B) If only conclusion II follows.\n(C) If either conclusion I or conclusion II follows.\n(D) If neither conclusion I nor conclusion II follows.",
+  "options": [
+   "If only conclusion I follows.",
+   "If only conclusion II follows.",
+   "If either conclusion I or conclusion II follows.",
+   "If neither conclusion I nor conclusion II follows."
+  ],
+  "answer": "B",
+  "solution": "Conclusions:-\n(I) All days are either nights or dreams ×\n(II) Some days are nights ✓",
+  "has_figure": true
+ },
+ {
+  "number": 78,
+  "stem": "Statement:\nAll mangoes are grapes.\n[...]",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

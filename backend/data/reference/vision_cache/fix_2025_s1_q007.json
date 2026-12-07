@@ -1,0 +1,12 @@
+{
+ "stem": "A particle moves under the effect of a force $F = Cx$ from $x = 0$ to $x = x_1$. The work done in the process is [...]",
+ "options": [
+  "$Cx_1^2$",
+  "$\\frac{1}{2}Cx_1^2$",
+  "$Cx_1$",
+  "Zero"
+ ],
+ "solution": "",
+ "figure_description": null,
+ "complete": false
+}

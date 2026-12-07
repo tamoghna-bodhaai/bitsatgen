@@ -1,0 +1,12 @@
+{
+ "stem": "$t_{1/4}$ can be taken as the time taken for the concentration of a reactant to drop to $\\frac{3}{4}$ of its initial value. If the rate constant for a first order reaction is $K$, $t_{1/4}$ can be written as -",
+ "options": [
+  "$0.29/K$",
+  "$0.10/K$",
+  "$0.75/K$",
+  "$0.69/K$"
+ ],
+ "solution": "$t_{1/4}=\\frac{2.303}{k}\\log\\frac{1}{1-\\frac{1}{4}}=0.29/K$",
+ "figure_description": null,
+ "complete": true
+}

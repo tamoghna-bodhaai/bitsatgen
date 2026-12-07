@@ -1,0 +1,67 @@
+[
+ {
+  "number": 102,
+  "stem": "The area bounded by curves $(x-1)^2+y^2=1$ and $x^2+y^2=1$ is",
+  "options": [
+   "$(\\frac{2\\pi}{3}-\\frac{\\sqrt{3}}{2})$",
+   "$\\frac{2\\pi}{3}$",
+   "$\\frac{\\sqrt{3}}{2}$",
+   "$\\frac{2\\pi}{3}+\\frac{\\sqrt{3}}{2}$"
+  ],
+  "answer": "A",
+  "solution": "Given circles are $x^2+y^2=1$ ...(i)\nand $(x-1)^2+y^2=1$ ...(ii)\nCentre of (i) is $O(0,0)$ and radius = 1\n\nBoth these circles are symmetrical about x-axis. Solving (i) and\n(ii), we get, $-2x+1=0\\Rightarrow x=\\frac{1}{2}$ then $y^2=1-(\\frac{1}{2})^2=\\frac{3}{4}\\Rightarrow y=\\frac{\\sqrt{3}}{2}$\n\n$\\Rightarrow$ The points of intersection are $P(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$ and $Q(\\frac{1}{2},-\\frac{\\sqrt{3}}{2})$\n\nIt is clear from the figure that the shaded portion in region whose area is required.\n\n$\\Rightarrow$ Required area = area $OQAPO=2\\times$ area of the region $OLAP=2\\times$(area of the region $OLPO+$ area of $LAPL$)\n\n$=2[\\int_0^{1/2}\\sqrt{1-(x-1)^2}\\,dx+\\int_{1/2}^1\\sqrt{1-x^2}\\,dx]$\n\n$=2[\\frac{(x-1)\\sqrt{1-(x-1)^2}}{2}+\\frac{1}{2}\\sin^{-1}(x-1)]_0^{1/2}$\n\n$+2[\\frac{x\\sqrt{1-x^2}}{2}+\\frac{1}{2}\\sin^{-1}x]_{1/2}^{1}$\n\n$=-\\frac{1}{2}\\cdot\\frac{\\sqrt{3}}{2}+\\sin^{-1}(-\\frac{1}{2})-\\sin^{-1}(-1)+0$\n\n$+\\sin^{-1}(1)-(\\frac{1}{2}\\cdot\\frac{\\sqrt{3}}{2}+\\sin^{-1}(\\frac{1}{2}))$\n\n$=(\\frac{2\\pi}{3}-\\frac{\\sqrt{3}}{2})$ sq.units.",
+  "has_figure": true
+ },
+ {
+  "number": 103,
+  "stem": "The solution of the differential equation $\\frac{dy}{dx}+\\frac{y}{x\\log x}$ : is",
+  "options": [
+   "$y=\\frac{1}{2}\\log x+c(\\log x)^{-1}$",
+   "$y=\\log x+c(\\log x)^{-1}$",
+   "$y=\\frac{1}{2}\\log x+\\frac{c}{(\\log x)^2}$",
+   "$y=\\frac{1}{3}\\log x-c(\\log x)^{-1}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 104,
+  "stem": "The solution of $x\\,dx+y\\,dy=x^2y\\,dy-xy^2\\,dx$ is",
+  "options": [
+   "$x^2-1=c(1+y^2)$",
+   "$x^2+1=c(1-y^2)$",
+   "$x^3-1=c(1+y^3)$",
+   "$x^3+1=c(1-y^3)$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 105,
+  "stem": "For three vectors $\\vec{u},\\vec{v},\\vec{w}$ which of the following expressions is not equal to any of the remaining three?",
+  "options": [
+   "$\\vec{u}\\cdot(\\vec{v}\\times\\vec{w})$",
+   "$(\\vec{v}\\times\\vec{w})\\cdot\\vec{u}$",
+   "$\\vec{v}\\cdot(\\vec{u}\\times\\vec{w})$",
+   "$(\\vec{u}\\times\\vec{v})\\cdot\\vec{u}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 106,
+  "stem": "A line makes the same angle $\\theta$ with each of the x and axes. If the angle $\\beta$, which it makes with the y-axis, i[...] such that $\\sin^2\\beta=3\\sin^2\\theta$, then $\\cos^2\\theta$ equals:",
+  "options": [
+   "$\\frac{2}{5}$",
+   "$\\frac{1}{5}$",
+   "$\\frac{3}{5}$",
+   "$\\frac{2}{3}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ }
+]

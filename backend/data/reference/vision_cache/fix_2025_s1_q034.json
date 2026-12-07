@@ -1,0 +1,12 @@
+{
+ "stem": "Which of the following is NOT a correct method of the preparation of benzylamine from cyanobenzene?",
+ "options": [
+  "$\\mathrm{H_2/Ni}$",
+  "(i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_3O^+}$ (iii) $\\mathrm{NaBH_4}$",
+  "(i) $\\mathrm{SnCl_2 + HCl\\ (gas)}$",
+  "(i) $\\mathrm{HCl/H_2O}$"
+ ],
+ "solution": "",
+ "figure_description": "A reaction scheme starts with a benzene ring bearing a CN group at the top. Four routes branch from it. The top route, labelled H₂/Ni, leads to a benzene ring bearing CH₂NH₂ at the top. The next route, labelled (i) LiAlH₄ and (ii) H₃O⁺, also leads to a ring bearing CH₂NH₂. The third route, labelled (i) SnCl₂ + HCl, leads to a ring bearing CH=NH; a rightward arrow labelled (ii) NaBH₄ leads from this intermediate to a ring bearing CH₂NH₂. The bottom route, labelled (i) HCl/H₂O, leads to a ring bearing COOH; a rightward arrow labelled NaBH₄ leads from this intermediate to a ring bearing CH₂OH.",
+ "complete": true
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$C>B>A>D>E$",
+   "$E>D>A>B>C$",
+   "$A>D>E>B>C$",
+   "$D>A>E>C>B$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": "55",
+  "stem": "The molar conductivity for electrolytes A and B are plotted against $C^{1/2}$ as shown below. Electrolytes A and B respectively are:",
+  "options": [
+   "Weak electrolyte weak electrolyte",
+   "Strong electrolyte strong electrolyte",
+   "Weak electrolyte strong electrolyte",
+   "Strong electrolyte weak electrolyte"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": "56",
+  "stem": "Electronic configuration of four elements A, B, C and D are given below : (A) $1\\,s^2\\,2\\,s^2\\,2\\,p^3$ (B) $1\\,s^2\\,2\\,s^2\\,2\\,p^4$ (C) $1\\,s^2\\,2\\,s^2\\,2\\,p^5$ (D) $1\\,s^2\\,2\\,s^2\\,2\\,p^2$ Which of the following is the correct order of increasing electronegativity (Pauling's scale)?",
+  "options": [
+   "$A<D<B<C$",
+   "$A<C<B<D$",
+   "$A<B<C<D$",
+   "$D<A<B<C$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": "57",
+  "stem": "Identify [A], [B], and [C], respectively in the following reaction sequence :",
+  "options": [
+   "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5Cl}$; [C] $\\mathrm{C_6H_5I}$",
+   "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5Cl}$; [C] $\\mathrm{C_6H_6}$",
+   "[A] $\\mathrm{C_6H_5NH_2}$; [B] $\\mathrm{C_6H_5I}$; [C] $\\mathrm{C_6H_5{-}C_6H_5}$",
+   "[A] $\\mathrm{C_6H_5NO_2}$; [B] $\\mathrm{C_6H_5I}$; [C] $\\mathrm{C_6H_5{-}C_6H_5}$"
+  ],
+  "answer": "C",
+  "solution": "$\\mathrm{C_6H_5NH_2}\\xrightarrow[273{-}278\\,K]{\\mathrm{NaNO_2,HCl}}\\mathrm{C_6H_5N_2Cl}\\xrightarrow{\\mathrm{KI}}\\mathrm{C_6H_5I}\\xrightarrow[\\text{Dry ether}]{2\\,\\mathrm{Na}}\\mathrm{C_6H_5{-}C_6H_5}$",
+  "has_figure": true
+ },
+ {
+  "number": "58",
+  "stem": "An antiseptic dettol is a mixture of two compounds 'A' and 'B' where A has 6 'pi' electrons and B has 2 'pi' electrons. What is 'B'?",
+  "options": [
+   "Bithionol",
+   "Terpineol",
+   "Chloroxylenol",
+   "Chloramphenicol"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ }
+]

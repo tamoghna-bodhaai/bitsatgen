@@ -1,0 +1,12 @@
+{
+ "stem": "Two adjacent sides of a parallelogram $ABCD$ are $x-y+1=0$ and $3x-y=9$. If one of its diagonals $7x-5y+3=0$, then the equation of the other diagonal is",
+ "options": [
+  "$x-3y+13=0$",
+  "$5x+7y=13$",
+  "$x+y-2=0$",
+  "$x+3y=4$"
+ ],
+ "solution": "Two adjacent sides of a parallelogram $ABCD$ are given by the equations: $x-y+1=0\\Rightarrow y=x+1$ .....(i) $3x-y=9$ ...(ii) Substitute the value of $y$ from the first equation into the second: $3x-(x+1)=9\\Rightarrow 2x=10\\Rightarrow x=5$. So, $y=5+1=6$. Thus, the sides intersect at point $A(5,6)$. Given the equation of one diagonal is: $7x-5y+3=0$ Substitute $A(5,6)$ into this equation: $\\Rightarrow 7(5)-5(6)+3=35-30+3=8\\ne0$ Thus, the given diagonal does not pass through point $A$. It intersects the other two vertices $B$ and $D$. From the given diagonal equation, find points $B$ and $D$ as $(1,2)$ and $(6,9)$ respectively. Let $M$ be the midpoint of diagonal $BD$: $M=\\left(\\frac{1+6}{2},\\frac{2+9}{2}\\right)=\\left(\\frac{7}{2},\\frac{11}{2}\\right)$ Since the diagonal $AC$ passes through $A(5,6)$ and midpoint $M\\left(\\frac{7}{2},\\frac{11}{2}\\right)$, its slope is: $m=\\frac{\\frac{11}{2}-6}{\\frac{7}{2}-5}=\\frac{1}{3}$. Thus, equation of diagonal $AC$ passes through $A(5,6)$ and slope $m=\\frac{1}{3}$: $y-6=\\frac{1}{3}(x-5)\\Rightarrow x-3y+13=0$",
+ "figure_description": null,
+ "complete": true
+}

@@ -1,0 +1,49 @@
+[
+ {
+  "number": null,
+  "stem": "Dettol is mixture of chloroxylenol (Compound A), which has $6\\pi e^{-}$, and terpineol (Compound B), which has $2\\pi e^{-}$. Hence compound ‘B’ is Terpineol.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 59,
+  "stem": "When sec-butylcyclohexane reacts with bromine in the presence of sunlight, the major product is:",
+  "options": [
+   "Structure: cyclohexane attached to a carbon bearing Br, a methyl group, and an ethyl group.",
+   "Structure: cyclohexane with adjacent sec-butyl and Br substituents.",
+   "Structure: cyclohexane attached to a carbon bearing a methyl group and a carbon bearing Br and a methyl group.",
+   "Structure: cyclohexane attached to a carbon bearing Br, a methyl group, and an ethyl group."
+  ],
+  "answer": "D",
+  "solution": "Formation of more stable free radical intermediate",
+  "has_figure": true
+ },
+ {
+  "number": 60,
+  "stem": "The one giving maximum number of isomeric alkenes on dehydrohalogenation reaction is (excluding rearrangement)",
+  "options": [
+   "1-Bromo-2-methylbutane",
+   "2-Bromopropane",
+   "2-Bromopentane",
+   "2-Bromo-3,3-dimethylpentane"
+  ],
+  "answer": "C",
+  "solution": "$\\mathrm{CH_3-CH_2-CH(CH_3)-CH_2-Br}\\rightarrow$ one alkene. $\\mathrm{CH_3-CH(Br)-CH_3}\\rightarrow\\mathrm{CH_3CH=CH_2}$ (1). $\\mathrm{CH_3-CH_2-CH_2-CH(Br)-CH_3}\\rightarrow$ two positional alkenes, one with cis and trans forms (3). For 2-bromo-3,3-dimethylpentane, the products shown include $\\mathrm{C-C-C-C=C}$ and $\\mathrm{C-C-C=C-C}$; the figure also shows elimination with rearrangement excluded.",
+  "has_figure": true
+ },
+ {
+  "number": 61,
+  "stem": "Walking through the forest, the chirping of birds soothe[...] her nerves.",
+  "options": [
+   "As she walked through the forest,",
+   "Walking through the forest, hearing the chirping of birds soothing her nerves.",
+   "The chirping of birds, while walking through the forest, soothed her nerves.",
+   "No improvement"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ }
+]

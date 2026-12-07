@@ -1,0 +1,104 @@
+{
+ "labels": [
+  {
+   "i": 230,
+   "topic": "Integrals"
+  },
+  {
+   "i": 231,
+   "topic": "Area under curves"
+  },
+  {
+   "i": 232,
+   "topic": "Differential equations"
+  },
+  {
+   "i": 233,
+   "topic": "Differential equations"
+  },
+  {
+   "i": 234,
+   "topic": "Vector algebra"
+  },
+  {
+   "i": 235,
+   "topic": "Three-dimensional geometry"
+  },
+  {
+   "i": 236,
+   "topic": "Trigonometry"
+  },
+  {
+   "i": 237,
+   "topic": "Sets, relations and functions"
+  },
+  {
+   "i": 238,
+   "topic": "Sets, relations and functions"
+  },
+  {
+   "i": 239,
+   "topic": "Trigonometry"
+  },
+  {
+   "i": 240,
+   "topic": "Quadratic equations and inequalities"
+  },
+  {
+   "i": 241,
+   "topic": "Quadratic equations and inequalities"
+  },
+  {
+   "i": 242,
+   "topic": "Permutations and combinations"
+  },
+  {
+   "i": 243,
+   "topic": "Straight lines and pair of lines"
+  },
+  {
+   "i": 244,
+   "topic": "Straight lines and pair of lines"
+  },
+  {
+   "i": 245,
+   "topic": "Conic sections"
+  },
+  {
+   "i": 246,
+   "topic": "Three-dimensional geometry"
+  },
+  {
+   "i": 247,
+   "topic": "Probability"
+  },
+  {
+   "i": 248,
+   "topic": "Statistics"
+  },
+  {
+   "i": 249,
+   "topic": "Inverse trigonometric functions"
+  },
+  {
+   "i": 250,
+   "topic": "Matrices and determinants"
+  },
+  {
+   "i": 251,
+   "topic": "Application of derivatives"
+  },
+  {
+   "i": 252,
+   "topic": "Vector algebra"
+  },
+  {
+   "i": 253,
+   "topic": "Three-dimensional geometry"
+  },
+  {
+   "i": 254,
+   "topic": "Probability"
+  }
+ ]
+}

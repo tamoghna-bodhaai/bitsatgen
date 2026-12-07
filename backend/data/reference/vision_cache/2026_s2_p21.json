@@ -1,0 +1,75 @@
+[
+ {
+  "number": null,
+  "stem": "$\\Rightarrow 4x^2-16x-65=0$",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 105,
+  "stem": "A straight line passes through a point $A(2,5)$ and makes an angle of $45^\\circ$ with the positive X-axis when measured in the positive direction. If this straight line intersects the line passing through the points $(1,-2)$ and $(3,-4)$ at $B$, then $AB=$",
+  "options": [
+   "$2\\sqrt{2}$",
+   "$5\\sqrt{2}$",
+   "$4\\sqrt{2}$",
+   "$\\sqrt{82}$"
+  ],
+  "answer": "C",
+  "solution": "$L_1: y-5=(\\tan 45^\\circ)(x-2)$\n$x-y=-3$\n$L_2=\\frac{y+2}{x-1}=\\frac{-4+2}{2}=-1$\n$x+y=-1;\\ x=-2,\\ y=1$\n$B(-2,1);\\ AB=\\sqrt{[2-(-2)]^2+(5-1)^2}$\n$AB=4\\sqrt{2}$",
+  "has_figure": false
+ },
+ {
+  "number": 106,
+  "stem": "The variance of the following continuous frequency distribution is\nClass interval | 0-10 | 10-20 | 20-30\nFrequency | 3 | 4 | 3",
+  "options": [
+   "15",
+   "30",
+   "45",
+   "60"
+  ],
+  "answer": "D",
+  "solution": "Class interval | $x_i$ | $f_i$ | $x_i f_i$ | $x_i^2 f_i$\n0-10 | 5 | 3 | 15 | 75\n10-20 | 15 | 4 | 60 | 900\n20-30 | 25 | 3 | 75 | 1875\n$\\sum f_i=10$ |  | 150 | 2850\n$\\mu=\\frac{150}{10}=15$\n$\\sum x_i^2f_i=2850$\n$\\sigma^2=\\frac{\\sum x_i^2f_i}{\\sum f_i}-\\mu^2=285-15^2=60$",
+  "has_figure": false
+ },
+ {
+  "number": 107,
+  "stem": "The standard deviation of the data $2,3,4,5,6,7,10,11,13,19$ is",
+  "options": [
+   "$\\sqrt{13}$",
+   "$\\sqrt{8}$",
+   "5",
+   "8"
+  ],
+  "answer": "C",
+  "solution": "$n=10$\n$\\mu=\\frac{2+3+4+5+6+7+10+11+13+19}{10}=8$\nMean of squares\n$\\frac{\\sum x_i^2}{n}=\\frac{4+9+16+25+36+49+100+121+169+361}{10}=\\frac{890}{10}=89$\n$\\sigma=\\sqrt{\\frac{\\sum x^2}{n}-\\mu^2}$\n$\\sigma=\\sqrt{89-(8)^2}=\\sqrt{25}=5$",
+  "has_figure": false
+ },
+ {
+  "number": 108,
+  "stem": "In three dimensional space the path of a point whose distance from the $x$-axis is 3 times its distance from th[...] $yz$-plane is:",
+  "options": [
+   "$y^2+z^2=9x^2$",
+   "$x^2+y^2=3z^2$",
+   "$x^2+z^2=3y^2$",
+   "$y^2-z^2=9x^2$"
+  ],
+  "answer": "A",
+  "solution": "Let P $(x_1,y_1,z_1)$ be the point.\nThen distance of P from x-axis $=\\sqrt{y_1^2+z_1^2}$\nGiven plane is $x=0$ (yz-plane)\nDistance of P $(x_1,y_1,z_1)$ from yz-plane is $\\frac{x_1}{\\sqrt{1}}$\nFrom the given condition, distance of P from x-axis = 3 × distance of P from yz-plane\n$\\sqrt{y_1^2+z_1^2}=3x_1$ Squaring, $y_1^2+z_1^2=9x_1^2$\nThus, path of P $(x_1,y_1,z_1)$ is got by putting x, y, z in place[...] of $x_1,y_1,z_1$ as $y^2+z^2=9x^2$",
+  "has_figure": false
+ },
+ {
+  "number": 109,
+  "stem": "Which of the following is/are true?\nI. If A is a subset of the universal set U, then its complement A' is also a subset of U.\nII. If $U=\\{1,2,3,\\ldots,10\\}$ and $A=\\{1,3,5,7,9\\}$, then $(A')'=A$.",
+  "options": [
+   "Only I is true",
+   "Only II is true",
+   "Both I and II are true",
+   "None of these"
+  ],
+  "answer": "C",
+  "solution": "If A is a subset of the universal set U, then its complement A' is also a subset of U.",
+  "has_figure": false
+ }
+]

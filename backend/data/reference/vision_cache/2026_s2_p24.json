@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$0^2+(2q)^2+r^2=1$\n$\\Rightarrow 4q^2+r^2=1 \\qquad ...(i)$\n\nRow 2\n\n$p^2+q^2+(-r)^2=1$\n$\\Rightarrow p^2+q^2+r^2=1 \\qquad ...(ii)$\n\nNow dot product of Row 1 and Row 2\n\n$\\Rightarrow 0(p)+(2q)q+r(-r)=0$\n$\\Rightarrow 2q^2-r^2=0 \\qquad ...(iii)$\n\nSubstitute (iii) in (i)\n\n$\\Rightarrow 4q^2+2q^2=1$\n$\\Rightarrow 6q^2=1 \\Rightarrow q^2=\\frac{1}{6}$\n\nThus, $r^2=2(\\frac{1}{6})=\\frac{1}{3}$\n\nand $p^2=1-q^2-r^2=1-\\frac{1}{6}-\\frac{1}{3}=\\frac{1}{2}$\n\nNow $|r|=\\frac{1}{\\sqrt{3}}$ and $2|p||q|$\n\n$=2\\cdot\\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{\\sqrt{6}}=\\frac{2}{\\sqrt{12}}=\\frac{2}{2\\sqrt{3}}=\\frac{1}{\\sqrt{3}}=|r|$\n$\\Rightarrow |r|=2|p||q|$",
+  "has_figure": false
+ },
+ {
+  "number": 118,
+  "stem": "If $A=\\begin{bmatrix}1&7&49\\\\2&16&130\\\\2&18&170\\end{bmatrix}$, then $\\det A=$",
+  "options": [
+   "$2^3$",
+   "$2^4$",
+   "$2^5$",
+   "$2^6$"
+  ],
+  "answer": "B",
+  "solution": "$(b)\\quad\\begin{bmatrix}1&7&49\\\\2&16&130\\\\2&18&170\\end{bmatrix}$\n\n$R_3\\to R_3-R_2\\Rightarrow R_2\\to R_2-2R_1$\n\n$=\\begin{bmatrix}1&7&49\\\\0&2&32\\\\0&2&40\\end{bmatrix}\\Rightarrow 1|A|=80-64=16$",
+  "has_figure": false
+ },
+ {
+  "number": 119,
+  "stem": "If $P(x,y,z)$ is the intersection of the lines $\\vec{r}=(2\\hat{i}-2\\hat{j}+3\\hat{k})+t(\\hat{i}-3\\hat{j}+\\hat{k})$ and $\\vec{r}=(2\\hat{j}-\\hat{k})+s(\\hat{i}-\\hat{j}+3\\hat{k})$, then $x+y+z=$",
+  "options": [
+   "$2$",
+   "$5$",
+   "$3$",
+   "$4$"
+  ],
+  "answer": "D",
+  "solution": "$(2+t,-2-3t,3+t)=(s,2-s,-1+3s)$\n\non solving we get, $t=-1$\n\n$\\therefore\\quad P(x,y,z)=(1,1,2)\\Rightarrow x+y+z=4$",
+  "has_figure": false
+ },
+ {
+  "number": 120,
+  "stem": "In a triangle $ABC$, if $\\overrightarrow{AB}=\\hat{i}-2\\hat{j}+3\\hat{k},\\quad \\overrightarrow{BC}=3\\hat{i}+2\\hat{j}-2\\hat{k}$ then the triangle is",
+  "options": [
+   "obtuse angled triangle",
+   "isosceles triangle",
+   "isosceles right angled triangle",
+   "equilateral triangle"
+  ],
+  "answer": "B",
+  "solution": "$\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CA}=0$\n\n$(\\hat{i}-2\\hat{j}+3\\hat{k})+(3\\hat{i}+2\\hat{j}-2\\hat{k})+\\overrightarrow{CA}=0$\n$\\overrightarrow{CA}=-4\\hat{i}-\\hat{k}$\n$AB^2=14$\n$BC^2=17$\n$CA^2=17$\n$BC=CA$\n$AB^2\\ne BC^2+CA^2$\n$BC^2\\ne AB^2+CA^2$\n$CA^2\\ne AB^2+BC^2$\n\nTriangle is isosceles.",
+  "has_figure": false
+ },
+ {
+  "number": 121,
+  "stem": "$\\vec{a},\\vec{b},\\vec{c}$ are the position vectors of three points A, B, C, respectively. If $\\angle ABC=\\frac{\\pi}{2},\\overrightarrow{AB}=\\hat{i}+4\\hat{j}+(4-\\lambda)\\hat{k},\\overrightarrow{AC}=(\\lambda-1)\\hat{i}+6\\hat{j}+(2-\\lambda)\\hat{k}$, then $\\lambda=$",
+  "options": [
+   "$0$",
+   "$-\\frac{1}{3}$",
+   "$-\\frac{3}{4}$",
+   "$\\frac{2}{3}$"
+  ],
+  "answer": "D",
+  "solution": "Given,\n\n$\\overrightarrow{AB}=\\hat{i}+4\\hat{j}+(4-\\lambda)\\hat{k},\\overrightarrow{AC}$\n$=(\\lambda-1)\\hat{i}+6\\hat{j}+(2-\\lambda)\\hat{k}$\n\nNow, $\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$",
+  "has_figure": false
+ }
+]

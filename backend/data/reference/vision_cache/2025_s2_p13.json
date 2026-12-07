@@ -1,0 +1,65 @@
+[
+ {
+  "number": null,
+  "stem": "other options either imply subtlety (modest, elegant) or lack of color/brightness (dull).",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 68,
+  "stem": "Choose the word opposite in meaning to the word given in capital. WRANGLE",
+  "options": [
+   "Argue",
+   "Fight",
+   "Agree",
+   "Dispute"
+  ],
+  "answer": "C",
+  "solution": "\"Wrangle\" means to argue or quarrel noisily. The opposite of that is \"agree,\" which means to share the same opinion or come to a mutual understanding. The other options are synonyms of \"wrangle.\"",
+  "has_figure": false
+ },
+ {
+  "number": 69,
+  "stem": "In the question given below, the 1st and the last sentences/parts of the passage/sentence are numbered $I$ and 6. The rest of the passage/ sentence is split into four parts and named $P$, $Q$, $R$ and $S$. These four parts are not given in their proper order. Read the passage/ sentence and find out which of the four combinations is correct. Then find the correct answer. Human memory is not a perfect recorder of events. P. Instead, memories are reconstructed, often influenced by our current beliefs and emotions. Q. Studies show that people frequently misremember details of events they've experienced. R. This explains why eyewitness testimonies can sometimes be unreliable. S. Even vivid memories may change subtly each time we recall them. Thus, memory is more malleable and subjective than we usually assume.",
+  "options": [
+   "PSQR",
+   "SPQR",
+   "SQPR",
+   "PQSR"
+  ],
+  "answer": "B",
+  "solution": "S introduces the idea that even vivid memories shift over time. P explains why - memories are reconstructed. Q then supports this with scientific findings. R concludes with the real-world impact of this phenomenon. The sequence builds logically from subtle memory change to explanation, then evidence, then consequence.",
+  "has_figure": false
+ },
+ {
+  "number": 70,
+  "stem": "DIRECTIONS: In the question given below, the 1st and the last sentences/parts of the passage are numbered I and 6. The rest of the passage/sentence is split into four parts and named P, Q, R, and S. These four parts are not given in their proper order. Read the passage/sentence and find out which of the four combinations is correct. Then find the correct answer. 1. Creativity is not a talent reserved for a chosen few, but a skill that can be nurtured with practice and patience. P. This often means allowing oneself to explore new i[...] without the fear of judgment or failure. Q. Like any skill, it flourishes in environments that encourage curiosity, risk-taking, and persistence. R. Over time, these habits strengthen cognitive flexib[...] and deepen original thinking. S. Engaging regularly in creative pursuits, even in s[...] ways, builds confidence and resilience. 6. Therefore, cultivating creativity is as much a[...] mindset as it is about method. Which of the following is the correct order?",
+  "options": [
+   "QPSR",
+   "PQSR",
+   "QSRP",
+   "PSQR"
+  ],
+  "answer": "A",
+  "solution": "The paragraph starts with Q, which introduces the idea that creativity grows in encouraging environments. P follows by highlighting the need to overcome fear. S shows how small actions build creative confidence, and R concludes by explaining the long-term benefits. Together, they buil[...] logical, developmental flow from environment to habit t[...] result.",
+  "has_figure": false
+ },
+ {
+  "number": 71,
+  "stem": "Identify the figure which logically completes the sequence given in the question figure.",
+  "options": [],
+  "answer": "C",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 72,
+  "stem": "In questions 85, four figures (a), (b), (c), (d) have b[...] given in each question. Of these four figures three fig[...] are similar in some way and one figure is different. Se[...] the figure which is different.",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "stem": "A logic gate circuit has two inputs A and B and output Y. The voltage waveforms of $A$, $B$ and $Y$ are shown below: The logic gate circuit is",
+ "options": [
+  "AND gate",
+  "OR gate",
+  "NOR gate",
+  "NAND gate"
+ ],
+ "solution": "",
+ "figure_description": "Three voltage-versus-time square-wave traces are stacked vertically and labelled A, B, and Y at the left. A dashed vertical line marks the common starting level. A is low, then has three separate high pulses. B is low, then has a high interval spanning the first A pulse and the following low interval, returns low, and then has a high pulse aligned with A's third pulse. Y has a high pulse aligned with A's first pulse, is low through the middle interval, and has a high pulse aligned with A's third pulse. The traces share a common time direction from left to right; no numerical values or units are shown.",
+ "complete": true
+}

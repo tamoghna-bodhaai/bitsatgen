@@ -1,0 +1,66 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "that has emerged since the investigation began.",
+   "No error"
+  ],
+  "answer": "D",
+  "solution": "The sentence is grammatically acceptable: \"The report recommends that the department should reconsider its current policy...\" The use of should after recommend is a recognised construction, particularly in British English and formal usage. Therefore, there is no error.",
+  "has_figure": false
+ },
+ {
+  "number": "68",
+  "stem": "In the question below, a part of the sentence is underlined. Below are given alternatives to the underlined part which may improve the sentence. Choose the correct alternative. In case no improvement is needed, mark your answer as option (d). The manager is accustomed to work under considerable pressure during the final stages of a project.",
+  "options": [
+   "is accustomed to working under considerable pressure",
+   "has accustomed to working under considerable pressure",
+   "is accustomed for working under considerable pressure",
+   "No improvement"
+  ],
+  "answer": "A",
+  "solution": "The expression \"be accustomed to\" is followed by a noun or gerund (-ing form) because to functions as a preposition here. Therefore, \"accustomed to working\" is correct, not \"accustomed to work.\"",
+  "has_figure": false
+ },
+ {
+  "number": "69",
+  "stem": "I. Scientific progress rarely follows the neat and predictable path that is often presented in retrospect. P. Unexpected observations can therefore become more valuable than results that merely confirm an existing hypothesis. Q. Researchers may initially regard such findings as irrelevant or even troublesome. R. Yet some of the most significant discoveries have emerged from anomalies that challenged prevailing assumptions. S. Their significance becomes apparent only when investigators are willing to examine why the results differ from expectations. VI. Thus, scientific advancement often depends not only on confirmation but also on the willingness to investigate the unexpected.",
+  "options": [
+   "R-Q-S-P",
+   "Q-R-S-P",
+   "R-Q-P-S",
+   "Q-S-R-P"
+  ],
+  "answer": "A",
+  "solution": "The correct sequence is R-Q-S-P. R introduces discoveries emerging from unexpected anomalies. Q refers back to these findings and explains how researchers may initially dismiss them. S explains when their significance becomes apparent, while P draws the conclusion about the value of unexpected observations.",
+  "has_figure": false
+ },
+ {
+  "number": "70",
+  "stem": "The committee's decision to reject the proposal opened [...] can of worms that the administration had hoped to ke[...] closed.",
+  "options": [
+   "Resolved several complicated issues at once",
+   "Created an opportunity to reconsider an old decisio[...]",
+   "Revealed a number of unexpected problems",
+   "Prevented a minor disagreement from becoming serious"
+  ],
+  "answer": "C",
+  "solution": "The idiom \"open a can of worms\" means to create or uncover a complicated set of problems or difficulties that may be difficult to control or resolve. Hence, (c) is the correct meaning.",
+  "has_figure": false
+ },
+ {
+  "number": "71",
+  "stem": "In each question below are given statements followed by two conclusions numbered I and II. You have to take the two given statements to be true even if they seem to be at variance with commonly known facts. Read the conclusions logically follows from the given statements dis[...] regarding commonly known facts. Give answer.",
+  "options": [
+   "Conclusion I follows",
+   "Conclusion II follows",
+   "Either Conclusion I or II follows",
+   "Neither Conclusion I nor II follows",
+   "Both Conclusions I and II follow"
+  ],
+  "answer": "A",
+  "solution": "Conclusion:-",
+  "has_figure": true
+ }
+]

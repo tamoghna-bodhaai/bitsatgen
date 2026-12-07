@@ -1,0 +1,70 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 87,
+  "stem": "TTT : 777 :: RRR : ?",
+  "options": [
+   "555",
+   "666",
+   "888",
+   "999"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 88,
+  "stem": "In a certain code, '253' means 'books are old'; '546' means 'man is old' and '378' means 'buy good books'. What stands for \"are\" in that code?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "A",
+  "solution": "2 ⑤ △3 ⇒ △book are old\n\n⑤ 4 6 ⇒ man is old\n\n△3 7 8 ⇒ buy good △book\n\nCodes are :\n\n5 ⇒ old 4 ⇒ man or is\n\n8 ⇒ buy or good\n\n3 ⇒ books 6 ⇒ man or is\n\n2 ⇒ are 7 ⇒ buy or good\n\n2 stands for \"are\" in that code.",
+  "has_figure": true
+ },
+ {
+  "number": 89,
+  "stem": "Which letter-cluster will replace the question mark (?) in the following series?\nBECD, FIGH, KNLM, ?, XAYZ",
+  "options": [
+   "QWSU",
+   "ORPQ",
+   "PSQR",
+   "QTRS"
+  ],
+  "answer": "D",
+  "solution": "The pattern is",
+  "has_figure": true
+ },
+ {
+  "number": 90,
+  "stem": "Identify the answer figure that will complete the pattern in the question figure.",
+  "options": [],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 91,
+  "stem": "For a biased dice, the probability for the different faces turn up are\n\nFace | 1 | 2 | 3 | 4 | 5 | 6\nP | 0.10 | 0.32 | 0.21 | 0.15 | 0.05 | 0.17\n\nThe dice is tossed and it is told that either the face 1 face 2 has shown up, then the probability that it is face is [...]",
+  "options": [
+   "$\\frac{16}{21}$",
+   "$\\frac{1}{10}$",
+   "$\\frac{5}{16}$",
+   "$\\frac{5}{21}$"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

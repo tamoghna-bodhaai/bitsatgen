@@ -1,0 +1,12 @@
+{
+ "stem": "For a prism kept in air it is found that for an angle of incidence $60^\\circ$, the angle of prism $A$, angle of deviation $\\delta$ and angle of emergence 'e' become equal. Then the refractive index of the material of prism is",
+ "options": [
+  "$1.73$",
+  "$1.15$",
+  "$1.5$",
+  "$1.33$"
+ ],
+ "solution": "Given $i=60^\\circ$ $A=\\delta=e$ $\\delta=i+e-A\\Rightarrow\\delta=i\\quad(\\because e=A)$ Here angle of deviation is minimum. $(\\because i=e)$ $\\therefore\\ \\mu=\\frac{\\sin\\left(\\frac{60^\\circ+60^\\circ}{2}\\right)}{\\sin\\frac{60^\\circ}{2}}=1.73$",
+ "figure_description": null,
+ "complete": true
+}

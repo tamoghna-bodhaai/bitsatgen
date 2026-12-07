@@ -1,0 +1,62 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": "A",
+  "solution": "(a) Given $\\cos^4\\alpha=\\frac{1}{16}$\n\n$\\Rightarrow \\cos\\alpha=\\left(\\frac{1}{16}\\right)^{1/4}=\\left(\\frac{1}{24}\\right)^{1/4}=\\frac{1}{2}$ and $\\sin^4\\beta=\\frac{1}{16}$\n\n$\\Rightarrow \\sin^2\\beta=\\left(\\frac{1}{16}\\right)^{1/2}=\\left(\\frac{1}{4}\\right)^{1/2}=\\frac{1}{4}$\n\nNow, $\\cos^2\\beta=1-\\sin^2\\beta=1-\\frac{1}{4}\\Rightarrow \\cos^2\\beta=\\frac{3}{4}$\n\nNow, $\\cos\\beta=\\pm\\frac{\\sqrt{3}}{2}\\Rightarrow \\cos\\beta=\\frac{\\sqrt{3}}{2}$\n\n$[\\because \\alpha,\\beta\\in(-\\frac{\\pi}{2},\\frac{\\pi}{2})\\Rightarrow \\cos\\beta>0]$\n\nThus, $\\cos\\alpha+\\cos\\beta=\\frac{1}{2}+\\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{3}+1}{2}$\n\nSince, $\\sqrt{2}\\cos 15^\\circ=\\sqrt{2}\\left(\\frac{\\sqrt{3}+1}{2\\sqrt{2}}\\right)=\\frac{\\sqrt{3}+1}{2}$\n\nSo, $\\cos\\alpha+\\cos\\beta=\\sqrt{2}\\cos 15^\\circ$",
+  "has_figure": false
+ },
+ {
+  "number": 93,
+  "stem": "If $2\\cos\\theta+3\\sin\\theta=3$ and $\\tan\\theta$ is defined, then $\\tan\\theta=$",
+  "options": [
+   "$\\frac{5}{12}$",
+   "$-\\frac{5}{12}$",
+   "$\\frac{12}{5}$",
+   "$-\\frac{12}{5}$"
+  ],
+  "answer": "A",
+  "solution": "$2\\cos\\theta+3\\sin\\theta=3\\quad ...(i)$\n\n$2\\cos\\theta=3(1-\\sin\\theta)=\\frac{3(1-\\sin^2\\theta)}{1+\\sin\\theta}$\n\n$2\\cos\\theta=\\frac{3\\cos^2\\theta}{1+\\sin\\theta}$\n\n$2+2\\sin\\theta=3\\cos\\theta$\n\n$3\\cos\\theta-2\\sin\\theta=2\\quad ...(ii)$\n\n$(i)\\times 3-(ii)\\times 2$\n\n$13\\sin\\theta=9-4=5$\n\n$\\sin\\theta=\\frac{5}{13}$\n\n$2\\cos\\theta=3-\\frac{15}{13}=\\frac{39-15}{13}=\\frac{24}{13}$\n\n$\\cos\\theta=\\frac{12}{13}$\n\n$\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=\\frac{\\frac{5}{13}}{\\frac{12}{13}}=\\frac{5}{12}$",
+  "has_figure": false
+ },
+ {
+  "number": 94,
+  "stem": "If $z_1=x+iy$, $z_2=a+ib$ and $x^2+y^2=a^2+b^2$, then [...] $Z_2=$",
+  "options": [
+   "$|z_1|\\operatorname{cis}(\\tan^{-1}(\\frac{b}{a}))$",
+   "$|\\overline{z_2}|z_1$",
+   "$z_1\\operatorname{cis}(\\tan^{-1}(\\frac{y}{x}))$",
+   "$z_1$"
+  ],
+  "answer": "A",
+  "solution": "Given, $z_1=x+iy$, $z_2=a+ib$ and\n\n$x^2+y^2=a^2+b^2$\n\n$|z_1|=\\sqrt{x^2+y^2}=\\sqrt{a^2+b^2}=|z_2|$\n\nArgument of $z_2$: $\\theta=\\tan^{-1}(\\frac{b}{a})$\n\nPolar form of $z_2$:\n\n$z_2=|z_2|\\operatorname{cis}(\\theta)=|z_1|\\operatorname{cis}(\\tan^{-1}(\\frac{b}{a}))$",
+  "has_figure": false
+ },
+ {
+  "number": 95,
+  "stem": "Let a point $P$ in the Argand plane represent the complex number $z$. If $\\operatorname{Arg}(\\frac{2z-i}{z-2})=\\frac{\\pi}{4}$, then the locus of $P$ is [...]",
+  "options": [
+   "$4x^2-2xy+2y^2+6x-5y+2=0$",
+   "$2x^2+2y^2-3x+3y-2=0$",
+   "$x^2+2y^2-3x+2y-2=0$",
+   "$2x^2+xy+2y^2-3x-y-2=0$"
+  ],
+  "answer": "B",
+  "solution": "$\\frac{2z-i}{z-2}=\\frac{2x^2+2y^2-4x-y}{(x-2)^2+y^2}+i\\left[\\frac{-x-4y+2}{(x-2)^2+y^2}\\right]$\n\nGiven $\\operatorname{Arg}(\\frac{2z-i}{z-2})=\\frac{\\pi}{4}$\n\n$\\tan(\\frac{\\pi}{4})=1=\\frac{Imaginary\\ part}{Real\\ part}$\n\n$\\Rightarrow Imaginary\\ part=Real\\ part$\n\n$\\Rightarrow -x-4y+2=2x^2+2y^2-4x-y$\n\n$\\Rightarrow 2x^2+2y^2-3x+3y-2=0$",
+  "has_figure": false
+ },
+ {
+  "number": 96,
+  "stem": "All possible 3 digit numbers are formed using the digits $0, 2, 3, 5, 7, 9$ without repeating any digit. Then the number of numbers among them which are divisible by 15 is [...]",
+  "options": [
+   "11",
+   "14",
+   "16",
+   "36"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ }
+]

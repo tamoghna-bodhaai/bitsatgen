@@ -1,0 +1,12 @@
+{
+ "stem": "$D-(+)-Glyceraldehyde\\xrightarrow{\\text{(i) HCN}\\atop\\text{(ii) H}_2\\text{O/H}^+\\atop\\text{(iii) HNO}_3}$ The products formed in the above reaction are:",
+ "options": [
+  "Two optically active products",
+  "One optically active and one meso product",
+  "One optically inactive and one meso product",
+  "Two optically inactive products"
+ ],
+ "solution": "$D(+)$ Glyceraldehyde: Fischer projection with CHO at the top, CH$_2$OH at the bottom, H on the left and OH on the right. With (i) HCN and (ii) H$^+$, two products are shown: CHO at the top, CH$_2$OH at the bottom, with OH on the right at both stereocentres; and CN at the top, CH$_2$OH at the bottom, with OH on the left at the upper stereocentre and right at the lower stereocentre. On treatment with H$_3$O^+$, these give two COOH–CH(OH)–CH(OH)–CH$_2$OH structures, with the OH groups respectively both on the right, and left at the upper stereocentre and right at the lower stereocentre. Treatment with HNO$_3$ gives, respectively, HOOC–CH(OH)–CH(OH)–COOH with both OH groups on the right, labelled “Optically inactive (meso)”, and HOOC–CH(OH)–CH(OH)–COOH with OH on the left at the upper stereo",
+ "figure_description": "A Fischer projection of D(+)-glyceraldehyde has CHO at the top, CH2OH at the bottom, H on the left and OH on the right. An arrow labelled (i) HCN, (ii) H+ leads to two Fischer projections: the first has CHO at top, CH2OH at bottom, and H left/OH right at both stereocentres; the second has CN at top, CH2OH at bottom, H right/OH left at the upper centre, and H left/OH right at the lower centre. Each is followed by a downward arrow labelled H3O+ to a Fischer projection with COOH at top and CH2OH at bottom: the first has H left/OH right at both centres, while the second has OH left/H right at the upper centre and H left/OH right at the lower centre. Downward arrows labelled HNO3 lead to final Fischer projections, each with COOH at top and bottom. The left final structure has both OH groups on the right and is labelled “Optically inactive (meso)”; the right has OH left at the upper centre and right at the lower centre and is labelled “Optically active”.",
+ "complete": true
+}

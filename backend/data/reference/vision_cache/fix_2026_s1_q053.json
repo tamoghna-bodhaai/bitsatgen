@@ -1,0 +1,12 @@
+{
+ "stem": "In the following series of reactions identify the major products A & B respectively. $ \\text{Bromobenzene} \\xrightarrow[\\mathrm{H_2SO_4}]{\\mathrm{SO_3}} A\\;\\text{(Major product)} \\xrightarrow{\\mathrm{Br_2,Fe}} B\\;\\text{(Major product)}$",
+ "options": [
+  "A: A is 2-bromobenzenesulfonic acid; B is 2,3-dibromobenzenesulfonic acid.",
+  "A: A is 4-bromobenzenesulfonic acid; B is 2,4-dibromobenzenesulfonic acid.",
+  "A: A is 2-bromobenzenesulfonic acid; B is 2,5-dibromobenzenesulfonic acid.",
+  "A: A is 4-bromobenzenesulfonic acid; B is 3,4-dibromobenzenesulfonic acid."
+ ],
+ "solution": "Both reactions are electrophilic substitution reaction first is sulphonation and second is halogenation. Bromine is o- and p-directing and gives a para product (major) while $\\mathrm{SO_3H}$ is meta directing and so cumulative directive influence of $-\\mathrm{Br}$ and $\\mathrm{SO_3H}$ give the final product (B).",
+ "figure_description": "The reaction scheme shows bromobenzene (Br at the top of the benzene ring) treated with SO₃/H₂SO₄ to form A (major product), then with Br₂/Fe to form B (major product). The four pictured answer choices each show a proposed pair of benzene-ring structures: (A) A has Br and SO₃H on adjacent ring positions; B has those groups adjacent and an additional Br on the next position around the ring. (B) A has Br and SO₃H opposite each other; B has them opposite, with an additional Br adjacent to the original Br. (C) A has Br and SO₃H on adjacent positions; B has those groups adjacent and an additional Br at the ring position opposite the SO₃H. (D) A has Br and SO₃H opposite each other; B has them opposite, with an additional Br adjacent to the SO₃H.",
+ "complete": false
+}

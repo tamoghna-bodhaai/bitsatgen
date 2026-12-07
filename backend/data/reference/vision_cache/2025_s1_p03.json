@@ -1,0 +1,106 @@
+[
+ {
+  "number": 17,
+  "stem": "An electron moving along the $x$-axis has a position given by $x=20te^{-t}\\ \\mathrm{m}$, where $t$ is in second. How far is the electron from the origin when it momentarily stops?",
+  "options": [
+   "$20\\ \\mathrm{m}$",
+   "$20e\\ \\mathrm{m}$",
+   "$\\frac{20}{e}\\ \\mathrm{m}$",
+   "zero"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 18,
+  "stem": "A parallel plate capacitor of capacitance $2\\ \\mathrm{F}$ is charged to a potential $V$. The energy stored in the capacitor is $E_1$. The capacitor is now connected to another uncharged identical capacitor in parallel combination. The energy stored in the combination is $E_2$. The ratio $E_2/E_1$ is",
+  "options": [
+   "$2:1$",
+   "$1:2$",
+   "$1:4$",
+   "$2:3$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 19,
+  "stem": "When a longitudinal wave propagates through a medium, the particles of the medium execute simple harmonic oscillations about their mean positions. These oscillations of a particle are characterised by an invariant",
+  "options": [
+   "Kinetic energy",
+   "Potential energy",
+   "Sum of kinetic energy and potential energy",
+   "Difference between kinetic energy and potential energy"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 20,
+  "stem": "An object of mass $5\\ \\mathrm{kg}$ is thrown vertically upwards from the ground. The air resistance produces a constant retarding force of $10\\ \\mathrm{N}$ throughout the motion. The ratio of time of ascent to the time of descent will be equal to: [Use $g=10\\ \\mathrm{m/s^2}$]",
+  "options": [
+   "$1:1$",
+   "$\\sqrt{2}:\\sqrt{3}$",
+   "$\\sqrt{3}:\\sqrt{2}$",
+   "$2:3$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 21,
+  "stem": "A steel rod of diameter $1.0\\ \\mathrm{cm}$ is clamped firmly at each end when its temperature is $25^\\circ\\mathrm{C}$ so that it cannot contract on cooling. The tension in the rod at $0^\\circ\\mathrm{C}$ is given that $\\alpha=1\\times10^{-5}/^\\circ\\mathrm{C}$ and $Y=2\\times10^{11}\\ \\mathrm{N/m^2}$. What is the tension in the rod?",
+  "options": [
+   "$3925\\ \\mathrm{N}$",
+   "$7000\\ \\mathrm{N}$",
+   "$7400\\ \\mathrm{N}$",
+   "$4700\\ \\mathrm{N}$"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 22,
+  "stem": "The critical angle of a medium for a specific wavelength if the medium has relative permittivity $3$ and relative permeability $\\frac{4}{3}$ for this wavelength, will be:",
+  "options": [
+   "$15^\\circ$",
+   "$30^\\circ$",
+   "$45^\\circ$",
+   "$60^\\circ$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 23,
+  "stem": "If the r.m.s. speed of chlorine molecule is $490\\ \\mathrm{m/s}$ at $27^\\circ\\mathrm{C}$, the r.m.s. speed of argon molecules at the same temperature will be (Atomic mass of argon $=39.9\\mathrm{u}$, molecular mass of chlorine $=70.9\\mathrm{u}$)",
+  "options": [
+   "$751.7\\ \\mathrm{m/s}$",
+   "$451.7\\ \\mathrm{m/s}$",
+   "$651.7\\ \\mathrm{m/s}$",
+   "$551.7\\ \\mathrm{m/s}$"
+  ],
+  "answer": "C",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 24,
+  "stem": "A given ray of light suffers minimum deviation in equilateral prism $P$. Additional prisms $Q$ and $R$ of identical shape and of same material as that of $P$ are now combined as shown in figure. The ray will now suffer",
+  "options": [
+   "greater deviation",
+   "no deviation",
+   "same deviation as before",
+   "total internal reflection"
+  ],
+  "answer": "C",
+  "solution": "When the ray suffers minimum deviation, it becomes parallel to the base of prism $P$. As prisms $Q$ and $R$ are of same material and have identical shape, therefore, the ray continues to be parallel to base of $Q$ and $R$. Hence final deviation of the ray remains the same as before.",
+  "has_figure": true
+ }
+]

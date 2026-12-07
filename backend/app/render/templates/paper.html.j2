@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ paper.title }} – {{ variant_title }}</title>
+<link rel="stylesheet" href="{{ katex }}/katex.min.css">
+<style>
+  @page { size: A4; margin: 14mm 11mm 14mm 11mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; font-size: 10.6pt;
+         line-height: 1.38; color: #111; margin: 0; }
+  .masthead { text-align: center; border-top: 1px solid #222; border-bottom: 1px solid #222; padding: 5px 0 4px;
+              margin-bottom: 4px; }
+  .masthead h1 { font-size: 15pt; margin: 0; font-weight: bold; }
+  .masthead .sub { font-size: 9.5pt; margin-top: 2px; }
+  .meta { display: flex; justify-content: space-between; font-size: 8.8pt; border-bottom: 1px solid #222;
+          padding: 2px 0 4px; margin-bottom: 8px; }
+  .cols { column-count: 2; column-gap: 8mm; column-rule: 1px solid #333; column-fill: auto; }
+  .q { break-inside: avoid-column; margin: 0 0 11px 0; }
+  .q.long { break-inside: auto; }
+  .qhead { display: flex; gap: 6px; }
+  .qnum { font-weight: bold; min-width: 2.1em; text-align: right; flex: none; }
+  .qbody { flex: 1; min-width: 0; overflow-wrap: break-word; }
+  .qbody p { margin: 0 0 4px 0; text-align: justify; }
+  .qbody table { border-collapse: collapse; margin: 4px 0; font-size: 10pt; }
+  .qbody th, .qbody td { border: 1px solid #555; padding: 2px 6px; vertical-align: top; }
+  .figure { text-align: center; margin: 4px 0; }
+  .figure svg { max-width: 100%; height: auto; }
+  .opts { display: grid; gap: 3px 10px; margin: 4px 0 2px 0; }
+  .opts.c4 { grid-template-columns: repeat(4, max-content); justify-content: start; column-gap: 18px; }
+  .opts.c2 { grid-template-columns: 1fr 1fr; }
+  .opts.c1 { grid-template-columns: 1fr; }
+  .opt { display: flex; gap: 4px; align-items: baseline; }
+  .opt .l { flex: none; }
+  .opt.fig { align-items: flex-start; }
+  .opt.fig svg { max-width: 100%; height: auto; }
+  .chem svg { vertical-align: middle; }
+  .section-h { column-span: all; text-align: center; font-weight: bold; font-size: 11pt; margin: 6px 0 8px;
+               padding: 2px 0; border-top: 1px solid #333; border-bottom: 1px solid #333; }
+  .bonus-h { column-span: all; text-align: center; font-weight: bold; margin: 10px 0 8px; padding: 3px 0;
+             border-top: 1.5px solid #222; border-bottom: 1.5px solid #222; }
+  .passage { border-left: 2px solid #999; padding-left: 6px; margin: 0 0 8px 0; font-size: 10.2pt; break-inside: avoid-column; }
+  .passage p { margin: 0 0 4px; text-align: justify; }
+  .ans { font-weight: bold; margin: 6px 0 2px 2.6em; }
+  .solh { font-weight: bold; margin: 2px 0 2px 2.6em; }
+  .sol { margin-left: 2.6em; font-size: 10.2pt; }
+  .sol p { margin: 0 0 3px; }
+  .katex { font-size: 1.04em; }
+  .katex-display { margin: 3px 0; }
+  table.key { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 6px; }
+  table.key td { border: 1px solid #444; padding: 4px 2px; text-align: center; width: 10%; }
+  table.key td b { display: inline-block; min-width: 2.2em; }
+  .footnote { font-size: 8.5pt; color: #444; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="masthead">
+  <h1>{{ paper.title }}</h1>
+  <div class="sub">{{ variant_title }}</div>
+</div>
+<div class="meta">
+  <span>Physics 1–30 · Chemistry 31–60 · English 61–70 · Logical Reasoning 71–90 · Mathematics 91–130 · Bonus 131–142</span>
+  <span>Time: 3 hrs · +3 / −1</span>
+</div>
+
+{% if variant == "answer_key" %}
+  <table class="key">
+  {% for row in key_rows %}
+    <tr>{% for it in row %}<td><b>{{ it.n }}.</b> {{ it.answer }}</td>{% endfor %}</tr>
+  {% endfor %}
+  </table>
+  <p class="footnote">Questions 131–142 are bonus questions, available only after all 130 questions are attempted.</p>
+{% else %}
+<div class="cols">
+{% for it in items %}
+  {% if it.header %}<div class="{{ 'bonus-h' if it.n == 131 else 'section-h' }}">{{ it.header }}</div>{% endif %}
+  {% if it.passage %}<div class="passage"><b>Read the passage and answer the question(s) that follow.</b>{{ it.passage | safe }}</div>{% endif %}
+  <div class="q{% if variant == 'solutions' and it.solution|length > 900 %} long{% endif %}">
+    <div class="qhead"><div class="qnum">{{ it.n }}.</div>
+      <div class="qbody">
+        {{ it.stem | safe }}
+        {% if it.figure %}<div class="figure">{{ it.figure | safe }}</div>{% endif %}
+        {% if it.option_svgs %}
+          <div class="opts c{{ it.cols }}">
+          {% for s in it.option_svgs %}<div class="opt fig"><span class="l">({{ "ABCD"[loop.index0] }})</span>{{ s | safe }}{% if it.options[loop.index0] %} {{ it.options[loop.index0] | safe }}{% endif %}</div>{% endfor %}
+          </div>
+        {% else %}
+          <div class="opts c{{ it.cols }}">
+          {% for o in it.options %}<div class="opt"><span class="l">({{ "ABCD"[loop.index0] }})</span><span>{{ o | safe }}</span></div>{% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+    {% if variant == "solutions" %}
+      <div class="ans">Correct Option: {{ it.answer }}</div>
+      <div class="solh">Solution:</div>
+      <div class="sol">{{ it.solution | safe }}</div>
+    {% endif %}
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+
+<script src="{{ katex }}/katex.min.js"></script>
+<script src="{{ katex }}/mhchem.min.js"></script>
+<script>
+  (function () {
+    var errors = 0;
+    document.querySelectorAll(".math").forEach(function (el) {
+      var display = el.classList.contains("block");
+      try {
+        katex.render(el.textContent, el, { displayMode: display, throwOnError: true, strict: "ignore" });
+      } catch (e) {
+        errors += 1;
+        try { katex.render(el.textContent, el, { displayMode: display, throwOnError: false, strict: "ignore" }); } catch (e2) {}
+      }
+    });
+    window.__katexErrors = errors;
+    window.__ready = true;
+  })();
+</script>
+</body>
+</html>

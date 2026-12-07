@@ -1,0 +1,73 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$\\frac{\\Delta\\mathrm{K.E.}}{\\mathrm{K.E.}}=\\frac{\\frac{1}{2}MV_1^2+\\frac{1}{2}MV_2^2-\\frac{1}{2}3MV_0^2}{\\frac{1}{2}3MV_0^2}=\\frac{V_1^2+2V_2^2-3V_0^2}{3V_0^2}=\\frac{3600+1800-4800}{4800}=\\frac{1}{8}$",
+  "has_figure": false
+ },
+ {
+  "number": 30,
+  "stem": "Consider a Young's double slit experiment as shown in figure. What should be the slit separation $d$ in terms of wavelength $\\lambda$ such that the first minima occurs directly in front of the slit ($S_1$)?",
+  "options": [
+   "$\\frac{\\lambda}{2(5-\\sqrt{2})}$",
+   "$\\frac{\\lambda}{(5-\\sqrt{2})}$",
+   "$\\frac{\\lambda}{(\\sqrt{5}-2)}$",
+   "$\\frac{\\lambda}{2(\\sqrt{5}-2)}$"
+  ],
+  "answer": "D",
+  "solution": "$\\sqrt{5}d-2d=\\frac{\\lambda}{2}$",
+  "has_figure": true
+ },
+ {
+  "number": 31,
+  "stem": "Match the LIST-I with LIST-II\n\nLIST-I (Reagent) | LIST-II (Functional Group detected)\nA. Sodium bi-carbonate solution | I. double bond/unsaturation\nB. Neutral ferric chloride | II. carboxylic acid\nC. Ceric ammonium nitrate | III. phenolic-OH\nD. Alkaline $\\mathrm{KMnO_4}$ | IV. alcoholic -OH",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": "A",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 32,
+  "stem": "Identify $Z$ in the following series\n$\\mathrm{C_2H_5I}\\xrightarrow{\\mathrm{Alc.KOH}}X\\xrightarrow{\\mathrm{Br_2}}Y\\xrightarrow{\\mathrm{2KCN}}Z$",
+  "options": [
+   "$\\mathrm{CH_3CH_2CN}$",
+   "$\\mathrm{NCCH_2-CH_2CN}$",
+   "$\\mathrm{BrCH_2-CH_2CN}$",
+   "$\\mathrm{BrCH=CHCN}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 33,
+  "stem": "An ether (A), $\\mathrm{C_5H_{12}O}$, when heated with excess of hot concentrated HI produced two alkyl halides which when treated with NaOH yielded compounds (B) and (C). Oxidation of (B) and (C) gave a propanone and an ethanoic acid respectively. The IUPAC name of the ether (A) is:",
+  "options": [
+   "2-ethoxypropane",
+   "ethoxypropane",
+   "methoxybutane",
+   "2-methoxybutane"
+  ],
+  "answer": "A",
+  "solution": "$\\mathrm{CH_3CH_2OCH(CH_3)_2\\xrightarrow{Conc.\\ HI}CH_3CH_2I+(CH_3)_2CHI}$\n$\\mathrm{CH_3CH_2I\\xrightarrow{NaOH}CH_3CH_2OH\\xrightarrow{[O]}CH_3COOH}$\n$\\mathrm{(CH_3)_2CHI\\xrightarrow{NaOH}(CH_3)_2CHOH\\xrightarrow{[O]}(CH_3)_2CO}$\nHence the IUPAC name of compound is 2-ethoxypropane.",
+  "has_figure": true
+ },
+ {
+  "number": 34,
+  "stem": "The end product of the following sequence of reactions: [line-angle structure of a terminal alcohol] $\\xrightarrow[\\mathrm{H_2O}]{\\mathrm{K_2Cr_2O_7,H_2SO_4}}$; $\\xrightarrow[\\mathrm{H^+(Cat)}]{\\mathrm{CH_3OH\\ (excess)}}$; $\\xrightarrow[\\mathrm{(ii)\\ H_3O^+}]{\\mathrm{(i)\\ 2CH_3MgBr}}$",
+  "options": [
+   "[line-angle structure of 2-methylpentan-2-ol]",
+   "[line-angle structure of 2-methoxy-2-methylpentane]"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": true
+ }
+]

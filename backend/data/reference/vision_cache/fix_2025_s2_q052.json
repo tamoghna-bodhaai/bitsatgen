@@ -1,0 +1,12 @@
+{
+ "stem": "What pressure (bar) of H$_2$ would be required to make emf of hydrogen electrode zero in pure water at 25C[...]",
+ "options": [
+  "$10^{-14}$",
+  "$10^{-7}$",
+  "1",
+  "0.5"
+ ],
+ "solution": "$2e^- + 2H^+(aq) \\rightarrow H_2(g)$ $E = E^\\circ - \\frac{0.059}{n}\\log\\frac{P_{H_2}}{[H^+]^2}$ $0 = 0 - \\frac{0.059}{2}\\log\\frac{P_{H_2}}{(10^{-7})^2}$ $\\log\\frac{P_{H_2}}{(10^{-7})^2} = 0$ $\\frac{P_{H_2}}{10^{-14}} = 1$ $P_{H_2} = 10^{-14}\\mathrm{bar}$",
+ "figure_description": null,
+ "complete": false
+}

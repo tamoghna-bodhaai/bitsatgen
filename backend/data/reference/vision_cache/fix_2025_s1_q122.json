@@ -1,0 +1,12 @@
+{
+ "stem": "Which of the following is the solution set of $3x-7>5x-1$ for all $x\\in R$?",
+ "options": [
+  "$(-\\infty,-3)$",
+  "$(-\\infty,-3]$",
+  "$(-3,\\infty)$",
+  "$(-3,3)$"
+ ],
+ "solution": "We have, $3x-7>5x-1$ Transferring the term $5x$ to L.H.S. and the term $-7$ to R.H.S.:\\n\\n$3x-5x>-1+7\\Rightarrow -2x>6$\\n\\nDividing both sides by $-2$, and reversing the inequality sign:\\n\\n$x<-3$\\n\\nWith the help of number line, we can easily look for the numbers less than $-3$.\\n\\n∴ Solution set is $(-\\infty,-3)$, i.e. all the numbers lying between $-\\infty$ and $-3$ but $-\\infty$ and $-3$ are not included as $x<-3$.",
+ "figure_description": "A horizontal number line has arrowheads at both ends, labeled $-\\infty$ on the left and $+\\infty$ on the right. Tick marks labeled $-5$, $-4$, and $-3$ appear from left to right. Above it, a ray extends leftward from an open circle aligned with $-3$, with an arrowhead at its left end.",
+ "complete": true
+}

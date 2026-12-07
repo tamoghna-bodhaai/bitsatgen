@@ -1,0 +1,93 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$28\\ \\mathrm{g\\ mol^{-1}}$",
+   "$56\\ \\mathrm{g\\ mol^{-1}}$",
+   "$112\\ \\mathrm{g\\ mol^{-1}}$",
+   "$224\\ \\mathrm{g\\ mol^{-1}}$"
+  ],
+  "answer": "C",
+  "solution": "Density $(\\rho)=\\frac{PM}{RT}$  $(1\\mathrm{bar}=0.987\\mathrm{atm})$\n\n$\\rho_{\\mathrm{N_2}}=\\frac{4\\times0.987\\ \\mathrm{atm}\\times28\\ \\mathrm{g/mol}}{R\\times300\\ \\mathrm{K}}$\n\nLet the molar mass of gas be $x$\n\n$\\rho_{\\mathrm{gas}}=\\frac{2\\times0.987\\ \\mathrm{atm}\\times x}{R\\times300\\ \\mathrm{K}}$\n\nGiven $\\rho_{\\mathrm{gas}}=\\rho_{\\mathrm{N_2}}\\times2$\n\n$\\frac{2\\times0.987\\ \\mathrm{atm}\\times x}{R\\times300\\ \\mathrm{K}}=\\frac{4\\times0.987\\ \\mathrm{atm}\\times28\\ \\mathrm{g/mol}}{R\\times300}\\times2$\n\n$\\therefore\\ x=112\\ \\mathrm{g/mol}$",
+  "has_figure": false
+ },
+ {
+  "number": 40,
+  "stem": "Arrange the carbanions, $(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}$, $\\overline{\\mathrm{CCl_3}}$, $(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}$, $\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}$ in order of their decreasing stability.",
+  "options": [
+   "$(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}>\\overline{\\mathrm{CCl_3}}>\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}>(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}$",
+   "$\\overline{\\mathrm{CCl_3}}>\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}>(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}>(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}$",
+   "$(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}>(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}>\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}>\\overline{\\mathrm{CCl_3}}$",
+   "$\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}>\\overline{\\mathrm{CCl_3}}>(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}>(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}$"
+  ],
+  "answer": "B",
+  "solution": "$\\overline{\\mathrm{CCl_3}}>\\mathrm{C_6H_5}\\overline{\\mathrm{CH_2}}>(\\mathrm{CH_3})_2\\overline{\\mathrm{CH}}>(\\mathrm{CH_3})_3\\overline{\\mathrm{C}}$\n\n−ve charge highly dispersed due to −I effect\n\n−M effect delocalises −ve charge\n\n+I effect of $\\mathrm{CH_3}$ group intensifies the −ve charge",
+  "has_figure": false
+ },
+ {
+  "number": 41,
+  "stem": "The equilibrium constant for the reaction $\\mathrm{SO_3(g)}\\rightleftharpoons\\mathrm{SO_2(g)}+\\frac{1}{2}\\mathrm{O_2(g)}$ is $K_C=4.9\\times10^{-2}$. The value of $K_C$ for the reaction given below is $2\\mathrm{SO_2(g)}+\\mathrm{O_2(g)}\\rightleftharpoons2\\mathrm{SO_3(g)}$.",
+  "options": [
+   "$4.9$",
+   "$41.6$",
+   "$49$",
+   "$416$"
+  ],
+  "answer": "D",
+  "solution": "$K'_C=\\left(\\frac{1}{K_C}\\right)^2=\\left(\\frac{1}{4.9\\times10^{-2}}\\right)^2$\n\n$K'_C=416.49$",
+  "has_figure": false
+ },
+ {
+  "number": 42,
+  "stem": "An element has a face centred cubic (fcc) structure with cell edge of $a$. The distance between the centres of two nearest tetrahedral voids in the lattice is:",
+  "options": [
+   "$\\frac{a}{2}$",
+   "$a$",
+   "$\\frac{3}{2}a$",
+   "$\\sqrt{2}a$"
+  ],
+  "answer": "A",
+  "solution": "Distance between two nearest tetrahedral void $=\\left(\\frac{a}{2}\\right)$.",
+  "has_figure": false
+ },
+ {
+  "number": 43,
+  "stem": "A similarity between optical and geometrical isomerism is that:",
+  "options": [
+   "Each forms equal number of isomers for a given compound",
+   "If in a compound, one is present then so is the oth[...]",
+   "Both are included in stereoisomerism",
+   "They have no similarity"
+  ],
+  "answer": "C",
+  "solution": "Both are included in stereoisomerism.",
+  "has_figure": false
+ },
+ {
+  "number": 44,
+  "stem": "$t_{1/4}$ can be taken as the time taken for the concentration of a reactant to drop to $\\frac{3}{4}$ of its initial value. If the rate constant for a first order reaction is $K$, $t_{1/4}$ can be writ[...] as -",
+  "options": [
+   "$0.29/K$",
+   "$0.10/K$",
+   "$0.75/K$",
+   "$0.69/[...]$"
+  ],
+  "answer": "A",
+  "solution": "$t_{1/4}=\\frac{2.303}{k}\\log\\frac{1}{1-\\frac{1}{4}}=0.29/K$",
+  "has_figure": false
+ },
+ {
+  "number": 45,
+  "stem": "2,4 -DNP test can be used to identify:",
+  "options": [
+   "Amine",
+   "Aldehyde",
+   "Ether",
+   "Halog[...]"
+  ],
+  "answer": "B",
+  "solution": "2,4 -DNP test is useful for the identification of carbonyl compounds.",
+  "has_figure": false
+ }
+]

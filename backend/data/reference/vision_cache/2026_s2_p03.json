@@ -1,0 +1,112 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [],
+  "answer": null,
+  "solution": "$q=\\int_{0}^{t_c} i\\,dt$\n$\\Rightarrow q=\\int_{0}^{t_c}\\frac{E}{R}\\left(1-e^{-t/t_c}\\right)dt$\n$\\Rightarrow q=\\frac{E}{R}\\left[t+t_c e^{-t/t_c}\\right]_{0}^{t_c}$\n$\\Rightarrow q=\\frac{E}{R}\\left[t_c+\\frac{t_c}{e}-t_c\\right]$\n$\\Rightarrow q=\\frac{E}{R}\\frac{L}{R e}\\;::\\;q=\\frac{EL}{R^2e}$",
+  "has_figure": false
+ },
+ {
+  "number": 13,
+  "stem": "Two resistors $400\\Omega$ and $800\\Omega$ are connected in series across a $6\\,\\mathrm{V}$ battery. The potential difference measured by a voltmeter of $10\\mathrm{k}\\Omega$ across $400\\Omega$ resistor is close to:",
+  "options": [
+   "$2\\,\\mathrm{V}$",
+   "$1.8\\,\\mathrm{V}$",
+   "$2.05\\mathrm{V}$",
+   "$1.95\\,\\mathrm{V}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 14,
+  "stem": "The average translational energy and the rms speed of molecules in a sample of oxygen gas at $300\\,\\mathrm{K}$ are $6.21\\times10^{-21}\\,\\mathrm{J}$ and $484\\,\\mathrm{m/s}$ respectively. The corresponding values at $600\\,\\mathrm{K}$ are nearly (assuming ideal gas behaviour)",
+  "options": [
+   "$12.42\\times10^{-21}\\,\\mathrm{J}, 968\\,\\mathrm{m/s}$",
+   "$8.78\\times10^{-21}\\,\\mathrm{J}, 684\\,\\mathrm{m/s}$",
+   "$6.21\\times10^{-21}\\,\\mathrm{J}, 968\\,\\mathrm{m/s}$",
+   "$12.42\\times10^{-21}\\,\\mathrm{J}, 684\\,\\mathrm{m/s}$"
+  ],
+  "answer": "D",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 15,
+  "stem": "A sphere of radius $R$ carries charge density $\\rho$ proportional to the square of the distance $(r)$ from the centre such that $\\rho=Cr^2$, where $C$ is a positive constant. At a distance $R/2$ from the centre, the magnitude of the electric field is",
+  "options": [
+   "$\\frac{CR^3}{20\\epsilon_0}$",
+   "$\\frac{CR^3}{10\\epsilon_0}$",
+   "$\\frac{CR^3}{5\\epsilon_0}$",
+   "None of these"
+  ],
+  "answer": "D",
+  "solution": "For $r=R/2$\n\nUsing Gauss's law, we have\n\n$\\oint \\vec{E}\\cdot d\\vec{A}=\\frac{q_{in}}{\\epsilon_0}$\n\nor $E=\\frac{Cr^3}{5\\epsilon_0}=\\frac{CR^3}{40\\epsilon_0}$.",
+  "has_figure": false
+ },
+ {
+  "number": 16,
+  "stem": "In an unbiased p-n junction electrons diffuse from n-region to p-region because:",
+  "options": [
+   "holes in p-region attract them",
+   "electrons travel across the junction due to potential difference",
+   "electron concentration in n-region is more compare to that in p-region",
+   "none of these"
+  ],
+  "answer": "C",
+  "solution": "Electrons in an unbiased $p-n$ junction, diffuse from $n$-region (higher electron concentration) to $p$-region (low electron concentration region).",
+  "has_figure": false
+ },
+ {
+  "number": 17,
+  "stem": "If a current is passed in a spring, it",
+  "options": [
+   "gets compressed",
+   "gets expanded",
+   "oscillates",
+   "remains unchanged"
+  ],
+  "answer": "A",
+  "solution": "The force between two neighbouring turns will be of attractive nature, and so spring will get compressed.",
+  "has_figure": false
+ },
+ {
+  "number": 18,
+  "stem": "An astronomical telescope has a magnifying power $10$. The focal length of eyepiece is $20\\,\\mathrm{cm}$. The focal length of objective is",
+  "options": [
+   "$2\\,\\mathrm{cm}$",
+   "$200\\,\\mathrm{cm}$",
+   "$\\frac{1}{2}\\,\\mathrm{cm}$",
+   "$\\frac{1}{200}\\,\\mathrm{cm}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": false
+ },
+ {
+  "number": 19,
+  "stem": "A sphere rolls down on an inclined plane of inclination $\\theta$. What is the acceleration as the sphere reaches bottom?",
+  "options": [
+   "$\\frac{5}{7}g\\sin\\theta$",
+   "$\\frac{3}{5}g\\sin\\theta$",
+   "$\\frac{2}{7}g\\sin\\theta$",
+   "$\\frac{2}{5}g\\sin\\theta$"
+  ],
+  "answer": "A",
+  "solution": "Acceleration\n\n$a=\\frac{g\\sin\\theta}{1+\\frac{k^2}{R^2}}=\\frac{g\\sin\\theta}{1+\\frac{2}{5}}=\\frac{5}{7}g\\sin\\theta$.",
+  "has_figure": false
+ },
+ {
+  "number": 20,
+  "stem": "Under the influence of the Coulomb field of charge $+Q$, charge $-q$ is moving around it in an elliptical orbit. Find out the correct statement(s).",
+  "options": [
+   "The angular momentum of the charge -q is constan[...]",
+   "The linear momentum of the charge -q is constant[...]"
+  ],
+  "answer": null,
+  "solution": "",
+  "has_figure": false
+ }
+]

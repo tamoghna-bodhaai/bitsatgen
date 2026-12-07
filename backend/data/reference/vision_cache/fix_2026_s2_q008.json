@@ -1,0 +1,12 @@
+{
+ "stem": "In a circuit, $L$, $C$ and $R$ are connected in series with an alternating voltage source of frequency $f$. The current leads the voltage by 45\\degree. The value of $C$ is",
+ "options": [
+  "$\\frac{1}{\\pi f(2\\pi fL-R)}$",
+  "$\\frac{1}{2\\pi f(2\\pi fL-R)}$",
+  "$\\frac{1}{\\pi f(2\\pi fL+R)}$",
+  "$\\frac{1}{2\\pi f(2\\pi fL+R)}$"
+ ],
+ "solution": "From figure, $\\tan 45^\\circ=\\frac{\\frac{1}{\\omega C}-\\omega L}{R}$ $\\Rightarrow\\frac{1}{\\omega C}-\\omega L=R$ $\\Rightarrow\\frac{1}{\\omega C}=R+\\omega L$ $C=\\frac{1}{\\omega(R+\\omega L)}=\\frac{1}{2\\pi f(R+2\\pi fL)}$",
+ "figure_description": null,
+ "complete": false
+}

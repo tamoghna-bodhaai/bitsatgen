@@ -1,0 +1,12 @@
+{
+ "stem": "The correct sequential order of the reagents for the given reaction is :",
+ "options": [
+  "$\\mathrm{HNO_2, Fe/H^+, HNO_2, KI, H_2O/H^+}$",
+  "$\\mathrm{HNO_2, KI, Fe/H^+, HNO_2, H_2O/warm}$",
+  "$\\mathrm{HNO_2, KI, HNO_2, Fe/H^+, H_2O/H^+}$",
+  "$\\mathrm{HNO_2, Fe/H^+, KI, HNO_2, H_2O/warm}$"
+ ],
+ "solution": "",
+ "figure_description": "The reaction scheme referred to in the question is not visible in the provided page image.",
+ "complete": false
+}

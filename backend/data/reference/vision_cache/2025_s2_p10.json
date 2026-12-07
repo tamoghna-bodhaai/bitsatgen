@@ -1,0 +1,54 @@
+[
+ {
+  "number": null,
+  "stem": "",
+  "options": [
+   "$\\mathrm{HNO_2, Fe/H^+, HNO_2, KI, H_2O/H^+}$",
+   "$\\mathrm{HNO_2, KI, Fe/H^+, HNO_2, H_2O/warm}$",
+   "$\\mathrm{HNO_2, KI, HNO_2, Fe/H^+, H_2O/H^+}$",
+   "$\\mathrm{HNO_2, Fe/H^+, KI, HNO_2, H_2O/warm}$"
+  ],
+  "answer": "B",
+  "solution": "",
+  "has_figure": true
+ },
+ {
+  "number": 51,
+  "stem": "Which of the following mixing of 1 M base and 1 M acid leads to the largest increase in temperature?",
+  "options": [
+   "30 mL HCl and 30 mL NaOH",
+   "30 mL H$_3$COOH and 30 mL NaOH",
+   "50 mL HCl and 20 mL NaOH",
+   "45 mL H$_3$COOH and 25 mL NaOH"
+  ],
+  "answer": "A",
+  "solution": "Higher the number of milli moles of acid or base reacted higher will be temperature rise.\n\nOption (4) $n_{acid}$ or $n_{base}$ reacted = 30 mmol\n\nOption (2) $n_{acid}$ or $n_{base}$ reacted = 30 mmol\n\nbut less energy will be released by neutralisation reaction of weak acid hence option (2) can not be correct.\n\nOption (3) ⇒ 20 mmol\n\nOption (4) ⇒ 25 mmol\n\nHence Correct Option (1)",
+  "has_figure": false
+ },
+ {
+  "number": 52,
+  "stem": "What pressure (bar) of H$_2$ would be required to n[...] emf of hydrogen electrode zero in pure water at 25C[...]",
+  "options": [
+   "$10^{-14}$",
+   "$10^{-7}$",
+   "1",
+   "0.5"
+  ],
+  "answer": "A",
+  "solution": "$2e^- + 2H^+(aq) \\rightarrow H_2(g)$\n\n$E = E^\\circ - \\frac{0.059}{n}\\log\\frac{P_{H_2}}{[H^+]^2}$\n\n$0 = 0 - \\frac{0.059}{2}\\log\\frac{P_{H_2}}{(10^{-7})^2}$\n\n$\\log\\frac{P_{H_2}}{(10^{-7})^2} = 0$\n\n$\\frac{P_{H_2}}{10^{-14}} = 1$\n\n$P_{H_2} = 10^{-14}\\mathrm{bar}$",
+  "has_figure": false
+ },
+ {
+  "number": 53,
+  "stem": "The complex that shows Facial - Meridional isomersi[...]",
+  "options": [
+   "$[\\mathrm{Co(NH_3)_3Cl_3}]$",
+   "$[\\mathrm{Co(NH_3)_4Cl_2}]^+$",
+   "$[\\mathrm{Co(en)_3}]^{3+}$",
+   "$[\\mathrm{Co(en)_2Cl_2}]^+$"
+  ],
+  "answer": "A",
+  "solution": "$\\mathrm{Ma_3\\ b_3}$ type complexes show Facial - Meridional isomerism\n\n(i) $[\\mathrm{Co(NH_3)_3Cl_3}] \\Rightarrow \\mathrm{Ma_3\\ b_3}$\n\n(ii) $[\\mathrm{Co(NH_3)_4Cl_2}]^+ \\Rightarrow \\mathrm{Ma_4\\ b_2}$ (iii) $[\\mathrm{Co(en)_3}]^{3+} \\Rightarrow \\mathrm{M(AA)_3}$ [...]",
+  "has_figure": false
+ }
+]
