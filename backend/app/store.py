@@ -10,7 +10,7 @@ import threading
 from datasketch import MinHash, MinHashLSH
 
 from . import config
-from .models import Paper
+from .models import Brand, Paper
 
 NUM_PERM = 96
 _WORD = re.compile(r"[a-z0-9]+")
@@ -90,6 +90,8 @@ class Store:
             CREATE TABLE IF NOT EXISTS fingerprints (key TEXT PRIMARY KEY, paper_id TEXT, stem TEXT);
             CREATE TABLE IF NOT EXISTS jobs (
               id TEXT PRIMARY KEY, started_at REAL, summary TEXT, request TEXT, events TEXT);
+            CREATE TABLE IF NOT EXISTS brands (id TEXT PRIMARY KEY, updated_at TEXT, json TEXT);
+            CREATE TABLE IF NOT EXISTS checkpoints (job_id TEXT PRIMARY KEY, json TEXT);
             """
         )
         self.lsh = MinHashLSH(threshold=config.DUPLICATE_THRESHOLD, num_perm=NUM_PERM)
@@ -195,6 +197,22 @@ class Store:
     def delete_job(self, jid: str) -> None:
         with self._lock:
             self._db.execute("DELETE FROM jobs WHERE id=?", (jid,))
+            self._db.execute("DELETE FROM checkpoints WHERE job_id=?", (jid,))
+            self._db.commit()
+
+    # A run's plan and accepted questions, so a run cut short (server restart, error, stop) resumes where it was.
+    def save_checkpoint(self, jid: str, state: dict) -> None:
+        with self._lock:
+            self._db.execute("INSERT OR REPLACE INTO checkpoints VALUES (?,?)", (jid, json.dumps(state)))
+            self._db.commit()
+
+    def get_checkpoint(self, jid: str) -> dict | None:
+        row = self._db.execute("SELECT json FROM checkpoints WHERE job_id=?", (jid,)).fetchone()
+        return json.loads(row[0]) if row else None
+
+    def delete_checkpoint(self, jid: str) -> None:
+        with self._lock:
+            self._db.execute("DELETE FROM checkpoints WHERE job_id=?", (jid,))
             self._db.commit()
 
     def list_papers(self) -> list[dict]:
@@ -207,3 +225,24 @@ class Store:
     def get_paper(self, pid: str) -> Paper | None:
         row = self._db.execute("SELECT json FROM papers WHERE id=?", (pid,)).fetchone()
         return Paper.model_validate_json(row[0]) if row else None
+
+    # ------------------------------------------------------------------ institute brands
+    def list_brands(self) -> list[Brand]:
+        rows = self._db.execute("SELECT json FROM brands ORDER BY updated_at DESC").fetchall()
+        return [Brand.model_validate_json(r[0]) for r in rows]
+
+    def get_brand(self, bid: str) -> Brand | None:
+        row = self._db.execute("SELECT json FROM brands WHERE id=?", (bid,)).fetchone()
+        return Brand.model_validate_json(row[0]) if row else None
+
+    def save_brand(self, brand: Brand) -> None:
+        with self._lock:
+            self._db.execute("INSERT OR REPLACE INTO brands VALUES (?,?,?)",
+                             (brand.id, brand.updated_at, brand.model_dump_json()))
+            self._db.commit()
+
+    def delete_brand(self, bid: str) -> bool:
+        with self._lock:
+            n = self._db.execute("DELETE FROM brands WHERE id=?", (bid,)).rowcount
+            self._db.commit()
+        return n > 0

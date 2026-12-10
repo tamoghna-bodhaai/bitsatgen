@@ -25,15 +25,15 @@ pids+=($!)
 cd "$ROOT/frontend"
 export API_URL="http://127.0.0.1:$API_PORT"
 if [ -n "${DEV:-}" ]; then
-  npx next dev -p "$WEB_PORT" &
+  ./node_modules/.bin/next dev -p "$WEB_PORT" &
 else
   # Rewrite targets are fixed at build time, so rebuild when the sources or the API address change.
   if [ ! -f .next/BUILD_ID ] || [ "$(cat .next/API_URL 2>/dev/null)" != "$API_URL" ] \
-     || [ -n "$(find src next.config.ts package.json -newer .next/BUILD_ID -print -quit)" ]; then
+     || [ -n "$(find src next.config.ts postcss.config.mjs package.json -newer .next/BUILD_ID -print -quit)" ]; then
     npm run build
     echo "$API_URL" > .next/API_URL
   fi
-  npx next start -p "$WEB_PORT" -H 127.0.0.1 &
+  ./node_modules/.bin/next start -p "$WEB_PORT" -H 127.0.0.1 &
 fi
 pids+=($!)
 

@@ -533,3 +533,41 @@ def test_hard_link_only_on_harder_levels():
         slots = [s for s in plan(level, 9) if s.section in ("physics", "chemistry", "mathematics")]
         assert any(s.link for s in slots) == expect
         assert all(s.difficulty == "hard" for s in slots if s.link)
+
+
+class CrashingClient(FakeClient):
+    """Dies (like a server restart) after a number of writer calls."""
+
+    def __init__(self, writer_calls: int):
+        super().__init__(set())
+        self.limit = writer_calls
+
+    async def chat_json(self, *, agent, **kw):
+        if agent.startswith("writer") and self.calls["writer:any"] >= self.limit:
+            raise RuntimeError("server stopped")
+        if agent.startswith("writer"):
+            self.calls["writer:any"] += 1
+        return await super().chat_json(agent=agent, **kw)
+
+
+def test_resume_keeps_accepted_questions(tmp_store):
+    saved = []
+    orch = Orchestrator(tmp_store, emit=lambda ev: None, client=CrashingClient(writer_calls=6),
+                        on_checkpoint=saved.append)
+    with pytest.raises(RuntimeError):
+        asyncio.run(orch.run(GenerationRequest(level="reference", seed=11), "resumed"))
+    orch.save_checkpoint(force=True)
+    cp = json.loads(json.dumps(saved[-1]))  # survives the database round trip
+    kept = {d["number"]: d["stem"] for d in cp["results"]}
+    assert 0 < len(kept) < 142 and cp["seed"] == 11
+
+    client = FakeClient(set())
+    events = []
+    orch2 = Orchestrator(tmp_store, emit=events.append, client=client, checkpoint=cp)
+    paper = asyncio.run(orch2.run(GenerationRequest(level="reference"), "resumed"))
+    assert [q.number for q in paper.questions] == list(range(1, 143))
+    stems = {q.number: q.stem for q in paper.questions}
+    assert all(stems[n] == s for n, s in kept.items())  # nothing accepted before was rewritten
+    written = sum(v for k, v in client.calls.items() if k.startswith("writer"))
+    assert written and paper.seed == 11
+    assert any(e["type"] == "stage" and e["message"].startswith("Resuming") for e in events)

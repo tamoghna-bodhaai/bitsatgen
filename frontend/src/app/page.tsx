@@ -21,7 +21,7 @@ export default function Home() {
           <Sheet
             title="Recent papers"
             aside={
-              <Link href="/papers" className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+              <Link href="/papers" className="text-sm font-medium text-primary underline-offset-4 hover:underline">
                 All papers
               </Link>
             }
@@ -29,7 +29,7 @@ export default function Home() {
             <PapersTable limit={6} />
           </Sheet>
           <Sheet title="How a paper is made">
-            <ol className="grid list-decimal gap-2 pl-5 text-[15px] leading-relaxed marker:font-serif marker:text-muted-foreground">
+            <ol className="grid gap-3 text-sm leading-relaxed [counter-reset:step] [&>li]:relative [&>li]:pl-10 [&>li]:[counter-increment:step] [&>li]:before:absolute [&>li]:before:top-0.5 [&>li]:before:left-0 [&>li]:before:grid [&>li]:before:size-6 [&>li]:before:place-items-center [&>li]:before:rounded-full [&>li]:before:bg-accent [&>li]:before:text-xs [&>li]:before:font-semibold [&>li]:before:text-accent-foreground [&>li]:before:content-[counter(step)]">
               <li>The planner picks a topic, question type and difficulty for each of the 142 slots, using the four reference papers as the guide.</li>
               <li>Picture items and rule-based reasoning items (codes, series, syllogisms, blood relations) are built by code, so their answers are right by construction.</li>
               <li>Section writers draft the Physics, Chemistry, Maths, English and word-reasoning questions in parallel.</li>

@@ -1,16 +1,21 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import Link from "next/link";
+import { useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { NativeSelect } from "@/components/ui/native-select";
+import { useBrands } from "@/components/brands-list";
 import { useJobs } from "@/hooks/use-jobs";
 import { api } from "@/lib/api";
 import { LEVELS, MAX_RUNNING } from "@/lib/constants";
 import type { Level } from "@/lib/types";
 import { cn } from "@/lib/utils";
+
+const noSubscribe = () => () => {};
 
 export function NewPaperForm() {
   const router = useRouter();
@@ -19,6 +24,15 @@ export function NewPaperForm() {
   const [title, setTitle] = useState("");
   const [seed, setSeed] = useState("");
   const [headers, setHeaders] = useState(false);
+  const { data: brands } = useBrands();
+  const [picked, setBrandId] = useState<string | null>(null);
+  // Default to the last brand used on this computer (most setters print for one institute).
+  const remembered = useSyncExternalStore(
+    noSubscribe,
+    () => localStorage.getItem("brand_id") ?? "",
+    () => "",
+  );
+  const brandId = picked ?? (brands?.some((b) => b.id === remembered) ? remembered : "");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -36,7 +50,9 @@ export function NewPaperForm() {
         title: title.trim() || null,
         show_section_headers: headers,
         seed: seed ? Number(seed) : null,
+        brand_id: brandId || null,
       });
+      localStorage.setItem("brand_id", brandId);
       claim(job_id);
       refresh();
       router.push(`/runs/${job_id}`);
@@ -48,15 +64,15 @@ export function NewPaperForm() {
 
   return (
     <form onSubmit={submit} className="grid gap-6" noValidate>
-      <fieldset className="grid gap-2">
+      <fieldset className="grid gap-2.5">
         <legend className="mb-2 text-sm font-medium">Difficulty</legend>
         {LEVELS.map((l) => (
           <label
             key={l.id}
             className={cn(
-              "relative grid cursor-pointer grid-cols-[auto_1fr] items-start gap-x-3 rounded-sm border px-3 py-3 transition-colors",
+              "relative grid cursor-pointer grid-cols-[auto_1fr] items-start gap-x-3 rounded-lg border px-4 py-3 transition-colors",
               "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring",
-              level === l.id ? "border-foreground bg-background" : "hover:border-foreground/40",
+              level === l.id ? "border-primary/50 bg-accent/50" : "hover:border-primary/30 hover:bg-background",
             )}
           >
             <input
@@ -70,11 +86,11 @@ export function NewPaperForm() {
             <span
               aria-hidden
               className={cn(
-                "mt-0.5 grid size-4 place-items-center rounded-full border border-foreground/60",
-                level === l.id && "border-foreground",
+                "mt-0.5 grid size-4 place-items-center rounded-full border border-input bg-card",
+                level === l.id && "border-primary",
               )}
             >
-              {level === l.id && <span className="size-2 rounded-full bg-foreground" />}
+              {level === l.id && <span className="size-2 rounded-full bg-primary" />}
             </span>
             <span className="grid gap-0.5">
               <span className="font-medium">{l.label}</span>
@@ -117,6 +133,24 @@ export function NewPaperForm() {
         </p>
       </div>
 
+      <div className="grid gap-2">
+        <Label htmlFor="brand">Branding</Label>
+        <NativeSelect id="brand" value={brandId} onChange={(e) => setBrandId(e.target.value)} aria-describedby="brand-help">
+          <option value="">None</option>
+          {brands?.map((b) => (
+            <option key={b.id} value={b.id}>
+              {b.name}
+            </option>
+          ))}
+        </NativeSelect>
+        <p id="brand-help" className="text-sm text-muted-foreground">
+          Logo, header, footer and watermark.{" "}
+          <Link href={brandId ? `/brands/${brandId}` : "/brands/new"} className="underline-offset-4 hover:text-primary hover:underline">
+            {brandId ? "Edit this brand" : "Add a brand"}
+          </Link>
+        </p>
+      </div>
+
       <div className="flex items-start gap-3">
         <Checkbox id="headers" checked={headers} onCheckedChange={(v) => setHeaders(v === true)} className="mt-0.5" />
         <div className="grid gap-0.5">
@@ -126,7 +160,7 @@ export function NewPaperForm() {
       </div>
 
       <div className="grid gap-3">
-        <Button type="submit" size="lg" disabled={submitting || !config || !!noKey || full} className="h-11 w-full text-[15px]">
+        <Button type="submit" size="lg" disabled={submitting || !config || !!noKey || full} className="h-10 w-full rounded-lg">
           {submitting ? "Starting…" : "Generate paper"}
         </Button>
         {noKey && (

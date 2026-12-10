@@ -49,10 +49,7 @@ export function RunLog({ events, start }: { events: JobEvent[]; start: number })
             type="button"
             aria-pressed={filter === id}
             onClick={() => setFilter(id)}
-            className={cn(
-              "h-8 rounded-sm px-2.5 text-sm transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-              filter === id ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground",
-            )}
+            className="chip"
           >
             {label}
           </button>
@@ -88,7 +85,7 @@ export function RunLog({ events, start }: { events: JobEvent[]; start: number })
           else if (el.scrollTop < autoTop.current - 2) stick.current = false;
           if (stick.current !== following) setFollowing(stick.current);
         }}
-        className="h-[26rem] overflow-auto rounded-sm border bg-background/60 px-3 py-2 text-[13px] leading-relaxed focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+        className="h-[26rem] overflow-auto rounded-lg bg-background px-4 py-3 text-[13px] leading-relaxed focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
       >
         {lines.length === 0 && (
           <p className="py-6 text-center text-muted-foreground">

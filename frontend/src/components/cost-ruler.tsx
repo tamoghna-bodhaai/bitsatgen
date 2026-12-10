@@ -12,8 +12,8 @@ export function CostRuler({ cost, cap, className }: { cost: number; cap: number;
     <div className={cn("grid gap-1.5", className)}>
       <div className="flex items-baseline justify-between gap-3">
         <span className="text-sm text-muted-foreground">Spent</span>
-        <span className="text-sm tabular-nums">
-          <span className={cn("text-base font-medium", near && "text-destructive")}>{money(cost, 4)}</span>
+        <span className="text-sm">
+          <span className={cn("text-[15px] font-semibold", near && "text-destructive")}>{money(cost, 4)}</span>
           <span className="text-muted-foreground"> of {money(cap, 2)} cap</span>
         </span>
       </div>
@@ -24,12 +24,12 @@ export function CostRuler({ cost, cap, className }: { cost: number; cap: number;
         aria-valuemax={cap}
         aria-valuenow={Number(cost.toFixed(4))}
         aria-valuetext={`${money(cost, 4)} of ${money(cap, 2)}`}
-        className="relative h-7"
+        className="relative h-9"
       >
         {/* filled length */}
-        <div className="absolute inset-x-0 top-0 h-1.5 rounded-[1px] bg-muted" />
+        <div className="absolute inset-x-0 top-0 h-1.5 rounded-full bg-muted" />
         <div
-          className={cn("absolute top-0 left-0 h-1.5 rounded-[1px] transition-[width] duration-300", near ? "bg-destructive" : "bg-primary")}
+          className={cn("absolute top-0 left-0 h-1.5 rounded-full transition-[width] duration-300", near ? "bg-destructive" : "bg-primary/80")}
           style={{ width: `${pct}%` }}
         />
         {/* ticks */}
@@ -39,7 +39,7 @@ export function CostRuler({ cost, cap, className }: { cost: number; cap: number;
             <span
               key={c}
               aria-hidden
-              className={cn("absolute top-1.5 w-px", major ? "h-2.5 bg-foreground/70" : "h-1.5 bg-foreground/30")}
+              className={cn("absolute top-3 w-px", major ? "h-2 bg-foreground/45" : "h-1 bg-foreground/20")}
               style={{ left: `${(c / cents) * 100}%` }}
             />
           );
@@ -50,13 +50,13 @@ export function CostRuler({ cost, cap, className }: { cost: number; cap: number;
             <span
               key={c}
               aria-hidden
-              className="absolute top-4 hidden -translate-x-1/2 text-[10px] text-muted-foreground tabular-nums sm:block"
+              className="absolute top-[1.35rem] hidden -translate-x-1/2 text-[10px] text-muted-foreground sm:block"
               style={{ left: `${(c / cents) * 100}%` }}
             >
               {(c / 100).toFixed(2).replace(/^0/, "")}
             </span>
           ))}
-        <span aria-hidden className="absolute top-4 right-0 text-[10px] font-medium tabular-nums">cap</span>
+        <span aria-hidden className="absolute top-[1.35rem] right-0 text-[10px] font-medium">cap</span>
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FileText, Pause, Play, Square } from "lucide-react";
+import { FileText, Pause, Play, RotateCw, Square } from "lucide-react";
 import { useMemo, useState } from "react";
 import useSWR from "swr";
 import {
@@ -27,7 +27,7 @@ import { StatusMark } from "@/components/status-mark";
 import { useJobEvents, useNow } from "@/hooks/use-job-events";
 import { controlJob, useJobs } from "@/hooks/use-jobs";
 import { ApiError, fetcher } from "@/lib/api";
-import { ACTIVE, DEFAULT_CAP, LEVEL_LABEL } from "@/lib/constants";
+import { ACTIVE, DEFAULT_CAP, LEVEL_LABEL, RESUMABLE } from "@/lib/constants";
 import { dur, money } from "@/lib/format";
 import type { JobSummary } from "@/lib/types";
 
@@ -36,7 +36,7 @@ export function RunView({ id }: { id: string }) {
   const { data: job, error, mutate } = useSWR<JobSummary>(`/api/jobs/${id}`, fetcher, {
     refreshInterval: (j) => (j && !ACTIVE.includes(j.status) ? 0 : 2000),
   });
-  const run = useJobEvents(job || !error ? id : null);
+  const run = useJobEvents(job || !error ? id : null, job?.resumes ?? 0);
   const live = !!job && ACTIVE.includes(job.status) && !run.terminal;
   const ticking = live && job?.status === "running";
   const now = useNow(ticking);
@@ -81,8 +81,8 @@ export function RunView({ id }: { id: string }) {
   return (
     <div className="grid gap-6">
       <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="grid gap-2">
-          <h1 className="font-serif text-3xl font-medium tracking-tight sm:text-[2rem]">
+        <div className="grid gap-3">
+          <h1 className="text-[1.625rem] leading-tight font-semibold tracking-[-0.02em] sm:text-[1.875rem]">
             {job.title || `Paper ${id.slice(0, 6)}`}
           </h1>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-muted-foreground">
@@ -93,7 +93,9 @@ export function RunView({ id }: { id: string }) {
             {pausedFor >= 1 && <span className="tabular-nums">Paused {dur(pausedFor)}</span>}
           </div>
           {status === "interrupted" && (
-            <p className="text-sm text-destructive">The server stopped during this run, so it can&rsquo;t be resumed. Start a new paper instead.</p>
+            <p className="text-sm text-destructive">
+              The server stopped during this run. Resume it to keep the questions already accepted and write the rest.
+            </p>
           )}
         </div>
         <div className="flex flex-wrap gap-2">
@@ -107,6 +109,11 @@ export function RunView({ id }: { id: string }) {
               <Play aria-hidden /> Resume
             </Button>
           )}
+          {!live && RESUMABLE.includes(status) && (
+            <Button size="lg" disabled={busy} onClick={() => act("resume")}>
+              <RotateCw aria-hidden /> Resume run
+            </Button>
+          )}
           {live && (
             <AlertDialog>
               <AlertDialogTrigger asChild>
@@ -118,7 +125,7 @@ export function RunView({ id }: { id: string }) {
                 <AlertDialogHeader>
                   <AlertDialogTitle>Stop this run?</AlertDialogTitle>
                   <AlertDialogDescription>
-                    No paper is produced, and the {money(run.cost, 4)} spent so far isn&rsquo;t recovered. The log stays in the runs list.
+                    No paper is produced yet. The {money(run.cost, 4)} spent so far and the accepted questions are kept, so you can resume the run later.
                   </AlertDialogDescription>
                 </AlertDialogHeader>
                 <AlertDialogFooter>
@@ -150,7 +157,7 @@ export function RunView({ id }: { id: string }) {
       <Sheet
         title="Question ledger"
         aside={
-          <span className="text-sm text-muted-foreground tabular-nums">
+          <span className="text-sm text-muted-foreground">
             {c?.accepted ?? job.accepted} of {c?.total ?? job.total} accepted, {Math.round(overall)}% overall
           </span>
         }
@@ -177,8 +184,8 @@ export function RunSkeleton() {
         <Skeleton className="h-9 w-72" />
         <Skeleton className="h-4 w-96 max-w-full" />
       </div>
-      <Skeleton className="h-24 w-full" />
-      <Skeleton className="h-72 w-full" />
+      <Skeleton className="h-24 w-full rounded-2xl" />
+      <Skeleton className="h-72 w-full rounded-2xl" />
       <div className="grid gap-6 lg:grid-cols-[22rem_1fr]">
         <Skeleton className="h-80" />
         <Skeleton className="h-80" />

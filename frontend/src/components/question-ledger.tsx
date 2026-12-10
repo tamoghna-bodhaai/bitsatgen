@@ -126,12 +126,12 @@ export function QuestionLedger({
         })}
       </div>
 
-      <div aria-live="polite" className="min-h-12 rounded-sm border-t border-dashed pt-3 text-sm">
+      <div aria-live="polite" className="min-h-11 rounded-lg bg-background px-4 py-2.5 text-sm">
         {current && (
           <dl className="flex flex-wrap gap-x-6 gap-y-1">
             <div className="flex gap-1.5">
               <dt className="sr-only">Question</dt>
-              <dd className="font-serif text-base font-medium">
+              <dd className="font-semibold">
                 Q{current.number}
                 {current.bonus && <span className="text-muted-foreground"> (bonus)</span>}
               </dd>
@@ -152,10 +152,10 @@ export function QuestionLedger({
       </div>
 
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground">
-        <Legend className="border border-input bg-card">Not started</Legend>
+        <Legend className="bg-card ring-1 ring-input ring-inset">Not started</Legend>
         {live && <Legend className="bg-highlight">Being written or checked</Legend>}
-        <Legend className="bg-primary">Accepted</Legend>
-        {cells.some((c) => c.state === "built") && <Legend className="hatch bg-primary">Built by code</Legend>}
+        <Legend className="bg-primary/75">Accepted</Legend>
+        {cells.some((c) => c.state === "built") && <Legend className="hatch bg-primary/75">Built by code</Legend>}
         <Legend className="rounded-full border-2 border-destructive bg-card">Flagged for review</Legend>
         {caption && <span className="ml-auto">{caption}</span>}
       </div>
@@ -183,7 +183,7 @@ function Field({ label, value }: { label: string; value?: string }) {
 function Legend({ className, children }: { className: string; children: React.ReactNode }) {
   return (
     <span className="inline-flex items-center gap-1.5">
-      <span aria-hidden className={cn("size-3 rounded-[2px]", className)} />
+      <span aria-hidden className={cn("size-3 rounded-[3px]", className)} />
       {children}
     </span>
   );
@@ -222,16 +222,16 @@ function Cell({
       onClick={() => onActive(c.number)}
       onKeyDown={(e) => onKey(e, c.number)}
       className={cn(
-        "ink-fill relative grid size-6 place-items-center rounded-[2px] text-[10px] sm:size-7 sm:text-[11px] leading-none font-medium tabular-nums select-none",
+        "ink-fill relative grid size-6 place-items-center rounded-[4px] text-[10px] sm:size-[26px] sm:text-[10.5px] leading-none tabular-nums select-none",
         "focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-card focus-visible:outline-none",
-        show === "answer" && c.answer && c.state !== "pending" && "font-serif text-xs font-semibold sm:text-[13px]",
-        state === "pending" && "border border-input bg-card text-muted-foreground",
+        show === "answer" && c.answer && c.state !== "pending" && "text-xs font-semibold sm:text-[12px]",
+        state === "pending" && "bg-card text-muted-foreground ring-1 ring-input ring-inset",
         state === "writing" && "bg-highlight text-highlight-foreground",
-        state === "stalled" && "border border-dashed border-foreground/50 bg-card text-foreground",
-        state === "done" && "bg-primary text-primary-foreground",
-        state === "built" && "hatch bg-primary text-primary-foreground",
+        state === "stalled" && "border border-dashed border-foreground/40 bg-card text-foreground",
+        state === "done" && "bg-primary/75 text-primary-foreground",
+        state === "built" && "hatch bg-primary/75 text-primary-foreground",
         state === "flagged" && "rounded-full border-2 border-destructive bg-card text-destructive",
-        active && "outline outline-1 outline-offset-2 outline-foreground/40",
+        active && "outline-2 outline-offset-2 outline-primary/50",
       )}
     >
       {label}

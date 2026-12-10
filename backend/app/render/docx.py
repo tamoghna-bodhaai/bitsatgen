@@ -15,7 +15,8 @@ from docx.shared import Mm, Pt, RGBColor
 
 from ..figures.chem_rdkit import PLACEHOLDER, smiles_svg
 from ..figures.svg import labelled_row
-from ..models import LETTERS, Paper
+from ..models import LETTERS, Band, Brand, Paper
+from . import brand as branding
 from .html import VARIANTS, _escape_stars, option_layout
 
 _U = re.compile(r"<u>(.*?)</u>", re.S)
@@ -210,3 +211,206 @@ def write_docx(paper: Paper, variant: str, dest: Path) -> None:
         for p in doc.paragraphs[:3]:
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         doc.save(str(dest))
+    _apply_brand(dest, paper, variant)
+
+
+# ------------------------------------------------------------------ branding: header / footer / masthead / watermark
+_GREY = RGBColor(0x44, 0x44, 0x44)
+
+
+def _rgb(hex_: str) -> RGBColor:
+    return RGBColor.from_string(hex_.lstrip("#").upper())
+
+
+def _field(par, instr: str) -> None:
+    """A Word field (PAGE, NUMPAGES) that Word fills in when the page is laid out."""
+    fld = OxmlElement("w:fldSimple")
+    fld.set(qn("w:instr"), instr)
+    r = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), "15")
+    rpr.append(sz)
+    r.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = "1"
+    r.append(t)
+    fld.append(r)
+    par._p.append(fld)
+
+
+def _rule(par, side: str, color: str) -> None:
+    ppr = par._p.get_or_add_pPr()
+    bdr = OxmlElement("w:pBdr")
+    el = OxmlElement(f"w:{side}")
+    for k, v in (("val", "single"), ("sz", "4"), ("space", "4"), ("color", color.lstrip("#").upper())):
+        el.set(qn(f"w:{k}"), v)
+    bdr.append(el)
+    ppr.append(bdr)
+
+
+def _run(par, text: str, *, bold=False, color: RGBColor = _GREY, size: float = 7.5):
+    r = par.add_run(text)
+    r.font.name = "Times New Roman"
+    r.font.size = Pt(size)
+    r.font.bold = bold
+    r.font.color.rgb = color
+    return r
+
+
+def _slot(par, content: str, brand: Brand | None, band: Band, ctx: branding.Ctx, logo: bytes | None) -> None:
+    import io
+
+    accent = _rgb(brand.accent) if brand else _GREY
+    if content in branding.LOGO_SLOTS | branding.NAME_SLOTS | branding.TAGLINE_SLOTS:
+        name = brand.institute.strip() if brand and content in branding.NAME_SLOTS else ""
+        tag = brand.tagline.strip() if brand and content in branding.TAGLINE_SLOTS else ""
+        if content in branding.LOGO_SLOTS and logo:
+            par.add_run().add_picture(io.BytesIO(logo), height=Mm(7))
+            if name or tag:
+                _run(par, "  ")
+        if name:
+            _run(par, name, bold=True, color=accent)
+        if name and tag:
+            _run(par, "  ·  ", color=RGBColor(0x88, 0x88, 0x88))
+        if tag:
+            _run(par, tag)
+    elif content == "paper_title":
+        _run(par, ctx.title)
+    elif content == "variant":
+        _run(par, ctx.variant_title)
+    elif content == "custom":
+        _run(par, band.custom_text)
+    elif content == "date":
+        _run(par, ctx.date)
+    elif content == "page":
+        _run(par, "Page ")
+        _field(par, "PAGE")
+        _run(par, " / ")
+        _field(par, "NUMPAGES")
+
+
+def _band(par, band: Band, brand: Brand | None, ctx: branding.Ctx, logo: bytes | None, width, where: str) -> None:
+    """Left / centre / right in one paragraph, split by a centre tab and a right tab (the standard Word layout)."""
+    from docx.enum.text import WD_TAB_ALIGNMENT
+
+    par.text = ""
+    stops = par.paragraph_format.tab_stops
+    stops.add_tab_stop(int(width / 2), WD_TAB_ALIGNMENT.CENTER)
+    stops.add_tab_stop(int(width), WD_TAB_ALIGNMENT.RIGHT)
+    for i, content in enumerate(band.slots()):
+        if i:
+            _run(par, "\t")
+        _slot(par, content, brand, band, ctx, logo)
+    if band.rule:
+        _rule(par, "bottom" if where == "header" else "top", brand.accent if brand else "#444444")
+
+
+def _watermark(par, png: bytes, shape_id: int) -> None:
+    """Page-sized picture anchored in the header, centred on the page, behind the text."""
+    import io
+
+    from docx.oxml import parse_xml
+    from docx.oxml.ns import nsdecls
+
+    run = par.add_run()
+    run.add_picture(io.BytesIO(png), width=Mm(210), height=Mm(297))
+    inline = run._r.xpath(".//wp:inline")[0]
+    ext = inline.find(qn("wp:extent"))
+    anchor = parse_xml(
+        f'<wp:anchor {nsdecls("wp", "a", "pic", "r")} distT="0" distB="0" distL="0" distR="0" simplePos="0" '
+        'relativeHeight="0" behindDoc="1" locked="1" layoutInCell="1" allowOverlap="1">'
+        '<wp:simplePos x="0" y="0"/>'
+        '<wp:positionH relativeFrom="page"><wp:align>center</wp:align></wp:positionH>'
+        '<wp:positionV relativeFrom="page"><wp:align>center</wp:align></wp:positionV>'
+        f'<wp:extent cx="{ext.get("cx")}" cy="{ext.get("cy")}"/>'
+        '<wp:effectExtent l="0" t="0" r="0" b="0"/><wp:wrapNone/>'
+        f'<wp:docPr id="{shape_id}" name="Watermark {shape_id}"/><wp:cNvGraphicFramePr/></wp:anchor>'
+    )
+    anchor.append(inline.find(qn("a:graphic")))
+    inline.getparent().replace(inline, anchor)
+
+
+def _masthead(doc, brand: Brand, logo: bytes | None, width) -> None:
+    """Institute block before the title: logo left/right of the name (borderless table) or centred above it."""
+    import io
+
+    if brand.masthead == "none" or not (brand.institute or logo):
+        return
+    from docx.text.paragraph import Paragraph
+
+    first = doc.paragraphs[0]._p
+    accent = _rgb(brand.accent)
+
+    def new_par() -> Paragraph:
+        """An empty paragraph inserted before the title."""
+        el = OxmlElement("w:p")
+        first.addprevious(el)
+        return Paragraph(el, doc.paragraphs[0]._parent)
+    if brand.masthead == "text_only":
+        logo = None
+
+    def text_into(cell_par, align):
+        cell_par.alignment = align
+        if brand.institute:
+            _run(cell_par, brand.institute, bold=True, color=accent, size=15)
+        if brand.tagline:
+            cell_par.add_run().add_break()
+            _run(cell_par, brand.tagline, color=RGBColor(0x33, 0x33, 0x33), size=9.5)
+
+    if brand.masthead in ("logo_left", "logo_right") and logo:
+        table = doc.add_table(rows=1, cols=2)
+        table.autofit = False
+        logo_w, text_w = Mm(32), int(width) - Mm(32)
+        left_is_logo = brand.masthead == "logo_left"
+        cells = table.rows[0].cells
+        lc, tc = (cells[0], cells[1]) if left_is_logo else (cells[1], cells[0])
+        lc.width, tc.width = logo_w, text_w
+        lp = lc.paragraphs[0]
+        lp.alignment = WD_ALIGN_PARAGRAPH.LEFT if left_is_logo else WD_ALIGN_PARAGRAPH.RIGHT
+        lp.add_run().add_picture(io.BytesIO(logo), height=Mm(15))
+        text_into(tc.paragraphs[0], WD_ALIGN_PARAGRAPH.LEFT if left_is_logo else WD_ALIGN_PARAGRAPH.RIGHT)
+        from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
+
+        for c in cells:
+            c.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
+        first.addprevious(table._tbl)
+        _rule(new_par(), "top", brand.accent)  # rule under the table, above the title
+        return
+    if logo:
+        lp = new_par()
+        lp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        lp.add_run().add_picture(io.BytesIO(logo), height=Mm(15))
+    tp = new_par()
+    text_into(tp, WD_ALIGN_PARAGRAPH.CENTER)
+    _rule(tp, "bottom", brand.accent)
+
+
+def _apply_brand(dest: Path, paper: Paper, variant: str) -> None:
+    brand = paper.brand
+    ctx = branding.make_ctx(paper, VARIANTS[variant])
+    doc = Document(str(dest))
+    logo = branding.logo_png(brand)
+    sec = doc.sections[0]
+    try:
+        width = sec.page_width - sec.left_margin - sec.right_margin
+    except TypeError:  # pandoc's answer-key section carries no page size: A4 with 12 mm margins
+        width = Mm(186)
+    header = brand.header if brand else branding.PLAIN_HEADER
+    footer = brand.footer if brand else branding.PLAIN_FOOTER
+    wm = branding.watermark_png(brand)
+    # Each section (one-column title block, two-column body) gets its own copy: LibreOffice drops anchored
+    # pictures from a header that is only linked to the previous section's.
+    for i, s in enumerate(doc.sections):
+        s.header.is_linked_to_previous = False
+        s.footer.is_linked_to_previous = False
+        hp = s.header.paragraphs[0]
+        if not header.empty:
+            _band(hp, header, brand, ctx, logo, width, "header")
+        if not footer.empty:
+            _band(s.footer.paragraphs[0], footer, brand, ctx, logo, width, "footer")
+        if wm:
+            _watermark(hp, wm, 4242 + i)
+    if brand:
+        _masthead(doc, brand, logo, width)
+    doc.save(str(dest))

@@ -44,7 +44,7 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
   const stageStart: Record<string, number> = {};
   const slots = new Map<number, Slot>();
   const accepted = new Map<SectionId, number[]>();
-  const flagged = new Set<number>();
+  const flagged = new Map<SectionId, number[]>();
   const touched = new Set<number>();
   const troubles = new Map<number, number>();
   let stage = "";
@@ -63,6 +63,11 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
     if (e.cost !== undefined) cost = e.cost;
     switch (e.type) {
       case "plan":
+        // A plan starts the run, or a resume of it: question states start again from what it reports next.
+        accepted.clear();
+        flagged.clear();
+        touched.clear();
+        troubles.clear();
         for (const s of e.slots ?? []) slots.set(s.number, s);
         break;
       case "progress":
@@ -70,7 +75,7 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
         progress[e.section] = { done: e.done ?? 0, total: (e as { total?: number }).total ?? 0 };
         if (e.numbers) accepted.set(e.section, e.numbers);
         else accepted.set(e.section, sectionNumbers(e.section, slots).slice(0, e.done ?? 0)); // runs before the ledger existed
-        for (const n of e.flagged_numbers ?? []) flagged.add(n);
+        flagged.set(e.section, e.flagged_numbers ?? []);
         break;
       case "stage":
         if (e.stage) {
@@ -99,6 +104,7 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
       pausedAt = 0;
     }
     if (TERMINAL_EVENTS.includes(e.type)) terminal = e;
+    if (e.type === "resumed") terminal = null; // a run picked up again after it stopped is live once more
     if (e.type === "done") {
       stage = "done";
       if (e.ts) stageStart.done = e.ts;
@@ -107,9 +113,10 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
 
   const questions = new Map<number, QuestionState>();
   const acceptedSet = new Set([...accepted.values()].flat());
+  const flaggedSet = new Set([...flagged.values()].flat());
   // A question mentioned in the log but not yet accepted is being drafted, checked or rewritten.
   for (const n of touched) questions.set(n, "writing");
-  for (const n of acceptedSet) questions.set(n, flagged.has(n) ? "flagged" : "done");
+  for (const n of acceptedSet) questions.set(n, flaggedSet.has(n) ? "flagged" : "done");
 
   return { stage, stageStart, cost, counters, progress, render, start, end, pausedTotal, pausedAt, slots, questions, troubles, terminal };
 }
@@ -117,7 +124,7 @@ export function reduceEvents(events: JobEvent[]): Omit<RunState, "events" | "con
 /** Streams a job's events over SSE; the server replays everything since the job started. */
 const NO_EVENTS: JobEvent[] = [];
 
-export function useJobEvents(jobId: string | null): RunState {
+export function useJobEvents(jobId: string | null, epoch = 0): RunState {
   // Events are kept with the id they belong to, so switching runs never shows the previous run's log.
   const [stream, setStream] = useState<{ id: string | null; events: JobEvent[] }>({ id: null, events: NO_EVENTS });
   const [connected, setConnected] = useState(false);
@@ -152,7 +159,8 @@ export function useJobEvents(jobId: string | null): RunState {
       // A remount (e.g. React strict mode) replays from the start; drop what we had.
       setStream({ id: null, events: NO_EVENTS });
     };
-  }, [jobId]);
+    // epoch changes when a stopped run is resumed: the old stream has ended, so replay from the start.
+  }, [jobId, epoch]);
 
   const events = stream.id === jobId ? stream.events : NO_EVENTS;
   const derived = useMemo(() => reduceEvents(events), [events]);

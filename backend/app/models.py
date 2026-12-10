@@ -83,11 +83,81 @@ class Question(BaseModel):
         return LETTERS[self.answer]
 
 
+# ------------------------------------------------------------------ institute branding
+SlotContent = Literal["none", "logo", "institute", "logo_institute", "tagline", "institute_tagline",
+                      "logo_institute_tagline", "paper_title", "variant", "custom", "page", "date"]
+Masthead = Literal["none", "logo_left", "logo_center", "logo_right", "text_only"]
+_LOGO = re.compile(r"^data:image/(png|jpeg|webp|svg\+xml);base64,[A-Za-z0-9+/=\s]+$")
+_HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
+MAX_LOGO_CHARS = 2_000_000  # ~1.5 MB image as base64
+
+
+class Band(BaseModel):
+    """A running header or footer: the three standard alignment positions."""
+
+    left: SlotContent = "none"
+    center: SlotContent = "none"
+    right: SlotContent = "none"
+    custom_text: str = Field("", max_length=120)  # printed by any slot set to "custom"
+    rule: bool = True  # hairline between the band and the body
+
+    def slots(self) -> list[SlotContent]:
+        return [self.left, self.center, self.right]
+
+    @property
+    def empty(self) -> bool:
+        return all(s == "none" for s in self.slots())
+
+
+class Watermark(BaseModel):
+    kind: Literal["none", "text", "logo"] = "none"
+    text: str = Field("", max_length=60)
+    placement: Literal["diagonal", "horizontal", "tiled"] = "diagonal"
+    opacity: float = Field(0.08, ge=0.02, le=0.3)
+    size: Literal["small", "medium", "large"] = "medium"
+
+
+class Brand(BaseModel):
+    """An institute's branding: first-page masthead, running header/footer, watermark."""
+
+    id: str = ""
+    name: str = Field(min_length=1, max_length=80)  # label shown in pickers
+    institute: str = Field("", max_length=120)
+    tagline: str = Field("", max_length=160)  # address, "Mock Test Series 2027", ...
+    logo: str | None = None  # data URL
+    template: str = "classic_center"
+    masthead: Masthead = "logo_center"
+    header: Band = Field(default_factory=Band)
+    footer: Band = Field(default_factory=Band)
+    watermark: Watermark = Field(default_factory=Watermark)
+    accent: str = "#111111"
+    updated_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+    @field_validator("logo")
+    @classmethod
+    def _check_logo(cls, v):
+        if v in (None, ""):
+            return None
+        if len(v) > MAX_LOGO_CHARS:
+            raise ValueError("logo is larger than 1.5 MB")
+        if not _LOGO.match(v):
+            raise ValueError("logo must be a PNG, JPEG, WebP or SVG image")
+        return v
+
+    @field_validator("accent")
+    @classmethod
+    def _check_accent(cls, v):
+        if not _HEX.match(v):
+            raise ValueError("accent must be a colour like #1f2937")
+        return v.lower()
+
+
 class GenerationRequest(BaseModel):
     level: Level = "reference"
     title: str | None = None  # e.g. "BITSAT Practice Paper 2027 – Set 1"
     show_section_headers: bool = False
     seed: int | None = None
+    brand_id: str | None = None
 
 
 class Paper(BaseModel):
@@ -100,3 +170,4 @@ class Paper(BaseModel):
     questions: list[Question]
     cost_usd: float = 0.0
     stats: dict = Field(default_factory=dict)
+    brand: Brand | None = None  # snapshot: editing or deleting the saved brand doesn't change this paper

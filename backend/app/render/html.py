@@ -11,6 +11,7 @@ from mdit_py_plugins.dollarmath import dollarmath_plugin
 from .. import config
 from ..figures.chem_rdkit import PLACEHOLDER, smiles_svg
 from ..models import LETTERS, SECTION_TITLES, Paper, Question
+from . import brand as branding
 
 VARIANTS = {
     "question_paper": "Question Paper",
@@ -133,8 +134,18 @@ def build_context(paper: Paper, variant: str, katex_base: str | None = None) -> 
                 "solution": md(q.solution),
             }
         )
+    ctx = branding.make_ctx(paper, VARIANTS[variant])
+    b = paper.brand
+    screen = katex_base is not None  # browser preview: print header/footer templates don't show on screen
     return {
         "paper": paper,
+        "brand": {
+            "masthead": branding.masthead_html(b),
+            # print: stamped onto every PDF page afterwards (render/pdf.py); a fixed layer only repeats on screen
+            "watermark": branding.watermark_svg(b) if screen else "",
+            "header": branding.band_html(b.header if b else branding.PLAIN_HEADER, b, ctx, False, "header") if screen else "",
+            "footer": branding.band_html(b.footer if b else branding.PLAIN_FOOTER, b, ctx, False, "footer") if screen else "",
+        },
         "variant": variant,
         "variant_title": VARIANTS[variant],
         "items": items,

@@ -13,11 +13,11 @@ export function PipelineCounters({ c, render }: { c: Counters | null; render: { 
     ["Files rendered", <>{render.done} <span className="text-muted-foreground">of {render.total}</span></>],
   ];
   return (
-    <dl className="grid gap-y-2 text-sm">
+    <dl className="grid gap-y-2.5 text-sm">
       {rows.map(([label, value]) => (
         <div key={label} className="flex items-baseline gap-2">
           <dt className="text-muted-foreground">{label}</dt>
-          <span aria-hidden className="mb-1 flex-1 border-b border-dotted border-foreground/30" />
+          <span aria-hidden className="mb-1 flex-1 border-b border-dotted border-foreground/20" />
           <dd className="font-medium tabular-nums">{value}</dd>
         </div>
       ))}

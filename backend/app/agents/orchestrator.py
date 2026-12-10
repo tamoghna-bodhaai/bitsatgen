@@ -22,6 +22,7 @@ from .verifier import SolverAgent, Verdict
 from .writer import SectionWriterAgent
 
 Emit = Callable[[dict], Awaitable[None] | None]
+CHECKPOINT_EVERY_S = 3.0
 SECTION_ORDER = ["physics", "chemistry", "english", "reasoning", "mathematics"]
 
 
@@ -30,8 +31,16 @@ class GenerationFailed(RuntimeError):
 
 
 class Orchestrator:
-    def __init__(self, store: Store, emit: Emit, client: OpenRouterClient | None = None):
+    def __init__(self, store: Store, emit: Emit, client: OpenRouterClient | None = None,
+                 checkpoint: dict | None = None, on_checkpoint: Callable[[dict], None] | None = None):
+        """checkpoint: state saved by an earlier attempt at this run (checkpoint_state()); its plan and accepted
+        questions are kept and only the missing slots are produced. on_checkpoint receives the state as it changes."""
         self.store = store
+        self._restore = checkpoint
+        self._on_checkpoint = on_checkpoint
+        self._saved_at = 0.0
+        self.seed: int | None = None
+        self.slots: list[SlotSpec] | None = None
         self._emit_cb = emit
         self.ledger = client.ledger if client else CostLedger()
         self.client = client
@@ -105,36 +114,93 @@ class Orchestrator:
             "flagged": sum(1 for q in self.results.values() if q.verified is False),
         })
 
+    # ------------------------------------------------------------------ checkpoints
+    def checkpoint_state(self) -> dict | None:
+        """Everything needed to pick the run up again: the plan, the accepted questions and the running tallies."""
+        if self.slots is None:
+            return None
+        return {
+            "version": 1, "seed": self.seed, "slots": [s.model_dump() for s in self.slots],
+            "results": [q.model_dump(mode="json") for q in self.results.values()],
+            "stats": dict(self.stats), "reasons": dict(self.reasons), "flags": dict(self.flags),
+            "difficulty_check": dict(self.difficulty_check),
+            "figure_notes": {str(k): v for k, v in self.figure_notes.items()},
+            "llm": self.ledger.summary(),
+        }
+
+    def save_checkpoint(self, force: bool = False) -> None:
+        if not self._on_checkpoint or (not force and time.time() - self._saved_at < CHECKPOINT_EVERY_S):
+            return
+        state = self.checkpoint_state()
+        if state is None:
+            return
+        self._saved_at = time.time()
+        try:
+            self._on_checkpoint(state)
+        except Exception:  # bookkeeping must never break a generation
+            import traceback
+            traceback.print_exc()
+
+    def _load_checkpoint(self, cp: dict, paper_id: str) -> None:
+        self.seed = cp["seed"]
+        self.slots = [SlotSpec.model_validate(d) for d in cp["slots"]]
+        results = {q.number: q for q in (Question.model_validate(d) for d in cp.get("results", []))}
+        # A passage group is written and accepted as a whole: drop one caught half-accepted.
+        for g in {s.group for s in self.slots if s.group}:
+            members = [s.number for s in self.slots if s.group == g]
+            if not all(n in results for n in members):
+                for n in members:
+                    results.pop(n, None)
+        for q in results.values():
+            self._accept(q, paper_id)
+        self.stats.update(cp.get("stats", {}))
+        self.reasons.update(cp.get("reasons", {}))
+        self.flags.update(cp.get("flags", {}))
+        self.difficulty_check.update(cp.get("difficulty_check", {}))
+        self.figure_notes.update({int(k): v for k, v in cp.get("figure_notes", {}).items()})
+
     # ------------------------------------------------------------------ pipeline
     async def run(self, req: GenerationRequest, paper_id: str) -> Paper:
-        seed = req.seed if req.seed is not None else secrets.randbelow(2**31)
-        rng = random.Random(seed)
         own_client = self.client is None
         if own_client:
             self.client = OpenRouterClient(self.ledger)
         self.figures = FigureAgent(self.client)
         try:
-            await self.emit({"type": "stage", "stage": "planning", "message": f"Planning 142 slots (level={req.level}, seed={seed})"})
             self.level = req.level
-            # Rotate sub-topics away from the last papers, and show the writer what was already asked.
-            slots = planner.plan(req.level, seed, self.store.recent_subtopics(3))
             self.past = self.store.past_stems(8)
+            if self._restore:
+                self._load_checkpoint(self._restore, paper_id)
+                seed, slots = self.seed, self.slots
+                rng = random.Random(secrets.randbelow(2**31))  # fresh draws for the slots still to write
+                await self.emit({"type": "stage", "stage": "planning", "message": f"Resuming: kept the plan (seed={seed}) "
+                                 f"and {len(self.results)} of {len(slots)} accepted questions"})
+            else:
+                seed = req.seed if req.seed is not None else secrets.randbelow(2**31)
+                rng = random.Random(seed)
+                await self.emit({"type": "stage", "stage": "planning", "message": f"Planning 142 slots (level={req.level}, seed={seed})"})
+                # Rotate sub-topics away from the last papers, and show the writer what was already asked.
+                slots = planner.plan(req.level, seed, self.store.recent_subtopics(3))
+                self.seed, self.slots = seed, slots
             for sec in SECTION_ORDER:
                 n = sum(1 for s in slots if s.section == sec)
                 self.progress[sec] = [0, n]
             await self.emit({"type": "plan", "slots": [s.model_dump(include={"number", "section", "topic", "qtype", "difficulty", "bonus"}) for s in slots]})
+            self.save_checkpoint(force=True)
 
             # LR engine: picture items and rule-based text items built by code (no LLM cost, keys correct by construction).
             await self.emit({"type": "stage", "stage": "figures", "message": "Drawing figure-based reasoning items"})
             recent = self.store.recent_subtopics(3)
-            for s in slots:
-                if s.generator:
-                    self.results[s.number] = self._figure_question(s, rng.randrange(2**31), recent)
-            nfig = sum(1 for s in slots if s.generator)
-            npic = sum(1 for s in slots if s.generator in PICTURE_GENERATORS)
-            await self.log("figure", f"Built {nfig} reasoning items by code ({npic} picture items, {nfig - npic} text "
-                           "items: coding, series, syllogisms, ...); answers correct by construction")
-            await self._section_progress("reasoning")
+            todo = [s for s in slots if s.generator and s.number not in self.results]
+            for s in todo:
+                self.results[s.number] = self._figure_question(s, rng.randrange(2**31), recent)
+            nfig = len(todo)
+            npic = sum(1 for s in todo if s.generator in PICTURE_GENERATORS)
+            if nfig:
+                await self.log("figure", f"Built {nfig} reasoning items by code ({npic} picture items, {nfig - npic} text "
+                               "items: coding, series, syllogisms, ...); answers correct by construction")
+            for sec in SECTION_ORDER:  # every section's ledger starts from what is already accepted (all but LR: none)
+                await self._section_progress(sec)
+            self.save_checkpoint(force=True)
 
             critic = CriticAgent(self.store, paper_id)
             solver = SolverAgent(self.client)
@@ -143,7 +209,7 @@ class Orchestrator:
             tasks = []
             recent_anchors = self.store.recent_anchors(3)
             for sec in SECTION_ORDER:
-                sec_slots = [s for s in slots if s.section == sec and not s.generator]
+                sec_slots = [s for s in slots if s.section == sec and not s.generator and s.number not in self.results]
                 if not sec_slots:
                     continue
                 writer = SectionWriterAgent(self.client, sec, req.level, random.Random(rng.randrange(2**31)),
@@ -568,3 +634,4 @@ class Orchestrator:
     def _accept(self, q: Question, paper_id: str) -> None:
         self.results[q.number] = q
         self.store.reserve(f"{paper_id}:{q.number}", q.stem)
+        self.save_checkpoint()

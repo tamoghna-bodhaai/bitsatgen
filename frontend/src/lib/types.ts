@@ -69,6 +69,8 @@ export interface JobSummary {
   paused_at?: number | null;
   paused_total?: number;
   active_s?: number;
+  /** Times the run was picked up again after it stopped (reconnects the event stream). */
+  resumes?: number;
 }
 
 export interface Stats {
@@ -104,4 +106,74 @@ export interface PaperMeta {
 export interface PaperDetail extends PaperMeta {
   seed: number;
   questions?: PaperQuestion[];
+  brand?: { id: string; name: string } | null;
+  rendering?: boolean;
+  rendered_at?: number | null;
+  render_error?: string | null;
+}
+
+export type SlotContent =
+  | "none"
+  | "logo"
+  | "institute"
+  | "logo_institute"
+  | "tagline"
+  | "institute_tagline"
+  | "logo_institute_tagline"
+  | "paper_title"
+  | "variant"
+  | "custom"
+  | "page"
+  | "date";
+export type MastheadMode = "none" | "logo_left" | "logo_center" | "logo_right" | "text_only";
+
+/** A running header or footer: the three standard alignment positions. */
+export interface Band {
+  left: SlotContent;
+  center: SlotContent;
+  right: SlotContent;
+  custom_text: string;
+  rule: boolean;
+}
+
+export interface Watermark {
+  kind: "none" | "text" | "logo";
+  text: string;
+  placement: "diagonal" | "horizontal" | "tiled";
+  opacity: number;
+  size: "small" | "medium" | "large";
+}
+
+export interface Brand {
+  id: string;
+  name: string;
+  institute: string;
+  tagline: string;
+  logo: string | null;
+  template: string;
+  masthead: MastheadMode;
+  header: Band;
+  footer: Band;
+  watermark: Watermark;
+  accent: string;
+  updated_at: string;
+}
+
+/** /api/brands lists brands without their logo bytes. */
+export type BrandSummary = Omit<Brand, "logo"> & { has_logo: boolean };
+
+export interface BrandTemplate {
+  id: string;
+  label: string;
+  description: string;
+  masthead: MastheadMode;
+  header: Band;
+  footer: Band;
+  watermark: Partial<Watermark>;
+}
+
+export interface BrandCatalogue {
+  templates: BrandTemplate[];
+  slots: { id: SlotContent; label: string }[];
+  mastheads: { id: MastheadMode; label: string }[];
 }

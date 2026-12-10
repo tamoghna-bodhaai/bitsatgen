@@ -4,7 +4,7 @@ import Link from "next/link";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef } from "react";
 import useSWR from "swr";
 import { toast } from "sonner";
-import { api, fetcher } from "@/lib/api";
+import { api, fetcher, listFetcher } from "@/lib/api";
 import type { Config, JobSummary } from "@/lib/types";
 
 interface JobsContext {
@@ -24,7 +24,7 @@ const Ctx = createContext<JobsContext | null>(null);
  * A newly seen run is announced with a toast rather than taking over the screen.
  */
 export function JobsProvider({ children }: { children: React.ReactNode }) {
-  const { data: jobs, error: jobsError, mutate } = useSWR<JobSummary[]>("/api/jobs", fetcher, {
+  const { data: jobs, error: jobsError, mutate } = useSWR<JobSummary[]>("/api/jobs", listFetcher, {
     refreshInterval: 3000,
     keepPreviousData: true,
   });

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans, IBM_Plex_Serif } from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
 import { Suspense } from "react";
 import { AppHeader } from "@/components/app-header";
 import { Toaster } from "@/components/ui/sonner";
@@ -7,17 +7,9 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { JobsProvider } from "@/hooks/use-jobs";
 import "./globals.css";
 
-const plexSans = IBM_Plex_Sans({
-  variable: "--font-plex-sans",
+const grotesk = Hanken_Grotesk({
+  variable: "--font-grotesk",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
-const plexSerif = IBM_Plex_Serif({
-  variable: "--font-plex-serif",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -27,14 +19,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${plexSans.variable} ${plexSerif.variable} h-full antialiased`}>
-      <body className="graph-paper flex min-h-full flex-col">
+    <html lang="en" className={`${grotesk.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-background">
         <JobsProvider>
           <TooltipProvider>
-            <Suspense fallback={<div className="h-16 border-b bg-background" />}>
+            <Suspense fallback={<div className="h-16 border-b bg-card" />}>
               <AppHeader />
             </Suspense>
-            <main className="mx-auto w-full max-w-[84rem] flex-1 px-4 pt-8 pb-16 md:px-6 lg:px-8">{children}</main>
+            <main className="mx-auto w-full max-w-[84rem] flex-1 px-4 pt-10 pb-20 md:px-6 lg:px-8">{children}</main>
           </TooltipProvider>
           <Toaster position="bottom-right" />
         </JobsProvider>

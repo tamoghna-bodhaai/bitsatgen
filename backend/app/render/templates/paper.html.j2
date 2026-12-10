@@ -51,9 +51,30 @@
   table.key td { border: 1px solid #444; padding: 4px 2px; text-align: center; width: 10%; }
   table.key td b { display: inline-block; min-width: 2.2em; }
   .footnote { font-size: 8.5pt; color: #444; margin-top: 10px; }
+  /* institute branding */
+  .bm { display: flex; align-items: center; gap: 4mm; padding: 0 0 3mm; margin-bottom: 3mm;
+        border-bottom: 1.5px solid var(--accent); color: var(--accent); }
+  .bm-logo { height: 16mm; width: auto; max-width: 45mm; object-fit: contain; flex: none; }
+  .bm-inst { font-size: 16pt; font-weight: bold; line-height: 1.15; }
+  .bm-tag { font-size: 9.5pt; color: #333; margin-top: 1px; }
+  .bm-logo_left { text-align: left; }
+  .bm-logo_right { flex-direction: row-reverse; text-align: right; }
+  .bm-logo_center { flex-direction: column; text-align: center; gap: 2mm; }
+  .bm-text_only { justify-content: center; text-align: center; }
+  .bm + .masthead { border-top: 0; }
+  .wm { position: fixed; inset: 0; z-index: -1; pointer-events: none; display: flex; align-items: center;
+        justify-content: center; }
+  .wm svg { width: 100%; height: 100%; }
+  .brand-band { font-size: 7.5pt; color: #444; }
+  .brand-band img { max-height: 7mm; }
+  .brand-header { margin-bottom: 4mm; }
+  .brand-footer { margin-top: 6mm; }
 </style>
 </head>
 <body>
+{% if brand.watermark %}<div class="wm" aria-hidden="true">{{ brand.watermark | safe }}</div>{% endif %}
+{% if brand.header %}{{ brand.header | safe }}{% endif %}
+{% if brand.masthead %}{{ brand.masthead | safe }}{% endif %}
 <div class="masthead">
   <h1>{{ paper.title }}</h1>
   <div class="sub">{{ variant_title }}</div>
@@ -100,6 +121,7 @@
 {% endfor %}
 </div>
 {% endif %}
+{% if brand.footer %}{{ brand.footer | safe }}{% endif %}
 
 <script src="{{ katex }}/katex.min.js"></script>
 <script src="{{ katex }}/mhchem.min.js"></script>

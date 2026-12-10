@@ -29,13 +29,17 @@ export function StageTimeline({
             <div className="grid min-w-0 gap-0.5">
               <span
                 className={cn(
-                  "inline-flex w-fit items-center gap-1 text-sm",
+                  "inline-flex w-fit items-center gap-1.5 text-sm",
                   past && "text-foreground",
                   current && (live ? "highlighter px-1 font-medium" : "font-medium underline decoration-dashed underline-offset-4"),
                   !past && !current && "text-muted-foreground",
                 )}
               >
-                {past && s.id !== "done" && <Check aria-hidden className="size-3.5 text-success" strokeWidth={3} />}
+                {past && s.id !== "done" && (
+                  <span aria-hidden className="grid size-4 place-items-center rounded-full bg-success/15 text-success">
+                    <Check className="size-2.5" strokeWidth={3.5} />
+                  </span>
+                )}
                 {s.label}
                 {past && <span className="sr-only">(done)</span>}
               </span>
@@ -44,7 +48,7 @@ export function StageTimeline({
               </span>
             </div>
             {i < STAGES.length - 1 && (
-              <span aria-hidden className={cn("mx-3 mt-2.5 hidden h-px flex-1 sm:block", past ? "bg-foreground/60" : "bg-border")} />
+              <span aria-hidden className={cn("mx-3 mt-2.5 hidden h-px flex-1 sm:block", past ? "bg-success/30" : "bg-border")} />
             )}
           </li>
         );

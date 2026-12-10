@@ -43,6 +43,8 @@ export const STATUS_LABEL: Record<JobStatus, string> = {
 };
 
 export const ACTIVE: JobStatus[] = ["running", "paused"];
+/** Runs cut short that can be picked up again from where they stopped. */
+export const RESUMABLE: JobStatus[] = ["interrupted", "error", "cancelled"];
 export const TERMINAL_EVENTS = ["done", "error", "cancelled"];
 export const MAX_RUNNING = 3;
 export const DEFAULT_CAP = 0.38;
