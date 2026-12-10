@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>bitsat p8 – Answer Key</title>
+<link rel="stylesheet" href="file:///home/excel/Desktop/bitsatgen/backend/app/render/static/katex/katex.min.css">
+<style>
+  @page { size: A4; margin: 14mm 11mm 14mm 11mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; font-size: 10.6pt;
+         line-height: 1.38; color: #111; margin: 0; }
+  .masthead { text-align: center; border-top: 1px solid #222; border-bottom: 1px solid #222; padding: 5px 0 4px;
+              margin-bottom: 4px; }
+  .masthead h1 { font-size: 15pt; margin: 0; font-weight: bold; }
+  .masthead .sub { font-size: 9.5pt; margin-top: 2px; }
+  .meta { display: flex; justify-content: space-between; font-size: 8.8pt; border-bottom: 1px solid #222;
+          padding: 2px 0 4px; margin-bottom: 8px; }
+  .cols { column-count: 2; column-gap: 8mm; column-rule: 1px solid #333; column-fill: auto; }
+  .q { break-inside: avoid-column; margin: 0 0 11px 0; }
+  .q.long { break-inside: auto; }
+  .qhead { display: flex; gap: 6px; }
+  .qnum { font-weight: bold; min-width: 2.1em; text-align: right; flex: none; }
+  .qbody { flex: 1; min-width: 0; overflow-wrap: break-word; }
+  .qbody p { margin: 0 0 4px 0; text-align: justify; }
+  .qbody table { border-collapse: collapse; margin: 4px 0; font-size: 10pt; }
+  .qbody th, .qbody td { border: 1px solid #555; padding: 2px 6px; vertical-align: top; }
+  .figure { text-align: center; margin: 4px 0; }
+  .figure svg { max-width: 100%; height: auto; }
+  .opts { display: grid; gap: 3px 10px; margin: 4px 0 2px 0; }
+  .opts.c4 { grid-template-columns: repeat(4, max-content); justify-content: start; column-gap: 18px; }
+  .opts.c2 { grid-template-columns: 1fr 1fr; }
+  .opts.c1 { grid-template-columns: 1fr; }
+  .opt { display: flex; gap: 4px; align-items: baseline; }
+  .opt .l { flex: none; }
+  .opt.fig { align-items: flex-start; }
+  .opt.fig svg { max-width: 100%; height: auto; }
+  .chem svg { vertical-align: middle; }
+  .section-h { column-span: all; text-align: center; font-weight: bold; font-size: 11pt; margin: 6px 0 8px;
+               padding: 2px 0; border-top: 1px solid #333; border-bottom: 1px solid #333; }
+  .bonus-h { column-span: all; text-align: center; font-weight: bold; margin: 10px 0 8px; padding: 3px 0;
+             border-top: 1.5px solid #222; border-bottom: 1.5px solid #222; }
+  .passage { border-left: 2px solid #999; padding-left: 6px; margin: 0 0 8px 0; font-size: 10.2pt; break-inside: avoid-column; }
+  .passage p { margin: 0 0 4px; text-align: justify; }
+  .ans { font-weight: bold; margin: 6px 0 2px 2.6em; }
+  .solh { font-weight: bold; margin: 2px 0 2px 2.6em; }
+  .sol { margin-left: 2.6em; font-size: 10.2pt; }
+  .sol p { margin: 0 0 3px; }
+  .katex { font-size: 1.04em; }
+  .katex-display { margin: 3px 0; }
+  table.key { width: 100%; border-collapse: collapse; font-size: 10.5pt; margin-top: 6px; }
+  table.key td { border: 1px solid #444; padding: 4px 2px; text-align: center; width: 10%; }
+  table.key td b { display: inline-block; min-width: 2.2em; }
+  .footnote { font-size: 8.5pt; color: #444; margin-top: 10px; }
+  /* institute branding */
+  .bm { display: flex; align-items: center; gap: 4mm; padding: 0 0 3mm; margin-bottom: 3mm;
+        border-bottom: 1.5px solid var(--accent); color: var(--accent); }
+  .bm-logo { height: 16mm; width: auto; max-width: 45mm; object-fit: contain; flex: none; }
+  .bm-inst { font-size: 16pt; font-weight: bold; line-height: 1.15; }
+  .bm-tag { font-size: 9.5pt; color: #333; margin-top: 1px; }
+  .bm-logo_left { text-align: left; }
+  .bm-logo_right { flex-direction: row-reverse; text-align: right; }
+  .bm-logo_center { flex-direction: column; text-align: center; gap: 2mm; }
+  .bm-text_only { justify-content: center; text-align: center; }
+  .bm + .masthead { border-top: 0; }
+  .wm { position: fixed; inset: 0; z-index: -1; pointer-events: none; display: flex; align-items: center;
+        justify-content: center; }
+  .wm svg { width: 100%; height: 100%; }
+  .brand-band { font-size: 7.5pt; color: #444; }
+  .brand-band img { max-height: 7mm; }
+  .brand-header { margin-bottom: 4mm; }
+  .brand-footer { margin-top: 6mm; }
+</style>
+</head>
+<body>
+
+
+
+<div class="masthead">
+  <h1>bitsat p8</h1>
+  <div class="sub">Answer Key</div>
+</div>
+<div class="meta">
+  <span>Physics 1–30 · Chemistry 31–60 · English 61–70 · Logical Reasoning 71–90 · Mathematics 91–130 · Bonus 131–142</span>
+  <span>Time: 3 hrs · +3 / −1</span>
+</div>
+
+
+  <table class="key">
+  
+    <tr><td><b>1.</b> A</td><td><b>2.</b> A</td><td><b>3.</b> C</td><td><b>4.</b> B</td><td><b>5.</b> D</td><td><b>6.</b> C</td><td><b>7.</b> A</td><td><b>8.</b> D</td><td><b>9.</b> A</td><td><b>10.</b> C</td></tr>
+  
+    <tr><td><b>11.</b> B</td><td><b>12.</b> A</td><td><b>13.</b> A</td><td><b>14.</b> C</td><td><b>15.</b> D</td><td><b>16.</b> D</td><td><b>17.</b> C</td><td><b>18.</b> C</td><td><b>19.</b> B</td><td><b>20.</b> C</td></tr>
+  
+    <tr><td><b>21.</b> A</td><td><b>22.</b> C</td><td><b>23.</b> D</td><td><b>24.</b> B</td><td><b>25.</b> B</td><td><b>26.</b> D</td><td><b>27.</b> C</td><td><b>28.</b> B</td><td><b>29.</b> A</td><td><b>30.</b> B</td></tr>
+  
+    <tr><td><b>31.</b> B</td><td><b>32.</b> B</td><td><b>33.</b> A</td><td><b>34.</b> B</td><td><b>35.</b> B</td><td><b>36.</b> C</td><td><b>37.</b> D</td><td><b>38.</b> B</td><td><b>39.</b> A</td><td><b>40.</b> B</td></tr>
+  
+    <tr><td><b>41.</b> C</td><td><b>42.</b> B</td><td><b>43.</b> A</td><td><b>44.</b> A</td><td><b>45.</b> A</td><td><b>46.</b> B</td><td><b>47.</b> A</td><td><b>48.</b> B</td><td><b>49.</b> C</td><td><b>50.</b> D</td></tr>
+  
+    <tr><td><b>51.</b> A</td><td><b>52.</b> C</td><td><b>53.</b> A</td><td><b>54.</b> C</td><td><b>55.</b> A</td><td><b>56.</b> D</td><td><b>57.</b> B</td><td><b>58.</b> D</td><td><b>59.</b> C</td><td><b>60.</b> A</td></tr>
+  
+    <tr><td><b>61.</b> D</td><td><b>62.</b> D</td><td><b>63.</b> B</td><td><b>64.</b> C</td><td><b>65.</b> D</td><td><b>66.</b> B</td><td><b>67.</b> A</td><td><b>68.</b> D</td><td><b>69.</b> B</td><td><b>70.</b> C</td></tr>
+  
+    <tr><td><b>71.</b> D</td><td><b>72.</b> D</td><td><b>73.</b> B</td><td><b>74.</b> D</td><td><b>75.</b> C</td><td><b>76.</b> A</td><td><b>77.</b> D</td><td><b>78.</b> D</td><td><b>79.</b> A</td><td><b>80.</b> A</td></tr>
+  
+    <tr><td><b>81.</b> A</td><td><b>82.</b> B</td><td><b>83.</b> C</td><td><b>84.</b> D</td><td><b>85.</b> B</td><td><b>86.</b> B</td><td><b>87.</b> C</td><td><b>88.</b> D</td><td><b>89.</b> A</td><td><b>90.</b> D</td></tr>
+  
+    <tr><td><b>91.</b> B</td><td><b>92.</b> A</td><td><b>93.</b> D</td><td><b>94.</b> A</td><td><b>95.</b> C</td><td><b>96.</b> A</td><td><b>97.</b> D</td><td><b>98.</b> A</td><td><b>99.</b> B</td><td><b>100.</b> C</td></tr>
+  
+    <tr><td><b>101.</b> D</td><td><b>102.</b> D</td><td><b>103.</b> C</td><td><b>104.</b> B</td><td><b>105.</b> B</td><td><b>106.</b> B</td><td><b>107.</b> D</td><td><b>108.</b> C</td><td><b>109.</b> C</td><td><b>110.</b> A</td></tr>
+  
+    <tr><td><b>111.</b> C</td><td><b>112.</b> C</td><td><b>113.</b> A</td><td><b>114.</b> C</td><td><b>115.</b> C</td><td><b>116.</b> D</td><td><b>117.</b> C</td><td><b>118.</b> B</td><td><b>119.</b> C</td><td><b>120.</b> B</td></tr>
+  
+    <tr><td><b>121.</b> C</td><td><b>122.</b> B</td><td><b>123.</b> D</td><td><b>124.</b> B</td><td><b>125.</b> D</td><td><b>126.</b> A</td><td><b>127.</b> A</td><td><b>128.</b> C</td><td><b>129.</b> D</td><td><b>130.</b> A</td></tr>
+  
+    <tr><td><b>131.</b> A</td><td><b>132.</b> D</td><td><b>133.</b> B</td><td><b>134.</b> C</td><td><b>135.</b> D</td><td><b>136.</b> D</td><td><b>137.</b> A</td><td><b>138.</b> B</td><td><b>139.</b> C</td><td><b>140.</b> A</td></tr>
+  
+    <tr><td><b>141.</b> B</td><td><b>142.</b> D</td></tr>
+  
+  </table>
+  <p class="footnote">Questions 131–142 are bonus questions, available only after all 130 questions are attempted.</p>
+
+
+
+<script src="file:///home/excel/Desktop/bitsatgen/backend/app/render/static/katex/katex.min.js"></script>
+<script src="file:///home/excel/Desktop/bitsatgen/backend/app/render/static/katex/mhchem.min.js"></script>
+<script>
+  (function () {
+    var errors = 0;
+    document.querySelectorAll(".math").forEach(function (el) {
+      var display = el.classList.contains("block");
+      try {
+        katex.render(el.textContent, el, { displayMode: display, throwOnError: true, strict: "ignore" });
+      } catch (e) {
+        errors += 1;
+        try { katex.render(el.textContent, el, { displayMode: display, throwOnError: false, strict: "ignore" }); } catch (e2) {}
+      }
+    });
+    window.__katexErrors = errors;
+    window.__ready = true;
+  })();
+</script>
+</body>
+</html>
