@@ -27,6 +27,7 @@ def smiles_svg(smiles: str, width: int = 140, height: int = 90) -> str | None:
     opts.bondLineWidth = 1.4
     opts.fixedFontSize = 13
     opts.padding = 0.08
+    opts.useBWAtomPalette()  # print is black and white: no red O / blue N heteroatoms
     d.DrawMolecule(mol)
     d.FinishDrawing()
     out = d.GetDrawingText()
